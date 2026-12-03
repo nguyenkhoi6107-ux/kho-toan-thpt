@@ -1,0 +1,36 @@
+%% ma: L11-B15-0098
+%% lop: 11
+%% chuong: 5
+%% bai: 15
+%% dang: 11.15.9
+%% loai: TLN
+%% muc: VD
+%% dap_an: "25,1"
+%% nguon: "de-cuong-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-khuong-dinh-ha-noi.pdf (M13, Đề cương ôn tập kiểm tra học kì I Toán 11, THPT Khương Đình, Hà Nội, năm học 2026–2027), Đề ôn tập số 01, Phần III Câu 2"
+%% kien_thuc: "Bài 7 (cấp số nhân); Bài 15 (tổng của cấp số nhân lùi vô hạn)"
+%% trang_thai: chinh-thuc
+\begin{ex}
+Từ một tờ giấy, người ta cắt một hình tròn bán kính $R=2$ (cm) như Hình a). Tiếp theo, cắt hai hình tròn bán kính $\dfrac R2$ và chồng lên hình tròn đầu tiên như Hình b). Tiếp theo, cắt bốn hình tròn bán kính $\dfrac R4$ rồi chồng lên các hình trước như Hình c) (quan sát hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\fill[gray!70] (0,0) circle (1.5); \draw (0,0) circle (1.5); \node at (0,-1.9) {a)};
+\end{scope}
+\begin{scope}[xshift=3.6cm]
+\fill[gray!70] (0,0) circle (1.5); \draw (0,0) circle (1.5);
+\foreach \x in {-0.75,0.75} {\fill[gray!35] (\x,0) circle (0.75); \draw (\x,0) circle (0.75);}
+\node at (0,-1.9) {b)};
+\end{scope}
+\begin{scope}[xshift=7.2cm]
+\fill[gray!70] (0,0) circle (1.5); \draw (0,0) circle (1.5);
+\foreach \x in {-0.75,0.75} {\fill[gray!35] (\x,0) circle (0.75); \draw (\x,0) circle (0.75);}
+\foreach \x in {-1.125,-0.375,0.375,1.125} {\fill[gray!15] (\x,0) circle (0.375); \draw (\x,0) circle (0.375);}
+\node at (0,-1.9) {c)};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+Giả sử quá trình trên diễn ra vô hạn, hãy tính tổng diện tích của các hình tròn trên (làm tròn kết quả đến hàng phần chục theo đơn vị $\mathrm{cm}^2$).
+\shortans{25,1}
+\loigiai{Lần thứ $k$ ($k\ge1$) cắt $2^{k-1}$ hình tròn bán kính $\dfrac R{2^{k-1}}$, tổng diện tích $\dfrac{\pi R^2}{2^{k-1}}$.
+Đây là cấp số nhân lùi vô hạn với $u_1=4\pi$, $q=\dfrac12$ nên tổng $S=\dfrac{4\pi}{1-\frac12}=8\pi\approx25{,}1$ ($\mathrm{cm}^2$).}
+\end{ex}

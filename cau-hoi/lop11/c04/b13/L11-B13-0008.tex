@@ -1,0 +1,32 @@
+%% ma: L11-B13-0008
+%% lop: 11
+%% chuong: 4
+%% bai: 13
+%% dang: 11.13.2
+%% loai: DS
+%% muc: [NB, TH, TH, TH]
+%% dap_an: "ĐĐĐS"
+%% nguon: "de-cuong-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-khuong-dinh-ha-noi.pdf (M13, Đề cương ôn tập kiểm tra học kì I Toán 11, THPT Khương Đình, Hà Nội, năm học 2026–2027), Đề ôn tập số 04, Phần II Câu 2"
+%% kien_thuc: "Bài 10 (giao tuyến); Bài 11 (đường trung bình); Bài 12 (đường thẳng song song với mặt phẳng); Bài 13 (hai mặt phẳng song song, định lí Thalès)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 11.13.2"
+\begin{ex}
+Cho hình chóp tứ giác $S.ABCD$. Lấy các điểm $M,N,P$ lần lượt là trung điểm của các cạnh $SA,SB,SC$ (tham khảo hình vẽ). Mặt phẳng $(MNP)$ cắt $SD$ tại $Q$.
+\begin{center}
+\begin{tikzpicture}[scale=1]
+\coordinate (A) at (0,0); \coordinate (B) at (0.7,-1.3); \coordinate (C) at (3,-1.6); \coordinate (D) at (3.6,0); \coordinate (S) at (1.9,2.4);
+\coordinate (M) at ($(S)!0.5!(A)$); \coordinate (N) at ($(S)!0.5!(B)$); \coordinate (P) at ($(S)!0.5!(C)$);
+\draw[khuat] (A)--(D) (M)--(P);
+\draw (S)--(A)--(B)--(C)--(D)--cycle (S)--(B) (S)--(C) (M)--(N)--(P);
+\foreach \p/\v in {S/above,A/left,B/below,C/below right,D/right,M/above left,N/left,P/right} \fill (\p) circle (1pt) node[\v] {$\p$};
+\end{tikzpicture}
+\end{center}
+\choiceTF{\True $(SAD)\cap(SAB)=SA$}{\True $MP\parallel(ABCD)$}{\True $(MNP)\parallel(ABCD)$}{$SQ=\dfrac23SD$}
+\loigiai{a) Đúng: $S$, $A$ là hai điểm chung của hai mặt phẳng.
+
+b) Đúng: $MP\parallel AC$ (đường trung bình tam giác $SAC$), $AC\subset(ABCD)$, $MP\not\subset(ABCD)$.
+
+c) Đúng: $MN\parallel AB$, $NP\parallel BC$ là hai đường cắt nhau nên $(MNP)\parallel(ABCD)$.
+
+d) Sai: $(MNP)\parallel(ABCD)$ nên theo định lí Thalès $\dfrac{SQ}{SD}=\dfrac{SM}{SA}=\dfrac12$, tức $SQ=\dfrac12SD$.}
+\end{ex}

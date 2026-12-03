@@ -1,0 +1,32 @@
+%% ma: L11-B14-0032
+%% lop: 11
+%% chuong: 4
+%% bai: 14
+%% dang: 11.14.5
+%% loai: DS
+%% muc: [TH, NB, VD, TH]
+%% dap_an: "ĐĐĐĐ"
+%% nguon: "de-cuong-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-khuong-dinh-ha-noi.pdf (M13, Đề cương ôn tập kiểm tra học kì I Toán 11, THPT Khương Đình, Hà Nội, năm học 2026–2027), Đề ôn tập số 01, Phần II Câu 2"
+%% kien_thuc: "Bài 11 (đường trung bình, hai đường thẳng song song); Bài 12 (đường thẳng song song với mặt phẳng); Bài 13 (hai mặt phẳng song song); Bài 14 (phép chiếu song song)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 11.14.5"
+\begin{ex}
+Cho hình lăng trụ tam giác $ABC.A'B'C'$. Gọi $E,F$ lần lượt là trung điểm của các cạnh $AC$ và $A'B'$.
+\begin{center}
+\begin{tikzpicture}[scale=1]
+\coordinate (A) at (0,0); \coordinate (B) at (1.3,-0.9); \coordinate (C) at (3.2,0);
+\coordinate (A') at ($(A)+(0.5,3)$); \coordinate (B') at ($(B)+(0.5,3)$); \coordinate (C') at ($(C)+(0.5,3)$);
+\draw[khuat] (A)--(C);
+\draw (A)--(B)--(C)--(C')--(A')--cycle (A')--(B')--(C') (B)--(B');
+\foreach \p/\v in {A/left,B/below,C/right,A'/above left,B'/below right,C'/above right} \fill (\p) circle (1pt) node[\v] {$\p$};
+\end{tikzpicture}
+\end{center}
+\choiceTF{\True Nếu gọi $H$ là trung điểm của $B'C'$ thì $FH\parallel(ABC)$}{\True Giao tuyến của hai mặt phẳng $(ACC'A')$ và $(BCC'B')$ là đường thẳng $CC'$}{\True Hình chiếu song song của $F$ theo phương $BB'$ lên mặt phẳng $(ABC)$ là $M$. Khi đó, $(MEF)\parallel(BCC'B')$}{\True Đường thẳng $EF$ song song với mặt phẳng $(BCC'B')$}
+\loigiai{a) Đúng: $FH$ là đường trung bình của tam giác $A'B'C'$ nên $FH\parallel A'C'\parallel AC\subset(ABC)$, và $FH\not\subset(ABC)$.
+
+b) Đúng: $C$ và $C'$ là hai điểm chung của hai mặt phẳng.
+
+c) Đúng: $M$ là trung điểm của $AB$ (vì $FM\parallel BB'\parallel AA'$). Ta có $ME\parallel BC$ (đường trung bình tam giác $ABC$) và $MF\parallel BB'$, hai đường cắt nhau trong $(MEF)$ nên $(MEF)\parallel(BCC'B')$.
+
+d) Đúng: $EF\subset(MEF)$ và $(MEF)\parallel(BCC'B')$ nên $EF\parallel(BCC'B')$.}
+\end{ex}

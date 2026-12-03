@@ -1,0 +1,41 @@
+%% ma: L11-B17-0076
+%% lop: 11
+%% chuong: 5
+%% bai: 17
+%% dang: 11.17.6
+%% loai: TN4
+%% muc: NB
+%% dap_an: "D"
+%% nguon: "de-cuong-hoc-ki-1-toan-11-nam-2026-2027-truong-thpt-khuong-dinh-ha-noi.pdf (M13, Đề cương ôn tập kiểm tra học kì I Toán 11, THPT Khương Đình, Hà Nội, năm học 2026–2027), Đề ôn tập số 03, Phần I Câu 12"
+%% kien_thuc: "Bài 17 (hàm số liên tục, đồ thị không bị đứt)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 11.17.6"
+\begin{ex}
+Hình nào trong các hình dưới đây là đồ thị của hàm số \textbf{không} liên tục tại $x=1$?
+\choice{\begin{tikzpicture}[scale=0.55,>=stealth]
+\draw[truc] (-2.5,0)--(3.6,0) node[below] {$x$}; \draw[truc] (0,-0.6)--(0,4) node[left] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[phu] (1,0)--(1,1)--(0,1);
+\draw[thick,domain=-2:3.2,samples=60] plot (\x,{abs(\x-1)+1});
+\node[below] at (1,0) {$1$}; \node[left] at (0,1) {$1$};
+\end{tikzpicture}}{\begin{tikzpicture}[scale=0.9,>=stealth]
+\draw[truc] (-2,0)--(2.2,0) node[below] {$x$}; \draw[truc] (0,-1.8)--(0,1.9) node[left] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[phu] (-1,0)--(-1,1)--(1,1)--(1,0);
+\draw[thick,domain=-1.55:1.55,samples=80] plot (\x,{-\x*\x*\x*\x+2*\x*\x});
+\node[below] at (-1,0) {$-1$}; \node[below right] at (1,0) {$1$}; \node[above right] at (0,1) {$1$};
+\end{tikzpicture}}{\begin{tikzpicture}[scale=0.6,>=stealth]
+\draw[truc] (-1.8,0)--(2.2,0) node[below] {$x$}; \draw[truc] (0,-0.6)--(0,5.3) node[left] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[thick,domain=-1.4:0,samples=40] plot (\x,{3+\x*\x});
+\draw[thick,domain=0:1,samples=40] plot (\x,{3*(1-\x*\x)});
+\draw[thick,domain=1:1.6,samples=40] plot (\x,{3*(\x*\x-1)});
+\node[below] at (1,0) {$1$}; \node[left] at (0,3) {$3$};
+\end{tikzpicture}}{\True \begin{tikzpicture}[scale=0.7,>=stealth]
+\draw[truc] (-2.5,0)--(4.3,0) node[below] {$x$}; \draw[truc] (0,-3.3)--(0,3.2) node[left] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[phu] (1,-3.3)--(1,3); \draw[phu] (-2.5,-1)--(4,-1);
+\begin{scope}\clip (-2.5,-3.3) rectangle (4,3);
+\draw[thick,domain=-2.5:0.7,samples=60] plot (\x,{(2-\x)/(\x-1)});
+\draw[thick,domain=1.25:4,samples=60] plot (\x,{(2-\x)/(\x-1)});
+\end{scope}
+\node[above left] at (1,0) {$1$}; \node[above] at (2,0) {$2$}; \node[below right] at (0,-1) {$-1$}; \node[right] at (0,-2) {$-2$};
+\end{tikzpicture}}
+\loigiai{Ở hình D, hàm số không xác định tại $x=1$ (đồ thị có tiệm cận đứng $x=1$, bị đứt tại $x=1$) nên không liên tục tại $x=1$. Đồ thị ở các hình A, B, C là đường liền tại $x=1$.}
+\end{ex}
