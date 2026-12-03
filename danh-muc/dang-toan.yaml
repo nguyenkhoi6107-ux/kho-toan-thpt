@@ -683,26 +683,26 @@
 10.11.5: {ten: "Biểu thức tọa độ của tích vô hướng: vuông góc, góc, hình chiếu, tam giác", trang_thai: da-duyet}
 
 # --- Đề xuất từ đơn vị M13 (Đề cương ôn tập HK1 Toán 11, THPT Khương Đình), ngày 03/12/2026 ---
-11.6.15: {ten: "Tìm vị trí của một số trong cấp số cộng khi biết số hạng đầu và công sai", trang_thai: de-xuat}
-11.6.16: {ten: "Tìm số hạng đầu và công sai của cấp số cộng từ hệ phương trình các số hạng", trang_thai: de-xuat}
-11.6.17: {ten: "Công thức số hạng tổng quát của cấp số cộng", trang_thai: de-xuat}
-11.7.11: {ten: "Tổng n số hạng đầu của cấp số nhân khi biết số hạng đầu và công bội", trang_thai: de-xuat}
-11.7.12: {ten: "Tìm công bội của cấp số nhân khi biết hai số hạng (kể cả xen số vào giữa hai số)", trang_thai: de-xuat}
-11.7.13: {ten: "Tìm vị trí của một số trong cấp số nhân", trang_thai: de-xuat}
-11.8.1: {ten: "Đọc tần số, tỉ lệ phần trăm của các nhóm từ bảng tần số ghép nhóm", trang_thai: de-xuat}
-11.8.2: {ten: "Số nhóm, độ dài nhóm, cỡ mẫu của mẫu số liệu ghép nhóm", trang_thai: de-xuat}
-11.8.3: {ten: "Ghép nhóm mẫu số liệu: tần số của một nhóm cho trước", trang_thai: de-xuat}
-11.9.9: {ten: "Đúng/Sai tổng hợp: tần số, số trung bình, trung vị, mốt, tứ phân vị của mẫu số liệu ghép nhóm (có tình huống thực tế)", trang_thai: de-xuat}
-11.9.10: {ten: "Trung vị của mẫu số liệu ghép nhóm (nhóm chứa trung vị, giá trị trung vị)", trang_thai: de-xuat}
-11.9.11: {ten: "Tứ phân vị thứ ba (hoặc cả ba tứ phân vị) của mẫu số liệu ghép nhóm", trang_thai: de-xuat}
-11.9.12: {ten: "Tính mốt của mẫu số liệu ghép nhóm", trang_thai: de-xuat}
-11.10.7: {ten: "Tỉ số độ dài liên quan đến giao điểm của đường thẳng và mặt phẳng trong hình chóp (trả lời ngắn)", trang_thai: de-xuat}
-11.11.5: {ten: "Giao tuyến của hai mặt phẳng lần lượt chứa hai đường thẳng song song", trang_thai: de-xuat}
-11.11.6: {ten: "Giao tuyến qua trọng tâm song song với cạnh đáy: tỉ số diện tích (trả lời ngắn)", trang_thai: de-xuat}
-11.12.1: {ten: "Chứng minh đường thẳng song song với mặt phẳng (tự luận)", trang_thai: de-xuat}
-11.13.1: {ten: "Nhận biết hai mặt phẳng song song trong hình hộp, hình lăng trụ", trang_thai: de-xuat}
-11.13.2: {ten: "Đúng/Sai tổng hợp: đường thẳng song song với mặt phẳng, hai mặt phẳng song song trong hình chóp, hình hộp", trang_thai: de-xuat}
-11.13.3: {ten: "Mệnh đề, điều kiện về đường thẳng song song với mặt phẳng và hai mặt phẳng song song", trang_thai: de-xuat}
-11.13.4: {ten: "Mặt phẳng song song với đáy hình chóp: diện tích hình tạo bởi các giao tuyến", trang_thai: de-xuat}
-11.14.5: {ten: "Đúng/Sai: quan hệ song song và phép chiếu song song trong hình lăng trụ", trang_thai: de-xuat}
-11.17.6: {ten: "Nhận biết hàm số liên tục, gián đoạn qua đồ thị", trang_thai: de-xuat}
+11.6.15: {ten: "Tìm vị trí của một số trong cấp số cộng khi biết số hạng đầu và công sai", trang_thai: da-duyet}
+11.6.16: {ten: "Tìm số hạng đầu và công sai của cấp số cộng từ hệ phương trình các số hạng", trang_thai: da-duyet}
+11.6.17: {ten: "Công thức số hạng tổng quát của cấp số cộng", trang_thai: da-duyet}
+11.7.11: {ten: "Tổng n số hạng đầu của cấp số nhân khi biết số hạng đầu và công bội", trang_thai: da-duyet}
+11.7.12: {ten: "Tìm công bội của cấp số nhân khi biết hai số hạng (kể cả xen số vào giữa hai số)", trang_thai: da-duyet}
+11.7.13: {ten: "Tìm vị trí của một số trong cấp số nhân", trang_thai: da-duyet}
+11.8.1: {ten: "Đọc tần số, tỉ lệ phần trăm của các nhóm từ bảng tần số ghép nhóm", trang_thai: da-duyet}
+11.8.2: {ten: "Số nhóm, độ dài nhóm, cỡ mẫu của mẫu số liệu ghép nhóm", trang_thai: da-duyet}
+11.8.3: {ten: "Ghép nhóm mẫu số liệu: tần số của một nhóm cho trước", trang_thai: da-duyet}
+11.9.9: {ten: "Đúng/Sai tổng hợp: tần số, số trung bình, trung vị, mốt, tứ phân vị của mẫu số liệu ghép nhóm (có tình huống thực tế)", trang_thai: da-duyet}
+11.9.10: {ten: "Trung vị của mẫu số liệu ghép nhóm (nhóm chứa trung vị, giá trị trung vị)", trang_thai: da-duyet}
+11.9.11: {ten: "Tứ phân vị thứ ba (hoặc cả ba tứ phân vị) của mẫu số liệu ghép nhóm", trang_thai: da-duyet}
+11.9.12: {ten: "Tính mốt của mẫu số liệu ghép nhóm", trang_thai: da-duyet}
+11.10.7: {ten: "Tỉ số độ dài liên quan đến giao điểm của đường thẳng và mặt phẳng trong hình chóp (trả lời ngắn)", trang_thai: da-duyet}
+11.11.5: {ten: "Giao tuyến của hai mặt phẳng lần lượt chứa hai đường thẳng song song", trang_thai: da-duyet}
+11.11.6: {ten: "Giao tuyến qua trọng tâm song song với cạnh đáy: tỉ số diện tích (trả lời ngắn)", trang_thai: da-duyet}
+11.12.1: {ten: "Chứng minh đường thẳng song song với mặt phẳng (tự luận)", trang_thai: da-duyet}
+11.13.1: {ten: "Nhận biết hai mặt phẳng song song trong hình hộp, hình lăng trụ", trang_thai: da-duyet}
+11.13.2: {ten: "Đúng/Sai tổng hợp: đường thẳng song song với mặt phẳng, hai mặt phẳng song song trong hình chóp, hình hộp", trang_thai: da-duyet}
+11.13.3: {ten: "Mệnh đề, điều kiện về đường thẳng song song với mặt phẳng và hai mặt phẳng song song", trang_thai: da-duyet}
+11.13.4: {ten: "Mặt phẳng song song với đáy hình chóp: diện tích hình tạo bởi các giao tuyến", trang_thai: da-duyet}
+11.14.5: {ten: "Đúng/Sai: quan hệ song song và phép chiếu song song trong hình lăng trụ", trang_thai: da-duyet}
+11.17.6: {ten: "Nhận biết hàm số liên tục, gián đoạn qua đồ thị", trang_thai: da-duyet}
