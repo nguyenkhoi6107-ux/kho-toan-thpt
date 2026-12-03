@@ -651,7 +651,7 @@
 12.14.43: {ten: "Mặt phẳng đi qua một điểm và cắt ba tia tọa độ sao cho 1/OA² + 1/OB² + 1/OC² nhỏ nhất", trang_thai: da-duyet}
 12.14.44: {ten: "Mặt phẳng đi qua hai điểm và song song với đường thẳng đi qua hai điểm khác (tích có hướng)", trang_thai: da-duyet}
 # --- Đề xuất từ đơn vị H05 (10 đề kiểm tra HK2 Toán 12, Đề số 5), ngày 03/12/2026 ---
-12.11.16: {ten: "Nguyên hàm của tổng hằng số và hàm số cos x", trang_thai: de-xuat}
-12.15.24: {ten: "Đường thẳng đi qua một điểm và vuông góc với hai đường thẳng cho trước (tích có hướng hai vectơ chỉ phương)", trang_thai: de-xuat}
-12.15.25: {ten: "Mặt phẳng chứa đường thẳng và cách một điểm cho trước một khoảng cho trước", trang_thai: de-xuat}
-12.17.16: {ten: "Bán kính mặt cầu có tâm cho trước và tiếp xúc với mặt phẳng đi qua ba điểm", trang_thai: de-xuat}
+12.11.16: {ten: "Nguyên hàm của tổng hằng số và hàm số cos x", trang_thai: da-duyet}
+12.15.24: {ten: "Đường thẳng đi qua một điểm và vuông góc với hai đường thẳng cho trước (tích có hướng hai vectơ chỉ phương)", trang_thai: da-duyet}
+12.15.25: {ten: "Mặt phẳng chứa đường thẳng và cách một điểm cho trước một khoảng cho trước", trang_thai: da-duyet}
+12.17.16: {ten: "Bán kính mặt cầu có tâm cho trước và tiếp xúc với mặt phẳng đi qua ba điểm", trang_thai: da-duyet}
