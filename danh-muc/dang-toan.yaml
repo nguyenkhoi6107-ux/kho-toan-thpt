@@ -656,28 +656,28 @@
 12.15.25: {ten: "Mặt phẳng chứa đường thẳng và cách một điểm cho trước một khoảng cho trước", trang_thai: da-duyet}
 12.17.16: {ten: "Bán kính mặt cầu có tâm cho trước và tiếp xúc với mặt phẳng đi qua ba điểm", trang_thai: da-duyet}
 # --- Đề xuất từ đơn vị M12 (Đề ôn HK1 Toán 10 THPT Thủ Đức), ngày 03/12/2026 ---
-10.3.1: {ten: "Kiểm tra cặp số là nghiệm, điểm thuộc miền nghiệm của bất phương trình bậc nhất hai ẩn", trang_thai: de-xuat}
-10.3.2: {ten: "Bài toán thực tế dẫn đến bất phương trình bậc nhất hai ẩn (số lượng tối đa, tối thiểu)", trang_thai: de-xuat}
-10.3.3: {ten: "Xác định bất phương trình bậc nhất hai ẩn từ hình biểu diễn miền nghiệm", trang_thai: de-xuat}
-10.4.3: {ten: "Nhận dạng hệ bất phương trình bậc nhất hai ẩn; điểm thuộc miền nghiệm của hệ", trang_thai: de-xuat}
-10.4.4: {ten: "Xác định hệ bất phương trình bậc nhất hai ẩn từ hình biểu diễn miền nghiệm", trang_thai: de-xuat}
-10.4.5: {ten: "Miền nghiệm của hệ và giá trị lớn nhất, nhỏ nhất của F = ax + by trên miền nghiệm", trang_thai: de-xuat}
-10.4.6: {ten: "Bài toán thực tế tối ưu lợi nhuận, chi phí bằng hệ bất phương trình bậc nhất hai ẩn (tổng quát)", trang_thai: de-xuat}
-10.6.3: {ten: "Định lí côsin: tính cạnh, góc, côsin của góc trong tam giác", trang_thai: de-xuat}
-10.6.4: {ten: "Định lí sin: tính cạnh, góc, bán kính đường tròn ngoại tiếp", trang_thai: de-xuat}
-10.6.5: {ten: "Nhận biết công thức đúng, sai của hệ thức lượng trong tam giác", trang_thai: de-xuat}
-10.6.6: {ten: "Diện tích tam giác, đường cao, đường trung tuyến, bán kính đường tròn nội tiếp", trang_thai: de-xuat}
-10.6.7: {ten: "Giải tam giác, tứ giác tổng hợp (Đúng/Sai)", trang_thai: de-xuat}
-10.7.1: {ten: "Vectơ bằng nhau, cùng hướng, độ dài vectơ trong hình cơ bản", trang_thai: de-xuat}
-10.8.1: {ten: "Quy tắc ba điểm, quy tắc hình bình hành, hiệu hai vectơ: rút gọn và khẳng định đúng/sai", trang_thai: de-xuat}
-10.8.2: {ten: "Độ dài vectơ tổng, hiệu trong hình phẳng", trang_thai: de-xuat}
-10.9.2: {ten: "Điểm chia đoạn thẳng theo tỉ số: đẳng thức vectơ và độ dài", trang_thai: de-xuat}
-10.9.3: {ten: "Biểu diễn một vectơ qua hai vectơ không cùng phương", trang_thai: de-xuat}
-10.9.4: {ten: "Xác định điểm thỏa mãn đẳng thức vectơ; tỉ số của hai vectơ cùng phương", trang_thai: de-xuat}
-10.9.5: {ten: "Tính chất trung điểm, trọng tâm và tổng hợp vectơ trong hình (đẳng thức vectơ)", trang_thai: de-xuat}
-10.10.1: {ten: "Tọa độ của vectơ và các phép toán vectơ theo tọa độ", trang_thai: de-xuat}
-10.10.2: {ten: "Tìm điểm theo tọa độ: thẳng hàng, điểm trên trục", trang_thai: de-xuat}
-10.10.3: {ten: "Chuyển động thẳng đều trong mặt phẳng tọa độ (vị trí, quãng đường, thời gian)", trang_thai: de-xuat}
-10.11.3: {ten: "Tích vô hướng theo định nghĩa và góc giữa hai vectơ khi biết độ dài", trang_thai: de-xuat}
-10.11.4: {ten: "Tích vô hướng trong hình phẳng bằng phân tích vectơ", trang_thai: de-xuat}
-10.11.5: {ten: "Biểu thức tọa độ của tích vô hướng: vuông góc, góc, hình chiếu, tam giác", trang_thai: de-xuat}
+10.3.1: {ten: "Kiểm tra cặp số là nghiệm, điểm thuộc miền nghiệm của bất phương trình bậc nhất hai ẩn", trang_thai: da-duyet}
+10.3.2: {ten: "Bài toán thực tế dẫn đến bất phương trình bậc nhất hai ẩn (số lượng tối đa, tối thiểu)", trang_thai: da-duyet}
+10.3.3: {ten: "Xác định bất phương trình bậc nhất hai ẩn từ hình biểu diễn miền nghiệm", trang_thai: da-duyet}
+10.4.3: {ten: "Nhận dạng hệ bất phương trình bậc nhất hai ẩn; điểm thuộc miền nghiệm của hệ", trang_thai: da-duyet}
+10.4.4: {ten: "Xác định hệ bất phương trình bậc nhất hai ẩn từ hình biểu diễn miền nghiệm", trang_thai: da-duyet}
+10.4.5: {ten: "Miền nghiệm của hệ và giá trị lớn nhất, nhỏ nhất của F = ax + by trên miền nghiệm", trang_thai: da-duyet}
+10.4.6: {ten: "Bài toán thực tế tối ưu lợi nhuận, chi phí bằng hệ bất phương trình bậc nhất hai ẩn (tổng quát)", trang_thai: da-duyet}
+10.6.3: {ten: "Định lí côsin: tính cạnh, góc, côsin của góc trong tam giác", trang_thai: da-duyet}
+10.6.4: {ten: "Định lí sin: tính cạnh, góc, bán kính đường tròn ngoại tiếp", trang_thai: da-duyet}
+10.6.5: {ten: "Nhận biết công thức đúng, sai của hệ thức lượng trong tam giác", trang_thai: da-duyet}
+10.6.6: {ten: "Diện tích tam giác, đường cao, đường trung tuyến, bán kính đường tròn nội tiếp", trang_thai: da-duyet}
+10.6.7: {ten: "Giải tam giác, tứ giác tổng hợp (Đúng/Sai)", trang_thai: da-duyet}
+10.7.1: {ten: "Vectơ bằng nhau, cùng hướng, độ dài vectơ trong hình cơ bản", trang_thai: da-duyet}
+10.8.1: {ten: "Quy tắc ba điểm, quy tắc hình bình hành, hiệu hai vectơ: rút gọn và khẳng định đúng/sai", trang_thai: da-duyet}
+10.8.2: {ten: "Độ dài vectơ tổng, hiệu trong hình phẳng", trang_thai: da-duyet}
+10.9.2: {ten: "Điểm chia đoạn thẳng theo tỉ số: đẳng thức vectơ và độ dài", trang_thai: da-duyet}
+10.9.3: {ten: "Biểu diễn một vectơ qua hai vectơ không cùng phương", trang_thai: da-duyet}
+10.9.4: {ten: "Xác định điểm thỏa mãn đẳng thức vectơ; tỉ số của hai vectơ cùng phương", trang_thai: da-duyet}
+10.9.5: {ten: "Tính chất trung điểm, trọng tâm và tổng hợp vectơ trong hình (đẳng thức vectơ)", trang_thai: da-duyet}
+10.10.1: {ten: "Tọa độ của vectơ và các phép toán vectơ theo tọa độ", trang_thai: da-duyet}
+10.10.2: {ten: "Tìm điểm theo tọa độ: thẳng hàng, điểm trên trục", trang_thai: da-duyet}
+10.10.3: {ten: "Chuyển động thẳng đều trong mặt phẳng tọa độ (vị trí, quãng đường, thời gian)", trang_thai: da-duyet}
+10.11.3: {ten: "Tích vô hướng theo định nghĩa và góc giữa hai vectơ khi biết độ dài", trang_thai: da-duyet}
+10.11.4: {ten: "Tích vô hướng trong hình phẳng bằng phân tích vectơ", trang_thai: da-duyet}
+10.11.5: {ten: "Biểu thức tọa độ của tích vô hướng: vuông góc, góc, hình chiếu, tam giác", trang_thai: da-duyet}
