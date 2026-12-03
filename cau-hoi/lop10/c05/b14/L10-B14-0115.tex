@@ -1,0 +1,32 @@
+%% ma: L10-B14-0115
+%% lop: 10
+%% chuong: 5
+%% bai: 14
+%% dang: 10.14.3
+%% loai: TLN
+%% muc: VD
+%% dap_an: "23"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 5), Phần III Câu 6"
+%% kien_thuc: "Lớp 10 Bài 13 (tứ phân vị), Bài 14 (khoảng tứ phân vị, giá trị bất thường) từ biểu đồ cột"
+%% trang_thai: chinh-thuc
+\begin{ex}
+Một cửa hàng kinh doanh trực tuyến thống kê thời gian giao hàng (tính theo ngày) của $40$ đơn hàng. Kết quả thống kê được biểu diễn trong biểu đồ cột dưới đây.
+\begin{center}
+\begin{tikzpicture}[x=0.8cm,y=0.15cm]
+\foreach \t in {5,10,15,20}{\draw[phu] (0.4,\t)--(9.6,\t);\node[left,font=\scriptsize] at (0.4,\t){$\t$};}
+\draw[truc] (0.4,0)--(9.9,0) node[right]{\scriptsize Thời gian (ngày)};
+\draw[truc] (0.4,0)--(0.4,23) node[above]{\scriptsize Số đơn hàng};
+\node[left,font=\scriptsize] at (0.4,0){$0$};
+\foreach \x/\h in {1/1,2/1,3/1,4/5,5/20,6/9,7/1,8/1,9/1}{
+\fill[blue!55] (\x-0.3,0) rectangle (\x+0.3,\h);
+\node[above,font=\scriptsize] at (\x,\h){$\h$};
+\node[below,font=\scriptsize] at (\x,0){$\x$};}
+\node[font=\small\bfseries] at (5,28){Thời gian giao hàng của 40 đơn hàng};
+\end{tikzpicture}
+\end{center}
+Tính tổng các giá trị bất thường (giá trị ngoại lệ) của mẫu số liệu được biểu diễn trong biểu đồ trên.
+\shortans{23}
+\loigiai{Tần số tích lũy: $1$; $2$; $3$; $8$; $28$; $37$; $38$; $39$; $40$. $Q_1=\dfrac{x_{10}+x_{11}}2=5$; $Q_3=\dfrac{x_{30}+x_{31}}2=6$; $\Delta_Q=1$.
+
+Ngưỡng: $5-1{,}5=3{,}5$ và $6+1{,}5=7{,}5$. Giá trị bất thường: $1$; $2$; $3$; $8$; $9$. Tổng bằng $23$.}
+\end{ex}

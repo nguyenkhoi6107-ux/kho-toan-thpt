@@ -1,0 +1,36 @@
+%% ma: L10-B04-0006
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.5
+%% loai: DS
+%% muc: [NB, TH, TH, VD]
+%% dap_an: "SSĐĐ"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 1), Phần II Câu 1"
+%% kien_thuc: "Lớp 10 Bài 4 (miền nghiệm của hệ, giá trị lớn nhất của F = ax + by trên miền đa giác)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.4.5"
+\begin{ex}
+Cho hệ bất phương trình bậc nhất hai ẩn $\begin{cases}2x+y\le3\\x-y\ge0\\y\ge0\end{cases}$.
+\begin{center}
+\begin{tikzpicture}[scale=1.3]
+\draw[truc] (-1,0)--(2.4,0) node[below]{$x$};
+\draw[truc] (0,-0.6)--(0,2.2) node[left]{$y$};
+\node[below right] at (0,0){$O$};
+\fill[blue!12] (0,0)--(1,1)--(1.5,0)--cycle;
+\draw[thick,blue] (0,0)--(1,1)--(1.5,0)--cycle;
+\draw (-0.6,-0.6)--(2,2);
+\draw (0.6,1.8)--(1.8,-0.6);
+\fill (1,1) circle (1.5pt) node[right]{$A(1;1)$};
+\fill (1.5,0) circle (1.5pt) node[above right]{$B\left(\tfrac32;0\right)$};
+\end{tikzpicture}
+\end{center}
+\choiceTF{$(x;y)=(1;2)$ là nghiệm của hệ bất phương trình trên}{Có $2$ giá trị nguyên của $m$ để $(x;y)=(m;1)$ là nghiệm của hệ bất phương trình trên}{\True Miền nghiệm của hệ bất phương trình trên là miền tam giác tô đậm trong hình trên}{\True Với $x$, $y$ thỏa mãn hệ bất phương trình trên, giá trị lớn nhất của biểu thức $F=2x+3y$ bằng $5$}
+\loigiai{a) Sai: $2\cdot1+2=4>3$.
+
+b) Sai: $2m+1\le3$ và $m-1\ge0$ cho $m=1$, chỉ có $1$ giá trị.
+
+c) Đúng: miền nghiệm là tam giác $OAB$ với $O(0;0)$, $A(1;1)$, $B\left(\tfrac32;0\right)$.
+
+d) Đúng: $F(O)=0$, $F(A)=5$, $F(B)=3$; giá trị lớn nhất bằng $5$.}
+\end{ex}

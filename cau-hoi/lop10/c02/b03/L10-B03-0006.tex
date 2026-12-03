@@ -1,0 +1,33 @@
+%% ma: L10-B03-0006
+%% lop: 10
+%% chuong: 2
+%% bai: 3
+%% dang: 10.3.3
+%% loai: TN4
+%% muc: TH
+%% dap_an: "B"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 5), Phần I Câu 1"
+%% kien_thuc: "Lớp 10 Bài 3 (miền nghiệm của bất phương trình bậc nhất hai ẩn)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.3.3"
+\begin{ex}
+Phần không gạch chéo trong hình vẽ dưới đây (không bao gồm đường thẳng $d$) là miền nghiệm của bất phương trình bậc nhất hai ẩn nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\begin{scope}
+\clip (-2.5,-2.3) rectangle (3.6,2.4);
+\fill[pattern=north east lines] (-2.5,-2.25)--(3.6,0.8)--(3.6,-2.3)--(-2.5,-2.3)--cycle;
+\draw (-2.5,-2.25)--(3.6,0.8);
+\end{scope}
+\draw[truc] (-2.5,0)--(3.9,0) node[below]{$x$};
+\draw[truc] (0,-2.3)--(0,2.6) node[left]{$y$};
+\foreach \t in {-2,-1,1,2,3}{\node[above,font=\scriptsize] at (\t,0){$\t$};}
+\node[above left,font=\scriptsize] at (0,0){$0$};
+\foreach \t in {1,2}{\node[left,font=\scriptsize] at (0,\t){$\t$};}
+\node[left,font=\scriptsize,fill=white,inner sep=1pt] at (0,-1){$-1$};
+\node[above left] at (-2.2,-2.1){$d$};
+\end{tikzpicture}
+\end{center}
+\choice{$2x-y<0$}{\True $x-2y<2$}{$2x-y<-2$}{$2x-y>1$}
+\loigiai{Đường thẳng $d$ qua $(2;0)$ và $(0;-1)$ có phương trình $x-2y=2$. Điểm $O$ thuộc phần không gạch và $0<2$, không lấy biên nên miền nghiệm là $x-2y<2$. Chọn B.}
+\end{ex}

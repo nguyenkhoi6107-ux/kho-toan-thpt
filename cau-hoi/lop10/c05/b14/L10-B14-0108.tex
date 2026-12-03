@@ -1,0 +1,32 @@
+%% ma: L10-B14-0108
+%% lop: 10
+%% chuong: 5
+%% bai: 14
+%% dang: 10.14.2
+%% loai: TLN
+%% muc: VD
+%% dap_an: "60"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 3), Phần III Câu 5"
+%% kien_thuc: "Lớp 10 Bài 13 (tứ phân vị), Bài 14 (khoảng tứ phân vị) từ biểu đồ cột"
+%% trang_thai: chinh-thuc
+\begin{ex}
+Để tìm hiểu thói quen tự học, một giáo viên tiến hành khảo sát $40$ học sinh lớp 10 về thời gian tự học tại nhà trong một ngày. Kết quả khảo sát được biểu diễn trong biểu đồ cột dưới đây.
+\begin{center}
+\begin{tikzpicture}[x=0.9cm,y=0.25cm]
+\foreach \t in {2,4,...,14}{\draw[phu] (0.4,\t)--(7.6,\t);\node[left,font=\scriptsize] at (0.4,\t){$\t$};}
+\draw[truc] (0.4,0)--(7.9,0) node[right]{\scriptsize Thời gian (phút)};
+\draw[truc] (0.4,0)--(0.4,15.5) node[above]{\scriptsize Số học sinh};
+\node[left,font=\scriptsize] at (0.4,0){$0$};
+\foreach \x/\v/\h in {1/30/3,2/60/5,3/90/8,4/120/12,5/150/7,6/180/4,7/210/1}{
+\fill[blue!55] (\x-0.3,0) rectangle (\x+0.3,\h);
+\node[above,font=\scriptsize] at (\x,\h){$\h$};
+\node[below,font=\scriptsize] at (\x,0){$\v$};}
+\node[font=\small\bfseries] at (4,19.5){Thời gian tự học tại nhà của học sinh};
+\end{tikzpicture}
+\end{center}
+Tính khoảng tứ phân vị của mẫu số liệu về thời gian tự học của học sinh được biểu diễn trong biểu đồ trên.
+\shortans{60}
+\loigiai{$n=40$. Tần số tích lũy: $3$; $8$; $16$; $28$; $35$; $39$; $40$.
+
+$Q_1=\dfrac{x_{10}+x_{11}}2=90$; $Q_3=\dfrac{x_{30}+x_{31}}2=150$; $\Delta_Q=60$ (phút).}
+\end{ex}

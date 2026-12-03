@@ -1,0 +1,35 @@
+%% ma: L10-B04-0020
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.4
+%% loai: TN4
+%% muc: TH
+%% dap_an: "C"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 5), Phần I Câu 2"
+%% kien_thuc: "Lớp 10 Bài 3, Bài 4 (miền nghiệm của hệ từ hình vẽ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.4.4"
+\begin{ex}
+Miền không bị gạch chéo (kể cả đường thẳng $d_1$ và $d_2$) là miền nghiệm của hệ bất phương trình nào?
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\clip (-3.4,-1.5) rectangle (3.6,4.8);
+\fill[pattern=north east lines,pattern color=orange] (-3.4,-1.5)--(-2.75,-1.5)--(0.4,4.8)--(-3.4,4.8)--cycle;
+\fill[pattern=north west lines,pattern color=green!50!black] (-3.4,4.4)--(-3.4,4.8)--(3.6,4.8)--(3.6,-2.6)--cycle;
+\draw[thick,orange] (-2.75,-1.5)--(0.4,4.8);
+\draw[thick,green!50!black] (-3.4,4.4)--(2.5,-1.5);
+\end{scope}
+\draw[truc] (-3.4,0)--(3.9,0) node[below]{$x$};
+\draw[truc] (0,-1.5)--(0,5) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\node[orange!80!black,fill=white,inner sep=1pt] at (-2.7,-0.9){$d_1$};
+\node[green!40!black,fill=white,inner sep=1pt] at (2.6,-0.9){$d_2$};
+\foreach \t in {-3,-2,-1,1,2,3}{\node[below,font=\scriptsize,fill=white,inner sep=1pt] at (\t,0){$\t$};}
+\foreach \t in {1,2,3,4}{\node[right,font=\scriptsize,fill=white,inner sep=1pt] at (0,\t){$\t$};}
+\end{tikzpicture}
+\end{center}
+\choice{$\begin{cases}x+y-1\ge0\\2x-y+4\le0\end{cases}$}{$\begin{cases}x+y-1\ge0\\2x-y+4\ge0\end{cases}$}{\True $\begin{cases}x+y-1\le0\\2x-y+4\ge0\end{cases}$}{$\begin{cases}x+y-1\le0\\2x-y+4\le0\end{cases}$}
+\loigiai{$d_1$ qua $(-2;0)$, $(-1;2)$: $2x-y+4=0$; $d_2$ qua $(1;0)$, $(0;1)$: $x+y-1=0$. Điểm $O$ thuộc miền không gạch: $0-1\le0$ và $4\ge0$. Chọn C.}
+\end{ex}

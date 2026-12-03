@@ -1,0 +1,32 @@
+%% ma: L10-B10-0004
+%% lop: 10
+%% chuong: 4
+%% bai: 10
+%% dang: 10.10.3
+%% loai: TLN
+%% muc: TH
+%% dap_an: "1075"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 2), Phần III Câu 4"
+%% kien_thuc: "Lớp 10 Bài 9 (tích vectơ với một số), Bài 10 (tọa độ vectơ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.10.3"
+%% ghi_chu: "Vẽ lại hình tọa độ, bỏ phần trang trí (ảnh thành phố, máy bay)."
+\begin{ex}
+Trên màn hình ra đa của đài kiểm soát không lưu (được xem như mặt phẳng tọa độ $Oxy$ với đơn vị trên các trục tính theo ki-lô-mét), một máy bay trực thăng chuyển động thẳng đều từ thành phố $A$ có tọa độ $(900;400)$ đến thành phố $B$ có tọa độ $(300;700)$, thời gian bay quãng đường $AB$ là $4$ giờ.
+\begin{center}
+\begin{tikzpicture}[x=0.007cm,y=0.005cm]
+\draw[step=100,phu] (0,0) grid (1000,800);
+\draw[truc] (0,0)--(1060,0) node[below]{$x$ (km)};
+\draw[truc] (0,0)--(0,860) node[left]{$y$ (km)};
+\node[below left] at (0,0){$O$};
+\foreach \t in {200,400,...,800}{\node[below,font=\scriptsize] at (\t,0){$\t$};}
+\foreach \t in {200,400,...,800}{\node[left,font=\scriptsize] at (0,\t){$\t$};}
+\draw[->,thick,red] (900,400)--(300,700);
+\fill (900,400) circle (1.5pt) node[below]{$A(900;400)$};
+\fill (300,700) circle (1.5pt) node[above]{$B(300;700)$};
+\end{tikzpicture}
+\end{center}
+Gọi tọa độ của máy bay trực thăng tại thời điểm sau khi xuất phát $3$ giờ là $(a;b)$. Tính $P=a+b$.
+\shortans{1075}
+\loigiai{Sau $3$ giờ máy bay ở $M$ với $\overrightarrow{AM}=\tfrac34\overrightarrow{AB}=\tfrac34(-600;300)=(-450;225)$. $M(450;625)$, $P=1075$.}
+\end{ex}

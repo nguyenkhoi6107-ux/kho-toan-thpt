@@ -1,0 +1,41 @@
+%% ma: L10-B10-0009
+%% lop: 10
+%% chuong: 4
+%% bai: 10
+%% dang: 10.10.3
+%% loai: TLN
+%% muc: VD
+%% dap_an: "114"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 5), Phần III Câu 4"
+%% kien_thuc: "Lớp 10 Bài 9 (tích vectơ với một số), Bài 10 (tọa độ, trọng tâm, độ dài vectơ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.10.3"
+%% ghi_chu: "Vẽ lại hình tọa độ (vị trí A, B, C, G theo số liệu thật), bỏ ảnh drone."
+\begin{ex}
+Sau một đợt mưa lớn, một đội nghiên cứu môi trường sử dụng thiết bị bay không người lái (drone) để khảo sát khu vực bị ngập nước có dạng hình tam giác $ABC$. Trong mặt phẳng tọa độ $Oxy$, với đơn vị trên mỗi trục là mét, drone xuất phát từ vị trí $A(100;100)$ và bay thẳng đều với vectơ vận tốc $\overrightarrow{v_1}=(6;8)$ (m/s) trong $60$ giây thì đến vị trí $B$. Tại $B$, drone đổi hướng và tiếp tục bay thẳng đều với vectơ vận tốc $\overrightarrow{v_2}=(12;-5)$ (m/s) trong $30$ giây thì đến vị trí $C$. Sau khi khảo sát đường biên $AB$ và $BC$, drone bay thẳng từ $C$ đến trọng tâm $G$ của tam giác $ABC$ với tốc độ $15$ m/s để lấy mẫu nước.
+\begin{center}
+\begin{tikzpicture}[x=0.007cm,y=0.007cm]
+\fill[cyan!12] (100,100)--(460,580)--(820,430)--cycle;
+\draw[truc] (0,0)--(950,0) node[below]{$x$};
+\draw[truc] (0,0)--(0,660) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\draw[->,thick,blue,khuat] (100,100)--(460,580);
+\draw[->,thick,blue,khuat] (460,580)--(820,430);
+\draw[blue] (820,430)--(100,100);
+\draw[->,thick,orange,khuat] (820,430)--(460,370);
+\fill (100,100) circle (1.5pt) node[below right]{$A(100;100)$};
+\fill (460,580) circle (1.5pt) node[above]{$B$};
+\fill (820,430) circle (1.5pt) node[right]{$C$};
+\fill (460,370) circle (1.5pt) node[below]{$G$};
+\node[left,font=\scriptsize] at (270,340){$\overrightarrow{v_1}=(6;8)$};
+\node[above right,font=\scriptsize] at (640,505){$\overrightarrow{v_2}=(12;-5)$};
+\end{tikzpicture}
+\end{center}
+Hỏi tổng thời gian bay của drone kể từ lúc xuất phát đến khi đến vị trí lấy mẫu nước là bao nhiêu giây (làm tròn kết quả đến hàng đơn vị)? Bỏ qua thời gian đổi hướng của drone.
+\shortans{114}
+\loigiai{$\overrightarrow{AB}=60\overrightarrow{v_1}=(360;480)$, $B(460;580)$; $\overrightarrow{BC}=30\overrightarrow{v_2}=(360;-150)$, $C(820;430)$.
+
+$G(460;370)$, $CG=\sqrt{360^2+60^2}\approx364{,}97$ m, thời gian $\approx24{,}33$ s.
+
+Tổng thời gian $\approx60+30+24{,}33\approx114$ giây.}
+\end{ex}

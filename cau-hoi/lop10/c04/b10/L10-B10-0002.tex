@@ -1,0 +1,34 @@
+%% ma: L10-B10-0002
+%% lop: 10
+%% chuong: 4
+%% bai: 10
+%% dang: 10.10.3
+%% loai: TLN
+%% muc: TH
+%% dap_an: "31"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 1), Phần III Câu 3"
+%% kien_thuc: "Lớp 10 Bài 10 (tọa độ vectơ, vectơ bằng nhau theo tọa độ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.10.3"
+%% ghi_chu: "Vẽ lại hình minh họa tọa độ (bỏ phần trang trí ảnh biển, thuyền)."
+\begin{ex}
+Trong mặt phẳng $Oxy$, cho biết sự chuyển động của một chiếc thuyền được thể hiện như hình sau:
+\begin{center}
+\begin{tikzpicture}[x=0.17cm,y=0.1cm]
+\draw[step=5,phu] (0,0) grid (35,45);
+\draw[truc] (0,0)--(37,0) node[below]{$x$};
+\draw[truc] (0,0)--(0,47) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\foreach \t in {5,10,...,35}{\node[below,font=\scriptsize] at (\t,0){$\t$};}
+\foreach \t in {5,10,...,45}{\node[left,font=\scriptsize] at (0,\t){$\t$};}
+\draw[->,thick,red] (5,9)--(18,25);
+\draw[khuat,thick,blue] (18,25)--(31,41);
+\fill (5,9) circle (1.5pt) node[below right]{$A(5;9)$};
+\fill (18,25) circle (1.5pt) node[above left]{$B(18;25)$};
+\fill (31,41) circle (1.5pt) node[right]{$D$};
+\end{tikzpicture}
+\end{center}
+Thuyền rời bến chuyển động với vận tốc và hướng không đổi từ điểm $A(5;9)$ đến điểm $B(18;25)$ trong $10$ phút. Nếu thuyền tiếp tục giữ nguyên vận tốc và hướng đi thì tọa độ của thuyền sau $10$ phút tiếp theo là $D$. Tìm hoành độ của điểm $D$.
+\shortans{31}
+\loigiai{$\overrightarrow{BD}=\overrightarrow{AB}=(13;16)$ nên $D(31;41)$. Hoành độ của $D$ là $31$.}
+\end{ex}

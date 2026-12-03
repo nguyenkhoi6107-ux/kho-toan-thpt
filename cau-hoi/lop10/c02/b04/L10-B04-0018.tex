@@ -1,0 +1,33 @@
+%% ma: L10-B04-0018
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.5
+%% loai: TLN
+%% muc: TH
+%% dap_an: "5"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 4), Phần III Câu 1"
+%% kien_thuc: "Lớp 10 Bài 4 (giá trị lớn nhất của F = ax + by trên miền đa giác)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.4.5"
+\begin{ex}
+Cho hệ bất phương trình $\begin{cases}0\le y\le4\\x\ge0\\x-y-1\le0\\x+2y-10\le0\end{cases}$ có miền nghiệm là miền ngũ giác $ABCOE$ như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[scale=0.55]
+\draw[step=1,phu] (-1,-1) grid (7,6);
+\fill[gray!25] (0,0)--(1,0)--(4,3)--(2,4)--(0,4)--cycle;
+\draw (-1,4)--(7,4) node[right]{$d_3$};
+\draw (0,-1)--(7,6) node[right]{$d_1$};
+\draw (-1,5.5)--(7,1.5) node[right]{$d_2$};
+\draw[truc] (-1,0)--(7.4,0) node[below]{$x$};
+\draw[truc] (0,-1)--(0,6.4) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\node[below] at (1.2,0){$1$};\node[left] at (0,1){$1$};
+\node[above left] at (0,4){$C$};\node[above right] at (2,4){$B$};
+\node[below] at (4,3){$A$};\node[above left] at (1,0){$E$};
+\end{tikzpicture}
+\end{center}
+Với $(x;y)$ là nghiệm của hệ bất phương trình trên, giá trị lớn nhất của biểu thức $F(x;y)=5x-6y$ bằng bao nhiêu?
+\shortans{5}
+\loigiai{Các đỉnh $O(0;0)$, $E(1;0)$, $A(4;3)$, $B(2;4)$, $C(0;4)$. $F$ tại đó: $0$; $5$; $2$; $-14$; $-24$. Giá trị lớn nhất bằng $5$.}
+\end{ex}

@@ -1,0 +1,33 @@
+%% ma: L10-B04-0016
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.5
+%% loai: TN4
+%% muc: TH
+%% dap_an: "C"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 4), Phần I Câu 2"
+%% kien_thuc: "Lớp 10 Bài 4 (miền nghiệm của hệ, giá trị của F = ax + by tại điểm thuộc miền nghiệm)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.4.5"
+%% ghi_chu: "Gốc bị mất dấu trừ: F = 5x - 4y (khớp các phương án). Hình vẽ lại theo ước lượng hình gốc: D(-7;5,4), E(-2;-3), F(5;3). Phương án A, D tính đúng giá trị nhưng điểm nằm ngoài miền nghiệm."
+\begin{ex}
+Cho biểu thức $F=5x-4y$ với $(x;y)$ là các điểm thuộc miền nghiệm của hệ bất phương trình có miền nghiệm là tam giác $DEF$ bị gạch như hình vẽ dưới đây. Tìm khẳng định \textbf{đúng}.
+\begin{center}
+\begin{tikzpicture}[scale=0.42]
+\draw[step=1,phu] (-8,-4) grid (7,7);
+\fill[pattern=north east lines,pattern color=teal] (-7,5.4)--(-2,-3)--(5,3)--cycle;
+\draw[red] (-8,5.6)--(7,2.6);
+\draw[red] (-3.5,-4.286)--(7,4.714);
+\draw[red] (-7.595,6.4)--(-1.405,-4);
+\draw[truc] (-8,0)--(7.4,0) node[below]{$x$};
+\draw[truc] (0,-4)--(0,7.4) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\foreach \t in {-8,-6,-4,-2,2,4,6}{\node[below,font=\scriptsize,fill=white,inner sep=1pt] at (\t,0){$\t$};}
+\foreach \t in {-2,2,4,6}{\node[left,font=\scriptsize,fill=white,inner sep=1pt] at (0,\t){$\t$};}
+\node[above right] at (-7,5.4){$D$};\node[below right] at (-2,-3){$E$};\node[below] at (5,3){$F$};
+\end{tikzpicture}
+\end{center}
+\choice{$F(-3;-3)=-3$}{$F(0;0)=2$}{\True $F(2;3)=-2$}{$F(5;0)=25$}
+\loigiai{$F(0;0)=0$ nên B sai. Theo hình, các điểm $(-3;-3)$ và $(5;0)$ nằm ngoài tam giác $DEF$ nên A, D không thỏa giả thiết. Điểm $(2;3)$ thuộc miền nghiệm và $F(2;3)=10-12=-2$. Chọn C.}
+\end{ex}

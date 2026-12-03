@@ -1,0 +1,34 @@
+%% ma: L10-B11-0017
+%% lop: 10
+%% chuong: 4
+%% bai: 11
+%% dang: 10.11.5
+%% loai: TLN
+%% muc: VD
+%% dap_an: "-3,9"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 4), Phần III Câu 4"
+%% kien_thuc: "Lớp 10 Bài 9 (ba điểm thẳng hàng), Bài 10 (tọa độ), Bài 11 (điều kiện vuông góc theo tọa độ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.11.5"
+%% ghi_chu: "Vẽ lại hình sơ đồ (không theo tỉ lệ), bỏ ảnh trạm bơm."
+\begin{ex}
+Trong một khu công nghiệp với hệ tọa độ $Oxy$ (đơn vị: mét) được dùng để định vị các hạng mục xây dựng. Điểm $J(-4;5)$ là vị trí của trạm bơm nước. Hai điểm $N(5;-4)$ và $I(-6;2)$ xác định tuyến ống chính đang được lắp đặt.
+\begin{center}
+\begin{tikzpicture}
+\draw[thick,green!50!black] (0,0)--(6,0);
+\draw[khuat,blue] (2.8,0)--(2.8,1.6);
+\draw (2.8,0) rectangle (3.05,0.25);
+\fill[red] (0,0) circle (1.8pt) node[below]{$I$};
+\fill[red] (6,0) circle (1.8pt) node[below]{$N$};
+\fill (2.8,0) circle (1.5pt) node[below]{$H$};
+\fill (2.8,1.6) circle (1.5pt) node[above]{$J$ (trạm bơm nước)};
+\end{tikzpicture}
+\end{center}
+Để đảm bảo tiết kiệm vật tư và áp lực nước ổn định, kỹ sư thiết kế quyết định thi công một đoạn ống mới từ trạm bơm $J$ ra tuyến ống chính sao cho đoạn ống này vuông góc với tuyến ống chính $NI$ (để chiều dài là ngắn nhất). Gọi $H(a;b)$ là điểm nối giữa đoạn ống mới và tuyến ống chính. Tính $a+b$ (kết quả làm tròn đến hàng phần mười).
+\shortans{-3,9}
+\loigiai{$\overrightarrow{IN}=(11;-6)$, $H=I+t\overrightarrow{IN}=(-6+11t;2-6t)$. $\overrightarrow{JH}=(-2+11t;-3-6t)$.
+
+$\overrightarrow{JH}\cdot\overrightarrow{IN}=0\Leftrightarrow-22+121t+18+36t=0\Leftrightarrow t=\dfrac4{157}$.
+
+$H\left(-\dfrac{898}{157};\dfrac{290}{157}\right)$, $a+b=-\dfrac{608}{157}\approx-3{,}9$.}
+\end{ex}

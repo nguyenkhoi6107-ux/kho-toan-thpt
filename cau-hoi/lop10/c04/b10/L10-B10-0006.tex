@@ -1,0 +1,40 @@
+%% ma: L10-B10-0006
+%% lop: 10
+%% chuong: 4
+%% bai: 10
+%% dang: 10.10.3
+%% loai: TLN
+%% muc: VD
+%% dap_an: "87"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 3), Phần III Câu 3"
+%% kien_thuc: "Lớp 10 Bài 9 (tích vectơ với một số), Bài 10 (tọa độ vectơ, độ dài vectơ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.10.3"
+%% ghi_chu: "Vẽ lại hình tọa độ, bỏ phần trang trí (ảnh drone, phong cảnh)."
+\begin{ex}
+Trong một hoạt động tìm kiếm người mất tích, đội cứu hộ sử dụng thiết bị bay không người lái (drone) để khảo sát một khu vực. Trên mặt phẳng tọa độ $Oxy$ (đơn vị trên mỗi trục là mét), drone xuất phát từ vị trí $A(100;200)$, bay theo hướng của vectơ $\vec v=(3;4)$ với tốc độ $15$ m/s trong $40$ giây thì đến vị trí $B$. Tại $B$, drone nhận được tín hiệu cần hỗ trợ tại vị trí $C(1400;800)$. Drone lập tức đổi hướng, bay theo đường thẳng đến $C$ với tốc độ $20$ m/s.
+\begin{center}
+\begin{tikzpicture}[x=0.0055cm,y=0.0045cm]
+\draw[step=100,phu] (0,0) grid (1500,900);
+\draw[truc] (0,0)--(1580,0) node[below]{$x$};
+\draw[truc] (0,0)--(0,960) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\foreach \t in {200,400,...,1400}{\node[below,font=\scriptsize] at (\t,0){$\t$};}
+\foreach \t in {200,400,...,800}{\node[left,font=\scriptsize] at (0,\t){$\t$};}
+\draw[->,thick,blue,khuat] (100,200)--(460,680);
+\draw[->,thick,blue,khuat] (460,680)--(1400,800);
+\fill (100,200) circle (1.5pt) node[below right]{$A(100;200)$};
+\fill (460,680) circle (1.5pt) node[above left]{$B$};
+\fill (1400,800) circle (1.5pt) node[above]{$C(1400;800)$};
+\node[left,font=\scriptsize] at (280,440){$15$ m/s};
+\node[below,font=\scriptsize] at (930,740){$20$ m/s};
+\end{tikzpicture}
+\end{center}
+Hỏi tổng thời gian drone di chuyển từ $A$ đến $C$ qua $B$ là bao nhiêu giây (làm tròn kết quả đến hàng đơn vị)? Bỏ qua thời gian đổi hướng của drone.
+\shortans{87}
+\loigiai{$AB=15\cdot40=600$ m, $\overrightarrow{AB}=600\cdot\left(\tfrac35;\tfrac45\right)=(360;480)$, $B(460;680)$.
+
+$\overrightarrow{BC}=(940;120)$, $BC=\sqrt{940^2+120^2}\approx947{,}63$ m, thời gian $\approx47{,}38$ s.
+
+Tổng thời gian $\approx40+47{,}38\approx87$ giây.}
+\end{ex}

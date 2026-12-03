@@ -1,0 +1,34 @@
+%% ma: L10-B04-0008
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.3
+%% loai: TN4
+%% muc: TH
+%% dap_an: "A"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 2), Phần I Câu 2"
+%% kien_thuc: "Lớp 10 Bài 4 (miền nghiệm của hệ bất phương trình bậc nhất hai ẩn)"
+%% trang_thai: cho-duyet
+%% ly_do: "Sửa đề: gốc nói miền nghiệm là 'miền không bị gạch chéo' và hỏi 'điểm nào không thuộc', nhưng hình gạch chéo đúng tam giác nên có tới 3 điểm không thuộc (B, C, D). Đã sửa thành miền tam giác gạch chéo (không kể biên) và hỏi điểm thuộc miền nghiệm; cần giáo viên duyệt."
+%% ghi_chu: "Hình vẽ lại: d1: y = -2x + 1, d2: y = x/2 + 1, d3: y = 3x + 6; tam giác đỉnh (-2;0), (-1;3), (0;1)."
+\begin{ex}
+Cho miền nghiệm của một hệ bất phương trình là miền tam giác bị gạch chéo (không kể biên) như hình vẽ dưới đây.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\fill[pattern=north east lines,pattern color=violet] (-2,0)--(-1,3)--(0,1)--cycle;
+\draw[truc] (-3,0)--(1.6,0) node[below]{$x$};
+\draw[truc] (0,-0.8)--(0,3.8) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\draw[thick,green!50!black] (-1.3,3.6)--(0.8,-0.6) node[right]{$d_1$};
+\draw[thick,blue] (-2.8,-0.4)--(1.4,1.7) node[right]{$d_2$};
+\draw[thick,green!50!black] (-2.25,-0.75) node[left]{$d_3$}--(-0.8,3.6);
+\draw[khuat] (-1,3)--(0,3) node[right]{$3$};
+\draw[khuat] (-1,3)--(-1,0) node[below]{$-1$};
+\node[above left] at (-2,0){$-2$};
+\node[right] at (0,1){$1$};
+\end{tikzpicture}
+\end{center}
+Điểm nào thuộc miền nghiệm của hệ?
+\choice{\True $A(-1;1)$}{$B(-2;2)$}{$C(1;6)$}{$D(-3;3)$}
+\loigiai{Miền nghiệm: $y<-2x+1$, $y>\tfrac12x+1$, $y<3x+6$. Điểm $A(-1;1)$: $1<3$, $1>\tfrac12$, $1<3$ đều đúng. $B$, $D$ không thỏa $y<3x+6$; $C$ không thỏa $y<-2x+1$. Chọn A.}
+\end{ex}

@@ -1,0 +1,41 @@
+%% ma: L10-B04-0014
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.5
+%% loai: DS
+%% muc: [NB, NB, TH, VD]
+%% dap_an: "SSĐĐ"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 3), Phần II Câu 2"
+%% kien_thuc: "Lớp 10 Bài 4 (miền nghiệm của hệ từ hình vẽ, giá trị lớn nhất của F = ax + by)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất 10.4.5"
+%% ghi_chu: "Vẽ lại hình: miền tam giác không bị gạch có đỉnh (0;0), (1;1), (0;3); phần gạch là phần bị loại của từng bất phương trình."
+\begin{ex}
+Miền nghiệm của một hệ bất phương trình là miền không bị gạch (kể cả biên) trong hình bên dưới. Xét tính đúng sai của các khẳng định sau:
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+\begin{scope}
+\clip (-2,-1) rectangle (4,5.5);
+\fill[pattern=north west lines,pattern color=red!60] (-2,-1) rectangle (0,5.5);
+\fill[pattern=north east lines,pattern color=blue!60] (-1,-1)--(4,4)--(4,-1)--cycle;
+\fill[pattern=horizontal lines,pattern color=blue!60] (-1.25,5.5)--(4,5.5)--(4,-1)--(2,-1)--cycle;
+\draw[thick] (-1,-1)--(4,4);
+\draw[thick] (-1.25,5.5)--(2,-1);
+\end{scope}
+\draw[truc] (-2,0)--(4.3,0) node[below]{$x$};
+\draw[truc] (0,-1)--(0,5.8) node[left]{$y$};
+\node[below left,fill=white,inner sep=1pt] at (0,0){$O$};
+\foreach \t in {1,2,3,4}{\node[below,font=\scriptsize] at (\t,0){$\t$};}
+\foreach \t in {1,2,...,5}{\node[left,font=\scriptsize,fill=white,inner sep=1pt] at (0,\t){$\t$};}
+\end{tikzpicture}
+\end{center}
+\choiceTF{Hệ bất phương trình chỉ có đúng $3$ nghiệm}{Điểm $M(2;0)$ thuộc miền nghiệm của hệ bất phương trình}{\True Miền không bị gạch trong hình (kể cả biên) là miền nghiệm của hệ $\begin{cases}x-y\le0\\2x+y\le3\\x\ge0\end{cases}$}{\True Giá trị lớn nhất của biểu thức $F(x;y)=5x+y$ khi $(x;y)$ thỏa mãn hệ bất phương trình trên là $6$}
+\loigiai{a) Sai: miền nghiệm là tam giác nên có vô số nghiệm.
+
+b) Sai: $M(2;0)$ không thỏa $2x+y\le3$.
+
+c) Đúng: miền tam giác có các đỉnh $O(0;0)$, $(1;1)$, $(0;3)$, giới hạn bởi $y=x$, $2x+y=3$, $x=0$ và chứa điểm $(0{,}2;1)$ thỏa hệ.
+
+d) Đúng: $F(0;0)=0$, $F(1;1)=6$, $F(0;3)=3$; giá trị lớn nhất là $6$.}
+\end{ex}

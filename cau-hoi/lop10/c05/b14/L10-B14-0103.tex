@@ -1,0 +1,32 @@
+%% ma: L10-B14-0103
+%% lop: 10
+%% chuong: 5
+%% bai: 14
+%% dang: 10.14.13
+%% loai: TLN
+%% muc: VD
+%% dap_an: "1,43"
+%% nguon: "41767383-de-on-tap-cuoi-ki-1-toan-10-nam-2026-2027-truong-thpt-thu-duc-tp-hcm.pdf (M12, Đề ôn HK1 Toán 10 THPT Thủ Đức, Đề số 1), Phần III Câu 5"
+%% kien_thuc: "Lớp 10 Bài 13 (số trung bình), Bài 14 (phương sai, độ lệch chuẩn)"
+%% trang_thai: chinh-thuc
+\begin{ex}
+Hưởng ứng phong trào bảo vệ môi trường, một trường THPT tiến hành khảo sát $40$ học sinh về số ngày sử dụng xe đạp để đến trường trong một tuần. Kết quả khảo sát được biểu diễn trong biểu đồ cột dưới đây.
+\begin{center}
+\begin{tikzpicture}[x=0.9cm,y=0.25cm]
+\foreach \t in {2,4,...,14}{\draw[phu] (-0.6,\t)--(5.6,\t);\node[left,font=\scriptsize] at (-0.6,\t){$\t$};}
+\draw[truc] (-0.6,0)--(5.9,0) node[right]{\scriptsize Số ngày};
+\draw[truc] (-0.6,0)--(-0.6,15.5) node[above]{\scriptsize Số học sinh};
+\node[left,font=\scriptsize] at (-0.6,0){$0$};
+\foreach \x/\h in {0/4,1/6,2/8,3/12,4/6,5/4}{
+\fill[green!50!black!60] (\x-0.3,0) rectangle (\x+0.3,\h);
+\node[above,font=\scriptsize] at (\x,\h){$\h$};
+\node[below,font=\scriptsize] at (\x,0){$\x$};}
+\node[font=\small\bfseries] at (2.5,19.5){Số ngày sử dụng xe đạp đến trường};
+\end{tikzpicture}
+\end{center}
+Tính độ lệch chuẩn của mẫu số liệu được biểu diễn trong biểu đồ trên (làm tròn kết quả đến hàng phần trăm).
+\shortans{1,43}
+\loigiai{$\overline x=\dfrac{0\cdot4+1\cdot6+2\cdot8+3\cdot12+4\cdot6+5\cdot4}{40}=\dfrac{102}{40}=2{,}55$.
+
+$s^2=\dfrac{0\cdot4+1\cdot6+4\cdot8+9\cdot12+16\cdot6+25\cdot4}{40}-2{,}55^2=8{,}55-6{,}5025=2{,}0475$; $s\approx1{,}43$.}
+\end{ex}
