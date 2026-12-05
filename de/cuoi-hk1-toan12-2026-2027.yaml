@@ -1,0 +1,42 @@
+# Đề kiểm tra cuối HK1 – NH 2026-2027 – Toán 12 CB – 90 phút (kiến thức đến hết tuần 15 PPCT)
+# Theo ma trận giáo viên gửi 05/12/2026. Ô kho thiếu → thay câu gần nhất (giáo viên chọn), đánh dấu "THAY".
+ten: "ĐỀ KIỂM TRA CUỐI HỌC KỲ 1 – NĂM HỌC 2026-2027\\\\ MÔN TOÁN – LỚP 12 – Thời gian làm bài: 90 phút"
+hat_giong: 1
+phan:
+  - so: I
+    tieu_de: "Câu trắc nghiệm nhiều phương án lựa chọn."
+    loai: TN4
+    dong:
+      # Bài 1 Cực trị – Hiểu (chỉ dạng cực trị, không lấy đơn điệu)
+      - {lop: 12, bai: [1], muc: TH, so: 1, ma: [L12-B01-0008, L12-B01-0010, L12-B01-0014, L12-B01-0015, L12-B01-0022, L12-B01-0027, L12-B01-0036, L12-B01-0037, L12-B01-0040, L12-B01-0042, L12-B01-0044]}
+      - {lop: 12, bai: [2], muc: NB, so: 1}
+      - {lop: 12, bai: [3], muc: NB, so: 1}
+      - {lop: 12, bai: [4], muc: NB, so: 1}
+      - {lop: 12, bai: [4], muc: TH, so: 1}   # THAY: ma trận Bài 4 Biết 2 câu, kho chỉ có 1
+      - {lop: 12, bai: [7], muc: NB, so: 1}
+      - {lop: 12, bai: [7], muc: TH, so: 1}
+      - {lop: 12, bai: [8], muc: NB, so: 2}
+      - {lop: 12, bai: [8], muc: TH, so: 1}
+      - {lop: 12, bai: [9], muc: TH, so: 1}   # THAY: ma trận Bài 9 Biết, kho chỉ có Hiểu
+      - {lop: 12, bai: [10], muc: TH, so: 1}
+  - so: II
+    tieu_de: "Câu trắc nghiệm đúng sai."
+    loai: DS
+    dong:
+      # THAY (Chương 1): ma trận rải ý qua Bài 2–5; kho mỗi câu DS thuộc 1 bài → 1 câu Bài 2 + 1 câu Bài 4
+      - {lop: 12, bai: [2], muc: VD, so: 1, ma: [L12-B02-0001, L12-B02-0008]}   # B-H-H-VDT
+      - {lop: 12, bai: [4], muc: NB, so: 1, ma: [L12-B04-0010]}                 # B-H-B-VDT
+      # Chương 2: B-B-H-VDT, khớp mức ma trận (ý Bài 7 gộp vào câu Bài 8)
+      - {lop: 12, bai: [8], muc: NB, so: 1, ma: [L12-B08-0020, L12-B08-0050, L12-B08-0059, L12-B08-0060, L12-B08-0061]}
+      # THAY (Chương 3): ma trận B-B-H-VDT (Bài 9+10), kho chỉ có câu Bài 10 H-VDT-VDT-VDT
+      - {lop: 12, bai: [10], muc: VD, so: 1, ma: [L12-B10-0007]}
+  - so: III
+    tieu_de: "Câu trắc nghiệm trả lời ngắn."
+    loai: TLN
+    dong:
+      - {lop: 12, bai: [1], muc: VD, so: 1, ma: [L12-B01-0001]}   # THAY: Bài 1 Hiểu → VDT (cực trị)
+      - {lop: 12, bai: [5], muc: VD, so: 1}    # THAY: Bài 2 VDT (kho không có TLN Bài 2) → Bài 5 VDT (tối ưu thực tiễn)
+      - {lop: 12, bai: [5], muc: VDC, so: 1}
+      - {lop: 12, bai: [7], muc: VD, so: 1}    # THAY: Bài 7 Hiểu → VDT
+      - {lop: 12, bai: [8], muc: VD, so: 1}    # THAY: Bài 8 VDC → VDT
+      - {lop: 12, bai: [9], muc: VD, so: 1}

@@ -194,7 +194,8 @@ def cmd_ghep_de(a):
         chon = []
         for d in ph["dong"]:
             q = argparse.Namespace(lop=d.get("lop"), bai=d.get("bai"), loai=ph["loai"], muc=d.get("muc"), dang=d.get("dang"))
-            kho = sorted(p for p in (GOC / "cau-hoi").rglob("*.tex") if khop(doc_nhan(p), q) and p not in chon)
+            kho = sorted(p for p in (GOC / "cau-hoi").rglob("*.tex") if khop(doc_nhan(p), q) and p not in chon
+                         and (not d.get("ma") or p.stem in d["ma"]))  # ma: chỉ chọn trong các mã câu này
             if len(kho) < d["so"]:
                 thieu.append(f"{ph['loai']} lớp {d.get('lop')} bài {d.get('bai')} mức {d.get('muc')}: cần {d['so']}, có {len(kho)}")
             chon += rnd.sample(kho, min(d["so"], len(kho)))
