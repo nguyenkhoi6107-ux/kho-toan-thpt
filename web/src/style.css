@@ -231,3 +231,5 @@ details.how summary{cursor:pointer;font-weight:500}
 .tex-table td{padding:5px 12px;vertical-align:middle;white-space:nowrap}
 .tex-table.ruled td{border:1px solid #333}
 .tex-table td.a-l{text-align:left} .tex-table td.a-r{text-align:right} .tex-table td.a-c{text-align:center}
+
+.hinh-pa { max-width: 100%; height: auto; vertical-align: top; }

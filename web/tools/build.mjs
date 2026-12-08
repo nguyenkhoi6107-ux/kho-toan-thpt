@@ -143,6 +143,14 @@ function parseQuestion(file, rel) {
   q.loigiai = sol.text.replace(/\n{3,}/g, '\n\n').trim();
   q.hinh = stem.figs.map((tex, i) => ({ id: `${q.ma}-q${i + 1}`, tex }));
   q.hinh_lg = sol.figs.map((tex, i) => ({ id: `${q.ma}-s${i + 1}`, tex }));
+  // hình nằm trong phương án / ý Đúng-Sai: giữ đúng vị trí bằng \hinhve{id}
+  q.hinh_pa = [];
+  const hinhTrongPa = (s) => s.replace(/(\\begin\{center\}\s*)?(\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\})(\s*\\end\{center\})?/g, (m, a, tex) => {
+    const id = `${q.ma}-p${q.hinh_pa.length + 1}`;
+    q.hinh_pa.push({ id, tex });
+    return `\\hinhve{${id}}`;
+  });
+  q.choices = q.choices.map(hinhTrongPa); q.tf = q.tf.map(hinhTrongPa);
   q.latex = raw;
   // kiểm tra nhẹ
   if (!['TN4', 'DS', 'TLN', 'TL'].includes(q.loai)) warn(`${q.ma}: loại câu lạ "${q.loai}"`);
@@ -283,7 +291,7 @@ fs.copyFileSync(path.join(WEB, 'node_modules', 'qrcode-generator', 'qrcode.js'),
 const figDir = path.join(OUT, 'hinh');
 const figPre = config.figure_preamble;
 const todo = [];
-for (const q of questions) for (const f of [...q.hinh, ...q.hinh_lg]) {
+for (const q of questions) for (const f of [...q.hinh, ...q.hinh_lg, ...q.hinh_pa]) {
   const pre = path.join(SRC, 'hinh', f.id + '.svg');           // SVG dựng sẵn, commit trong kho
   const gen = path.join(figDir, f.id + '.svg');
   if (exists(pre)) { fs.copyFileSync(pre, gen); f.svg = `hinh/${f.id}.svg`; }
@@ -330,10 +338,15 @@ if (todo.length) {
   }
 }
 // Gắn mã nội dung vào đường dẫn hình: hình đổi thì đường dẫn đổi, trình duyệt không dùng lại bản cũ trong bộ nhớ đệm.
-for (const q of questions) for (const f of [...q.hinh, ...q.hinh_lg]) {
+for (const q of questions) for (const f of [...q.hinh, ...q.hinh_lg, ...q.hinh_pa]) {
   if (f.svg === undefined || f.svg === null) { f.svg = null; continue; }
   const v = crypto.createHash('sha1').update(fs.readFileSync(path.join(OUT, f.svg))).digest('hex').slice(0, 10);
   f.svg += '?v=' + v;
+}
+
+for (const q of questions) {
+  const gan = (s) => q.hinh_pa.reduce((t, f) => t.replace(`\\hinhve{${f.id}}`, () => `\\hinhve{${f.svg || ''}}`), s);
+  q.choices = q.choices.map(gan); q.tf = q.tf.map(gan);
 }
 
 let commit = process.env.GITHUB_SHA ? process.env.GITHUB_SHA.slice(0, 7) : '';

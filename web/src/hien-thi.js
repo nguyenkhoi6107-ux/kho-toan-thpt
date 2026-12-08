@@ -132,6 +132,8 @@ function tabularHtml(spec, body) {
 const skipWsIdx = (s, i) => { while (i < s.length && /\s/.test(s[i])) i++; return i; };
 const ENV = /^\\begin\{(align\*?|equation\*?|gather\*?|multline\*?|cases|array|matrix|pmatrix|vmatrix)\}/;
 const RICH = new Map();
+// Thư mục gốc của site (nơi đặt file này), để đường dẫn hình đúng cả ở trang con.
+const GOC_SITE = new URL('.', document.currentScript.src).href;
 
 function renderRich(src) {
   if (!src) return '';
@@ -160,6 +162,10 @@ function renderRichRaw(src) {
     if (c === '\\' && (s[i + 1] === '[' || s[i + 1] === '(')) {
       const close = s[i + 1] === '[' ? '\\]' : '\\)'; const j = s.indexOf(close, i + 2);
       if (j > 0) { flush(); out.push(katexHtml(s.slice(i + 2, j), s[i + 1] === '[')); i = j + 2; continue; }
+    }
+    if (s.startsWith('\\hinhve{', i)) { // hình trong phương án (build.mjs tạo ra)
+      const [p, e] = braceArg(s, i + 7);
+      flush(); out.push(p ? '<img class="hinh-pa" alt="Hình của phương án" src="' + esc(new URL(p, GOC_SITE).href) + '">' : '<i>(Hình đang được dựng)</i>'); i = e; continue;
     }
     if (s.startsWith('\\begin{tabular}', i)) {
       const j = s.indexOf('\\end{tabular}', i);
