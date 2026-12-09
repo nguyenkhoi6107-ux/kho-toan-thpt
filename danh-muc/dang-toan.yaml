@@ -706,3 +706,5 @@
 11.13.4: {ten: "Mặt phẳng song song với đáy hình chóp: diện tích hình tạo bởi các giao tuyến", trang_thai: da-duyet}
 11.14.5: {ten: "Đúng/Sai: quan hệ song song và phép chiếu song song trong hình lăng trụ", trang_thai: da-duyet}
 11.17.6: {ten: "Nhận biết hàm số liên tục, gián đoạn qua đồ thị", trang_thai: da-duyet}
+# --- Đề xuất từ Cụm trường Hưng Yên 2025 (Câu 28), ngày 09/12/2026 ---
+12.15.26: {ten: "Hai đường thẳng cắt nhau: tìm điểm trên một đường thẳng cách giao điểm một khoảng cho trước", trang_thai: de-xuat}
