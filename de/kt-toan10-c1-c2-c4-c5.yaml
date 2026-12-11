@@ -1,0 +1,49 @@
+# Đề kiểm tra Toán 10 – Chương 1, 2, 4, 5 (giáo viên yêu cầu 11/12/2026)
+# Tỉ lệ chương (theo điểm): C1 10% (1đ), C2 35% (3,5đ), C4 35% (3,5đ), C5 20% (2đ)
+# Tỉ lệ mức (theo điểm): NB 35% (3,5đ), TH 35% (3,5đ), VD 20% (2đ), VDC 10% (1đ)
+# Cấu trúc: 12 TN × 0,25 = 3đ; 2 Đ/S × 1đ = 2đ (mỗi ý 0,25); 4 TLN × 0,5 = 2đ; 3 TL × 1đ = 3đ
+#   Phần I : C1 NB+TH | C2 3NB+TH | C4 3NB+TH | C5 NB+TH   → NB 2đ, TH 1đ
+#   Phần II: C2 (B-B-H-VD) | C4 (B-B-H-VD)                → NB 1đ, TH 0,5đ, VD 0,5đ
+#   Phần III: C1 TH | C2 VD | C4 VD | C5 NB                → NB 0,5đ, TH 0,5đ, VD 1đ
+#   Phần IV: C2 TH 1đ | C4 a) TH 0,5đ + b) VD 0,5đ | C5 VDC 1đ
+# Tổng mức: NB 3,5 – TH 3,5 – VD 2 – VDC 1. Tổng chương: C1 1 – C2 3,5 – C4 3,5 – C5 2.
+# Phần IV C2, C4 là câu Claude soạn mới (L10-B04-0023, L10-B11-0023), đang chờ giáo viên duyệt.
+ten: "ĐỀ KIỂM TRA – MÔN TOÁN – LỚP 10\\\\ Nội dung: Chương 1, 2, 4, 5 – Thời gian làm bài: 90 phút"
+hat_giong: 1
+phan:
+  - so: I
+    tieu_de: "Câu trắc nghiệm nhiều phương án lựa chọn (12 câu, mỗi câu 0,25 điểm)."
+    loai: TN4
+    dong:
+      - {lop: 10, bai: [1, 2], muc: NB, so: 1}
+      - {lop: 10, bai: [1, 2], muc: TH, so: 1}
+      - {lop: 10, bai: [3], muc: NB, so: 1}
+      - {lop: 10, bai: [4], muc: NB, so: 2, ma: [L10-B04-0005, L10-B04-0013]}   # tránh 0005/0009 là biến thể thay số của nhau
+      - {lop: 10, bai: [3, 4], muc: TH, so: 1}
+      - {lop: 10, bai: [7], muc: NB, so: 1}
+      - {lop: 10, bai: [10], muc: NB, so: 1}
+      - {lop: 10, bai: [11], muc: NB, so: 1}
+      - {lop: 10, bai: [8, 9], muc: TH, so: 1}
+      - {lop: 10, bai: [12, 13, 14], muc: NB, so: 1}
+      - {lop: 10, bai: [13, 14], muc: TH, so: 1}
+  - so: II
+    tieu_de: "Câu trắc nghiệm đúng sai (2 câu, mỗi ý đúng 0,25 điểm)."
+    loai: DS
+    dong:
+      - {lop: 10, bai: [4], muc: VD, so: 1, ma: [L10-B04-0010, L10-B04-0014, L10-B04-0021]}   # NB-NB-TH-VD
+      - {lop: 10, bai: [11], muc: VD, so: 1, ma: [L10-B11-0007, L10-B11-0011, L10-B11-0021]}  # NB-NB-TH-VD
+  - so: III
+    tieu_de: "Câu trắc nghiệm trả lời ngắn (4 câu, mỗi câu 0,5 điểm)."
+    loai: TLN
+    dong:
+      - {lop: 10, bai: [1, 2], muc: TH, so: 1}
+      - {lop: 10, bai: [4], muc: VD, so: 1}
+      - {lop: 10, bai: [9, 10, 11], muc: VD, so: 1}
+      - {lop: 10, bai: [13, 14], muc: NB, so: 1}
+  - so: IV
+    tieu_de: "Tự luận (3 câu, mỗi câu 1 điểm)."
+    loai: TL
+    dong:
+      - {lop: 10, bai: [4], muc: TH, so: 1, ma: [L10-B04-0023]}
+      - {lop: 10, bai: [11], muc: VD, so: 1, ma: [L10-B11-0023]}
+      - {lop: 10, bai: [13], muc: VDC, so: 1, ma: [L10-B13-0005]}

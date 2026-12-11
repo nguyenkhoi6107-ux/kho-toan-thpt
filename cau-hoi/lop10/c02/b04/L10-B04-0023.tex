@@ -1,0 +1,39 @@
+%% ma: L10-B04-0023
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.5
+%% loai: TL
+%% muc: TH
+%% dap_an: "-"
+%% nguon: "Claude soạn mới cho đề kiểm tra chương 1, 2, 4, 5 Toán 10 (11/12/2026)"
+%% kien_thuc: "Lớp 10 Bài 3 (miền nghiệm bất phương trình bậc nhất hai ẩn), Bài 4 (miền nghiệm của hệ, đỉnh của miền đa giác)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu Claude soạn mới (kho chưa có câu tự luận Chương 2), cần giáo viên duyệt."
+%% ghi_chu: "Ý a 0,5 điểm, ý b 0,5 điểm."
+\begin{ex}
+Cho hệ bất phương trình $\begin{cases}x+y\le5\\x-2y\ge-4\\x\ge0\\y\ge0\end{cases}$.
+
+a) Biểu diễn miền nghiệm của hệ bất phương trình trên mặt phẳng tọa độ $Oxy$.
+
+b) Tìm tọa độ các đỉnh của miền nghiệm.
+\loigiai{a) Vẽ các đường thẳng $d_1\colon x+y=5$ (qua $(5;0)$, $(0;5)$), $d_2\colon x-2y=-4$ (qua $(-4;0)$, $(0;2)$) và hai trục tọa độ. Điểm $(1;1)$ thỏa cả bốn bất phương trình. Miền nghiệm là tứ giác $OABC$ được tô trong hình (kể cả biên).
+\begin{center}
+\begin{tikzpicture}[scale=0.6]
+\fill[blue!15] (0,0)--(5,0)--(2,3)--(0,2)--cycle;
+\draw[thick,blue] (0,0)--(5,0)--(2,3)--(0,2)--cycle;
+\draw (-0.5,5.5)--(6,-1) node[right]{$d_1$};
+\draw (-1,1.5)--(6,5) node[right]{$d_2$};
+\draw[truc] (-1,0)--(6.5,0) node[below]{$x$};
+\draw[truc] (0,-1)--(0,5.8) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\node[below left] at (5,0){$A(5;0)$};
+\node[above=2pt] at (2,3){$B(2;3)$};
+\node[left] at (0,2){$C(0;2)$};
+\end{tikzpicture}
+\end{center}
+
+b) Giao của $d_1$ và $d_2$: $\begin{cases}x+y=5\\x-2y=-4\end{cases}\Leftrightarrow\begin{cases}x=2\\y=3\end{cases}$.
+
+Các đỉnh của miền nghiệm: $O(0;0)$, $A(5;0)$, $B(2;3)$, $C(0;2)$.}
+\end{ex}
