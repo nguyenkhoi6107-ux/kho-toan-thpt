@@ -1,0 +1,42 @@
+# Đề kiểm tra Toán 12 – 90 phút – Chương I, II, III (KNTT). Theo cấu trúc giáo viên gửi 11/12/2026,
+# có điều chỉnh: Tự luận hạ từ Vận dụng xuống Hiểu, 3 câu × 1,0 điểm.
+# Câu "MỚI" = Claude soạn để lấp ô kho thiếu, đang cho-duyet → giáo viên duyệt xong thì lệnh ghep-de chạy được trực tiếp.
+ten: "ĐỀ KIỂM TRA – MÔN TOÁN – LỚP 12\\\\ Chương I, II, III – Thời gian làm bài: 90 phút"
+hat_giong: 1
+phan:
+  - so: I
+    tieu_de: "Câu trắc nghiệm nhiều phương án lựa chọn (12 câu × 0,25 điểm = 3,0 điểm)."
+    loai: TN4
+    dong:
+      - {lop: 12, bai: [1], muc: NB, so: 1, ma: [L12-B01-0021, L12-B01-0033, L12-B01-0034]}   # tính đơn điệu (L12-B01-0005 gắn dạng 12.1.3 nhưng hỏi số cực trị nên không lấy)
+      - {lop: 12, bai: [1], muc: NB, so: 1, dang: "12.1.11"}   # cực trị
+      - {lop: 12, bai: [2], muc: NB, so: 1}
+      - {lop: 12, bai: [3], muc: NB, so: 1}
+      - {lop: 12, bai: [4], muc: NB, so: 1}
+      - {lop: 12, bai: [6], muc: NB, so: 1}
+      - {lop: 12, bai: [7], muc: NB, so: 1, dang: "12.7.5"}   # tách dạng để 2 câu Bài 7 không cùng kiểu
+      - {lop: 12, bai: [7], muc: NB, so: 1, dang: "12.7.1"}
+      - {lop: 12, bai: [8], muc: NB, so: 2}
+      - {lop: 12, bai: [9], muc: NB, so: 1, ma: [L12-B09-0007]}    # MỚI: kho chưa có TN4 Biết Chương III
+      - {lop: 12, bai: [10], muc: NB, so: 1, ma: [L12-B10-0009]}   # MỚI
+  - so: II
+    tieu_de: "Câu trắc nghiệm đúng sai (2 câu × 1,0 điểm = 2,0 điểm)."
+    loai: DS
+    dong:
+      - {lop: 12, bai: [8], muc: NB, so: 1, ma: [L12-B08-0052, L12-B08-0056, L12-B08-0057]}  # 2 ý Biết + 2 ý Hiểu
+      - {lop: 12, bai: [10], muc: NB, so: 1, ma: [L12-B10-0010]}  # MỚI: kho chưa có câu Đ/S 2 Biết + 2 Hiểu ở Chương I, III
+  - so: III
+    tieu_de: "Câu trắc nghiệm trả lời ngắn (4 câu × 0,5 điểm = 2,0 điểm)."
+    loai: TLN
+    dong:
+      - {lop: 12, bai: [4, 5], muc: TH, so: 1}
+      - {lop: 12, bai: [8], muc: TH, so: 1, ma: [L12-B08-0067, L12-B08-0069, L12-B08-0073]}   # tránh dạng hình bình hành (đã có ở Tự luận)
+      - {lop: 12, bai: [5], muc: VD, so: 1}      # bài toán thực tế
+      - {lop: 12, bai: [9], muc: VD, so: 1, ma: [L12-B09-0004]}
+  - so: IV
+    tieu_de: "Tự luận (3 câu × 1,0 điểm = 3,0 điểm)."
+    loai: TL
+    dong:
+      - {lop: 12, bai: [1], muc: TH, so: 1, ma: [L12-B01-0049]}   # MỚI
+      - {lop: 12, bai: [8], muc: TH, so: 1, ma: [L12-B08-0197]}   # MỚI
+      - {lop: 12, bai: [9], muc: TH, so: 1, ma: [L12-B09-0008]}   # MỚI – bài toán thực tế

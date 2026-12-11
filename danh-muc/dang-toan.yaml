@@ -708,3 +708,7 @@
 11.17.6: {ten: "Nhận biết hàm số liên tục, gián đoạn qua đồ thị", trang_thai: da-duyet}
 # --- Đề xuất từ Cụm trường Hưng Yên 2025 (Câu 28), ngày 09/12/2026 ---
 12.15.26: {ten: "Hai đường thẳng cắt nhau: tìm điểm trên một đường thẳng cách giao điểm một khoảng cho trước", trang_thai: da-duyet}
+# --- Đề xuất khi soạn đề kiểm tra Toán 12 (Chương I–III) theo ma trận giáo viên gửi 11/12/2026 ---
+12.1.28: {ten: "Tìm khoảng đơn điệu và cực trị của hàm số bậc ba (tự luận)", trang_thai: de-xuat}
+12.10.3: {ten: "Độ lệch chuẩn từ phương sai của mẫu số liệu ghép nhóm", trang_thai: de-xuat}
+12.10.4: {ten: "Mẫu số liệu ghép nhóm: cỡ mẫu, giá trị đại diện, số trung bình, độ lệch chuẩn (Đúng/Sai)", trang_thai: de-xuat}

@@ -1,0 +1,34 @@
+%% ma: L12-B09-0008
+%% lop: 12
+%% chuong: 3
+%% bai: 9
+%% dang: 12.9.3
+%% loai: TL
+%% muc: TH
+%% dap_an: "-"
+%% nguon: "Claude soạn mới theo ma trận đề giáo viên gửi 11/12/2026"
+%% kien_thuc: "Bài 9 (khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu do Claude soạn mới để lấp ô ma trận kho còn thiếu (11/12/2026), cần giáo viên duyệt nội dung và mức độ"
+%% ghi_chu: "Câu tự luận bài toán thực tế soạn mới (1,0 điểm, mức Hiểu); chờ giáo viên duyệt. Kiểm bằng Python: n = 50, Q1 = 8,75, Q3 = 18,125, ΔQ = 9,375."
+\begin{ex}
+\textbf{(1,0 điểm)} Một trạm xe buýt khảo sát thời gian chờ xe (đơn vị: phút) của $50$ hành khách và thu được kết quả sau:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Thời gian chờ & $[0;5)$ & $[5;10)$ & $[10;15)$ & $[15;20)$ & $[20;25)$\\\hline
+Số hành khách & $5$ & $10$ & $15$ & $12$ & $8$\\\hline
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*)]
+\item Tìm khoảng biến thiên của mẫu số liệu ghép nhóm trên.
+\item Tìm khoảng tứ phân vị của mẫu số liệu ghép nhóm trên.
+\end{enumerate}
+\loigiai{a) Khoảng biến thiên $R=25-0=25$ (phút). \hfill\textit{(0,25 điểm)}
+
+b) $n=50$. $\dfrac n4=12{,}5$ thuộc nhóm $[5;10)$ (tần số tích lũy trước đó là $5$): $Q_1=5+\dfrac{12{,}5-5}{10}\cdot5=8{,}75$. \hfill\textit{(0,25 điểm)}
+
+$\dfrac{3n}4=37{,}5$ thuộc nhóm $[15;20)$ (tần số tích lũy trước đó là $30$): $Q_3=15+\dfrac{37{,}5-30}{12}\cdot5=18{,}125$. \hfill\textit{(0,25 điểm)}
+
+Khoảng tứ phân vị $\Delta_Q=Q_3-Q_1=18{,}125-8{,}75=9{,}375$ (phút). \hfill\textit{(0,25 điểm)}}
+\end{ex}

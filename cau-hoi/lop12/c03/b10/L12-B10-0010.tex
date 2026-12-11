@@ -1,0 +1,31 @@
+%% ma: L12-B10-0010
+%% lop: 12
+%% chuong: 3
+%% bai: 10
+%% dang: 12.10.4
+%% loai: DS
+%% muc: [NB, NB, TH, TH]
+%% dap_an: "ĐSĐS"
+%% nguon: "Claude soạn mới theo ma trận đề giáo viên gửi 11/12/2026"
+%% kien_thuc: "Bài 10 (cỡ mẫu, giá trị đại diện, số trung bình, phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu do Claude soạn mới để lấp ô ma trận kho còn thiếu (11/12/2026), cần giáo viên duyệt nội dung và mức độ"
+%% ghi_chu: "Câu soạn mới, dạng mới 12.10.4 đề xuất; chờ giáo viên duyệt. Kiểm bằng Python: n = 20, trung bình 17,8, phương sai 15,16, độ lệch chuẩn ≈ 3,894."
+\begin{ex}
+Chiều cao (đơn vị: cm) của $20$ cây giống trong một vườn ươm được thống kê trong bảng sau:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|}\hline
+Chiều cao & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$\\\hline
+Số cây & $4$ & $6$ & $7$ & $3$\\\hline
+\end{tabular}
+\end{center}
+\choiceTF{\True Cỡ mẫu của mẫu số liệu ghép nhóm trên là $n=20$}{Giá trị đại diện của nhóm $[14;18)$ là $18$}{\True Số trung bình của mẫu số liệu ghép nhóm trên là $17{,}8$ cm}{Độ lệch chuẩn của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần trăm) là $3{,}98$ cm}
+\loigiai{a) Đúng: $n=4+6+7+3=20$.
+
+b) Sai: giá trị đại diện của nhóm $[14;18)$ là $\dfrac{14+18}2=16$.
+
+c) Đúng: các giá trị đại diện là $12;16;20;24$, nên $\overline x=\dfrac{4\cdot12+6\cdot16+7\cdot20+3\cdot24}{20}=\dfrac{356}{20}=17{,}8$.
+
+d) Sai: $s^2=\dfrac{4\cdot12^2+6\cdot16^2+7\cdot20^2+3\cdot24^2}{20}-17{,}8^2=332-316{,}84=15{,}16$, nên $s=\sqrt{15{,}16}\approx3{,}89$ cm.}
+\end{ex}

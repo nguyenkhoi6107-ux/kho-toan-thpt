@@ -1,0 +1,26 @@
+%% ma: L12-B09-0007
+%% lop: 12
+%% chuong: 3
+%% bai: 9
+%% dang: 12.9.3
+%% loai: TN4
+%% muc: NB
+%% dap_an: "B"
+%% nguon: "Claude soạn mới theo ma trận đề giáo viên gửi 11/12/2026"
+%% kien_thuc: "Bài 9 (nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu do Claude soạn mới để lấp ô ma trận kho còn thiếu (11/12/2026), cần giáo viên duyệt nội dung và mức độ"
+%% ghi_chu: "Câu soạn mới, chờ giáo viên duyệt. Kiểm bằng Python: n = 40, n/4 = 10, tần số tích lũy 5; 14 nên Q1 thuộc [20;40)."
+\begin{ex}
+Thời gian tự học mỗi ngày (đơn vị: phút) của $40$ học sinh được cho trong bảng sau:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Thời gian & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$\\\hline
+Số học sinh & $5$ & $9$ & $12$ & $10$ & $4$\\\hline
+\end{tabular}
+\end{center}
+Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm trên thuộc nhóm nào?
+\choice{$[0;20)$}{\True $[20;40)$}{$[40;60)$}{$[60;80)$}
+\loigiai{Cỡ mẫu $n=40$, $\dfrac n4=10$. Tần số tích lũy của hai nhóm đầu là $5$ và $14$, mà $5<10\le14$ nên $Q_1$ thuộc nhóm $[20;40)$. Chọn B.}
+\end{ex}
