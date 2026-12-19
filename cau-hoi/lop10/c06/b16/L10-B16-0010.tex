@@ -1,0 +1,28 @@
+%% ma: L10-B16-0010
+%% lop: 10
+%% chuong: 6
+%% bai: 16
+%% dang: 10.16.4
+%% loai: TN4
+%% muc: TH
+%% dap_an: "D"
+%% nguon: "Ảnh giáo viên gửi 19/12/2026: Bài tập trắc nghiệm Toán 10 – Hàm số bậc hai, Câu 48"
+%% kien_thuc: "Lớp 10 Bài 16 (đỉnh, giao điểm với trục tung của parabol)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 10.16.4 mới đề xuất, chờ giáo viên duyệt."
+%% ghi_chu: "Dạng mới đề xuất 10.16.4, chờ giáo viên duyệt. Hình vẽ lại bằng TikZ từ $y=-x^2+2x+1$."
+\begin{ex}
+Đồ thị sau là đồ thị của hàm số nào?
+\begin{center}
+\begin{tikzpicture}[scale=.8,font=\small]
+\draw[truc] (-1.2,0)--(3.3,0) node[below]{$x$};
+\draw[truc] (0,-1)--(0,2.8) node[left]{$y$};
+\node[below right] at (0,0) {$O$};
+\draw[phu] (1,0)--(1,2)--(0,2);
+\node[below] at (1,0) {$1$}; \node[left] at (0,2) {$2$};
+\draw[thick,smooth,samples=80,domain=-0.55:2.55] plot (\x,{-\x*\x+2*\x+1});
+\end{tikzpicture}
+\end{center}
+\choice{$y=x^2-2x+3$}{$y=-x^2-2x+1$}{$y=-x^2+2x+2$}{\True $y=-x^2+2x+1$}
+\loigiai{$a<0$, đỉnh $I(1;2)$. Loại $y=x^2-2x+3$ ($a>0$), loại $y=-x^2-2x+1$ (trục đối xứng $x=-1$), loại $y=-x^2+2x+2$ (đỉnh $(1;3)$). Hàm số $y=-x^2+2x+1$ có đỉnh $(1;2)$.}
+\end{ex}
