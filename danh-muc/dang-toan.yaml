@@ -710,15 +710,15 @@
 12.15.26: {ten: "Hai đường thẳng cắt nhau: tìm điểm trên một đường thẳng cách giao điểm một khoảng cho trước", trang_thai: da-duyet}
 # --- Đề xuất khi soạn đề kiểm tra Toán 12 (Chương I–III) theo ma trận giáo viên gửi 11/12/2026 ---
 12.1.28: {ten: "Tìm khoảng đơn điệu và cực trị của hàm số bậc ba (tự luận)", trang_thai: de-xuat}
-12.10.3: {ten: "Độ lệch chuẩn từ phương sai của mẫu số liệu ghép nhóm", trang_thai: de-xuat}
-12.10.4: {ten: "Mẫu số liệu ghép nhóm: cỡ mẫu, giá trị đại diện, số trung bình, độ lệch chuẩn (Đúng/Sai)", trang_thai: de-xuat}
+12.10.3: {ten: "Độ lệch chuẩn từ phương sai của mẫu số liệu ghép nhóm", trang_thai: da-duyet}
+12.10.4: {ten: "Mẫu số liệu ghép nhóm: cỡ mẫu, giá trị đại diện, số trung bình, độ lệch chuẩn (Đúng/Sai)", trang_thai: da-duyet}
 # --- Đề xuất khi nhập Bài 16 (Hàm số bậc hai) từ ảnh giáo viên gửi 19/12/2026 ---
 10.16.1: {ten: "Nhận dạng hàm số bậc hai; điểm thuộc đồ thị hàm số bậc hai", trang_thai: de-xuat}
 10.16.2: {ten: "Đỉnh và trục đối xứng của parabol (kể cả tìm tham số)", trang_thai: de-xuat}
 10.16.3: {ten: "Sự biến thiên của hàm số bậc hai (theo công thức hoặc đọc từ đồ thị)", trang_thai: de-xuat}
 10.16.4: {ten: "Xác định hàm số bậc hai từ đồ thị parabol", trang_thai: de-xuat}
 # --- Đề xuất từ đơn vị M14 (ảnh Đề số 02, Toán 12 Chương I, II, III), ngày 20/12/2026 ---
-12.4.16: {ten: Xác định hệ số hàm bậc ba từ tâm đối xứng và giao điểm với trục tung, trang_thai: de-xuat}
-12.5.27: {ten: Tối ưu diện tích mảnh vườn hình chữ nhật rào dọc bờ sông khi biết tổng chiều dài lưới, trang_thai: de-xuat}
-12.7.11: {ten: "Điểm cho bằng tọa độ: hình chiếu trên mặt phẳng tọa độ, biểu diễn theo i, j, k, điểm đối xứng qua trục, khoảng cách đến mặt phẳng tọa độ (Đúng/Sai)", trang_thai: de-xuat}
-12.9.4: {ten: Khoảng tứ phân vị khi biết tứ phân vị thứ nhất và thứ ba, trang_thai: de-xuat}
+12.4.16: {ten: Xác định hệ số hàm bậc ba từ tâm đối xứng và giao điểm với trục tung, trang_thai: da-duyet}
+12.5.27: {ten: Tối ưu diện tích mảnh vườn hình chữ nhật rào dọc bờ sông khi biết tổng chiều dài lưới, trang_thai: da-duyet}
+12.7.11: {ten: "Điểm cho bằng tọa độ: hình chiếu trên mặt phẳng tọa độ, biểu diễn theo i, j, k, điểm đối xứng qua trục, khoảng cách đến mặt phẳng tọa độ (Đúng/Sai)", trang_thai: da-duyet}
+12.9.4: {ten: Khoảng tứ phân vị khi biết tứ phân vị thứ nhất và thứ ba, trang_thai: da-duyet}
