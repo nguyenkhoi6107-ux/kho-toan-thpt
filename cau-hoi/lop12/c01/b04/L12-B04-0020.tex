@@ -1,0 +1,28 @@
+%% ma: L12-B04-0020
+%% lop: 12
+%% chuong: 1
+%% bai: 4
+%% dang: 12.4.8
+%% loai: TN4
+%% muc: TH
+%% dap_an: "C"
+%% nguon: "Ảnh giáo viên gửi 20/12/2026 (M14, Đề số 02 – Toán 12 Chương I, II, III), Phần I Câu 4"
+%% kien_thuc: "Bài 4 (đọc bảng biến thiên của hàm phân thức bậc nhất trên bậc nhất), Bài 3 (tiệm cận), Bài 1 (đạo hàm và tính đơn điệu)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Bảng biến thiên dựng lại bằng tkz-tab từ hình gốc. Đáp án tự giải: C."
+\begin{ex}
+Bảng biến thiên dưới đây là của hàm số nào?
+\begin{center}
+\begin{tikzpicture}
+  \tkzTabInit[lgt=1.2,espcl=3.2]{$x$/.8,$y'$/.8,$y$/2.4}{$-\infty$,$1$,$+\infty$}
+  \tkzTabLine{,-,d,-,}
+  \tkzTabVar{+/$2$,-D+/$-\infty$/$+\infty$,-/$2$}
+\end{tikzpicture}
+\end{center}
+\choice{$y=\dfrac{2x-1}{x+1}$}{$y=\dfrac{x+2}{x-1}$}{\True $y=\dfrac{2x+1}{x-1}$}{$y=\dfrac{2x-3}{x-1}$}
+\loigiai{Bảng biến thiên cho tiệm cận đứng $x=1$, tiệm cận ngang $y=2$ và $y'<0$.
+
+Loại A (tiệm cận đứng $x=-1$), loại B (tiệm cận ngang $y=1$).
+
+$\left(\dfrac{2x+1}{x-1}\right)'=\dfrac{-3}{(x-1)^2}<0$, còn $\left(\dfrac{2x-3}{x-1}\right)'=\dfrac{1}{(x-1)^2}>0$. Chọn C.}
+\end{ex}

@@ -1,0 +1,33 @@
+%% ma: L12-B08-0202
+%% lop: 12
+%% chuong: 2
+%% bai: 8
+%% dang: 12.8.4
+%% loai: TLN
+%% muc: VD
+%% dap_an: "39"
+%% nguon: "Ảnh giáo viên gửi 20/12/2026 (M14, Đề số 02 – Toán 12 Chương I, II, III), Phần III Câu 22"
+%% kien_thuc: "Bài 8 (chuyển động thẳng đều trong Oxyz: tọa độ điểm theo thời gian, khoảng cách giữa hai điểm); giải phương trình bậc hai"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Kiểm bằng sympy: t ≈ 0,6495 giờ ≈ 38,97 phút → 39 (tàu chưa tới B vì t < 1). Hình dựng lại bằng TikZ từ số liệu đề, bỏ biểu tượng ra-đa và con tàu (trang trí)."
+\begin{ex}
+Trong không gian $Oxyz$ (đơn vị trên mỗi trục là kilômét), mặt phẳng $(Oxy)$ là mặt nước biển, một trạm ra-đa đặt tại gốc tọa độ $O$. Một tàu cá xuất phát từ vị trí $A(3;-4;0)$ chuyển động thẳng đều về phía điểm $B(9;4;0)$ với tốc độ $10$ km/h (như hình bên). Hỏi sau bao nhiêu phút kể từ lúc xuất phát thì tàu cá cách trạm ra-đa đúng $7$ km (kết quả làm tròn đến hàng đơn vị)?
+\begin{center}
+\begin{tikzpicture}[scale=.42]
+  \draw[truc] (-1.5,0)--(11,0) node[below]{$x$};
+  \draw[truc] (0,-5.5)--(0,5.8) node[left]{$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[phu] (0,4) node[left]{$4$}--(9,4)--(9,0) node[below right]{$9$};
+  \draw[phu] (0,-4) node[left]{$-4$}--(3,-4)--(3,0) node[above right]{$3$};
+  \draw[thick,->,>=stealth] (3,-4)--(9,4);
+  \fill (3,-4) circle (3pt) node[below right]{$A$};
+  \fill (9,4) circle (3pt) node[right]{$B$};
+\end{tikzpicture}
+\end{center}
+\shortans{39}
+\loigiai{$\overrightarrow{AB}=(6;8;0)$, $AB=10$ km nên sau $t$ giờ tàu ở $M(3+6t;-4+8t;0)$.
+
+$OM=7\Leftrightarrow(3+6t)^2+(8t-4)^2=49\Leftrightarrow25t^2-7t-6=0$.
+
+Nghiệm dương $t=\dfrac{7+\sqrt{649}}{50}\approx0{,}6495$ giờ $\approx38{,}97$ phút. Đáp số $39$ phút.}
+\end{ex}

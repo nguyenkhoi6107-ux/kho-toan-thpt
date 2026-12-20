@@ -1,0 +1,33 @@
+%% ma: L12-B10-0012
+%% lop: 12
+%% chuong: 3
+%% bai: 10
+%% dang: 12.10.4
+%% loai: DS
+%% muc: [NB, TH, TH, TH]
+%% dap_an: "ĐĐSS"
+%% nguon: "Ảnh giáo viên gửi 20/12/2026 (M14, Đề số 02 – Toán 12 Chương I, II, III), Phần II Câu 16"
+%% kien_thuc: "Bài 9 (khoảng biến thiên, tứ phân vị, khoảng tứ phân vị của mẫu ghép nhóm), Bài 10 (phương sai, độ lệch chuẩn)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 12.10.4 còn ở trạng thái đề xuất"
+%% ghi_chu: "Tự giải: Đ Đ S S. Kiểm bằng Python: Q1 = 16,6; Q3 ≈ 23,273; trung bình 19,92; phương sai 20,7936; độ lệch chuẩn 4,56."
+\begin{ex}
+Chiều cao (cm) của $50$ cây keo giống trong một vườn ươm được thống kê trong bảng sau:
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Chiều cao (cm) & $[10;14)$ & $[14;18)$ & $[18;22)$ & $[22;26)$ & $[26;30)$\\\hline
+Số cây & $6$ & $10$ & $18$ & $11$ & $5$\\\hline
+\end{tabular}
+\end{center}
+\choiceTF{\True Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng $20$}{\True Khoảng tứ phân vị của mẫu số liệu ghép nhóm trên xấp xỉ bằng $6{,}67$ (làm tròn đến hàng phần trăm)}{Phương sai của mẫu số liệu ghép nhóm trên bằng $19{,}92$}{Độ lệch chuẩn của mẫu số liệu ghép nhóm trên lớn hơn $5$}
+\loigiai{a) Đúng: $R=30-10=20$.
+
+b) Đúng: $Q_1$ thuộc $[14;18)$: $Q_1=14+\dfrac{12{,}5-6}{10}\cdot4=16{,}6$. $Q_3$ thuộc $[22;26)$: $Q_3=22+\dfrac{37{,}5-34}{11}\cdot4\approx23{,}273$. $\Delta_Q\approx6{,}67$.
+
+c) Sai: giá trị đại diện $12;16;20;24;28$, $\overline x=\dfrac{996}{50}=19{,}92$ (đây là số trung bình).
+
+$s^2=\dfrac{6\cdot12^2+10\cdot16^2+18\cdot20^2+11\cdot24^2+5\cdot28^2}{50}-19{,}92^2=417{,}6-396{,}8064=20{,}7936$.
+
+d) Sai: $s=\sqrt{20{,}7936}=4{,}56<5$.}
+\end{ex}
