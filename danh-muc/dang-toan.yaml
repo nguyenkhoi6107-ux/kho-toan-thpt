@@ -722,3 +722,5 @@
 12.5.27: {ten: Tối ưu diện tích mảnh vườn hình chữ nhật rào dọc bờ sông khi biết tổng chiều dài lưới, trang_thai: da-duyet}
 12.7.11: {ten: "Điểm cho bằng tọa độ: hình chiếu trên mặt phẳng tọa độ, biểu diễn theo i, j, k, điểm đối xứng qua trục, khoảng cách đến mặt phẳng tọa độ (Đúng/Sai)", trang_thai: da-duyet}
 12.9.4: {ten: Khoảng tứ phân vị khi biết tứ phân vị thứ nhất và thứ ba, trang_thai: da-duyet}
+# --- Đề xuất từ đơn vị M15 (ảnh đề kiểm tra cuối HK1 Toán 10), ngày 20/12/2026 ---
+10.5.1: {ten: "Giá trị lượng giác của hai góc bù nhau, góc phụ nhau: nhận biết công thức đúng", trang_thai: de-xuat}

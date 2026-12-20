@@ -1,0 +1,36 @@
+%% ma: L10-B06-0020
+%% lop: 10
+%% chuong: 3
+%% bai: 6
+%% dang: 10.6.3
+%% loai: TL
+%% muc: VD
+%% dap_an: "-"
+%% nguon: "Ảnh giáo viên gửi 20/12/2026 (M15, Đề kiểm tra cuối học kì I – Toán 10), Phần IV Câu 2"
+%% kien_thuc: "Lớp 10 Bài 6 (định lí côsin trong bài toán thực tế: tính cạnh và góc)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Hình hồ nước dựng lại bằng TikZ từ số liệu đề. Kiểm bằng Python: AB ≈ 166,08 m, góc CAB ≈ 60,74°."
+\begin{ex}
+Để đo khoảng cách giữa hai điểm $A$ và $B$ ở hai bên một hồ nước, người ta chọn điểm $C$ trên bờ sao cho đo được $CA=120$ m, $CB=150$ m và $\widehat{ACB}=75^\circ$ (hình vẽ). Tính khoảng cách $AB$ và số đo góc $\widehat{CAB}$ (độ dài làm tròn đến hàng đơn vị của mét, góc làm tròn đến hàng đơn vị của độ).
+\begin{center}
+\begin{tikzpicture}[scale=0.03]
+\coordinate (C) at (0,0);
+\coordinate (A) at (-73.9,94.6);
+\coordinate (B) at (90.3,119.8);
+\fill[gray!25] (8,124) ellipse (48 and 12);
+\node at (8,124) {Hồ};
+\draw[thick] (A)--(C)--(B);
+\draw[dashed] (A)--(B);
+\draw (C) ++(128:14) arc (128:53:14);
+\node at (0,26) {$75^\circ$};
+\fill (A) circle (2) node[left]{$A$};
+\fill (B) circle (2) node[right]{$B$};
+\fill (C) circle (2) node[below]{$C$};
+\node[left] at (-37,47) {$120$ m};
+\node[right] at (46,60) {$150$ m};
+\end{tikzpicture}
+\end{center}
+\loigiai{$AB^2=CA^2+CB^2-2\cdot CA\cdot CB\cos75^\circ=14400+22500-36000\cos75^\circ\approx27582{,}5$ nên $AB\approx166$ m.
+
+$\cos\widehat{CAB}=\dfrac{CA^2+AB^2-CB^2}{2\cdot CA\cdot AB}\approx\dfrac{14400+27582{,}5-22500}{2\cdot120\cdot166{,}08}\approx0{,}4888$ nên $\widehat{CAB}\approx61^\circ$.}
+\end{ex}

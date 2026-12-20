@@ -1,0 +1,34 @@
+%% ma: L10-B04-0024
+%% lop: 10
+%% chuong: 2
+%% bai: 4
+%% dang: 10.4.4
+%% loai: TN4
+%% muc: TH
+%% dap_an: "A"
+%% nguon: "Ảnh giáo viên gửi 20/12/2026 (M15, Đề kiểm tra cuối học kì I – Toán 10), Phần I Câu 4"
+%% kien_thuc: "Lớp 10 Bài 3, Bài 4 (miền nghiệm của hệ bất phương trình bậc nhất hai ẩn từ hình vẽ)"
+%% trang_thai: chinh-thuc
+\begin{ex}
+Miền không bị gạch (kể cả bờ) trong hình vẽ bên là miền nghiệm của hệ bất phương trình nào sau đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\clip (-1,-1) rectangle (4.2,3.2);
+\fill[pattern=north east lines,pattern color=gray] (-1,-1) rectangle (0,3.2);
+\fill[pattern=north east lines,pattern color=gray] (0,-1) rectangle (4.2,0);
+\fill[pattern=north east lines,pattern color=gray] (0,2)--(0,3.2)--(4.2,3.2)--(4.2,0)--(3,0)--cycle;
+\draw[thick] (-0.6,2.4)--(3.9,-0.6);
+\end{scope}
+\draw[truc] (-1,0)--(4.4,0) node[below]{$x$};
+\draw[truc] (0,-1)--(0,3.4) node[left]{$y$};
+\node[below left] at (0,0){$O$};
+\node[below,fill=white,inner sep=1pt] at (3,-0.05){$3$};
+\node[left,fill=white,inner sep=1pt] at (-0.05,2){$2$};
+\end{tikzpicture}
+\end{center}
+\choice{\True $\begin{cases}x\ge0\\y\ge0\\2x+3y\le6\end{cases}$}{$\begin{cases}x\ge0\\y\ge0\\2x+3y\ge6\end{cases}$}{$\begin{cases}x\le0\\y\ge0\\2x+3y\le6\end{cases}$}{$\begin{cases}x\ge0\\y\ge0\\3x+2y\le6\end{cases}$}
+\loigiai{Đường thẳng qua $(3;0)$ và $(0;2)$ là $\dfrac x3+\dfrac y2=1\Leftrightarrow2x+3y=6$.
+
+Miền không gạch là tam giác $OAB$ nằm trong góc phần tư thứ nhất và chứa $O$ ($2\cdot0+3\cdot0\le6$). Chọn A.}
+\end{ex}
