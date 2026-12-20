@@ -440,6 +440,20 @@ function renderQuestionCard(rq) {
     };
     updateSlots(initVal);
 
+    const setAnswer = (raw) => {
+      const cleaned = raw
+        .replace(/[−–—]/g, '-')
+        .replace(/[^0-9\-,.]/g, '')
+        .slice(0, 4);
+      if (inp.value !== cleaned) inp.value = cleaned;
+      ktState.answers[rq.id] = cleaned;
+      ktState.currentUid = rq.uid;
+      updateSlots(cleaned);
+      saveDraft();
+      refreshQuestionCardState(rq, card);
+      renderNavigationSidebar();
+    };
+
     const inp = h('input', {
       type: 'text',
       inputmode: 'decimal',
@@ -447,26 +461,28 @@ function renderQuestionCard(rq) {
       class: 'kt-tln-input',
       placeholder: 'Nhập đáp số',
       value: initVal,
-      oninput: (ev) => {
-        const cleaned = ev.target.value
-          .replace(/[−–—]/g, '-')
-          .replace(/[^0-9\-,.]/g, '')
-          .slice(0, 4);
-        if (ev.target.value !== cleaned) ev.target.value = cleaned;
-        ktState.answers[rq.id] = cleaned;
-        ktState.currentUid = rq.uid;
-        updateSlots(cleaned);
-        saveDraft();
-        refreshQuestionCardState(rq, card);
-        renderNavigationSidebar();
-      },
+      oninput: (ev) => setAnswer(ev.target.value),
     });
+
+    // Bàn phím số trên điện thoại (nhất là iPhone) không có dấu "-" → nút đổi dấu riêng
+    const signBtn = h('button', {
+      type: 'button',
+      class: 'btn ghost kt-tln-sign',
+      'aria-label': 'Đổi dấu âm/dương',
+      title: 'Đổi dấu âm/dương',
+      onpointerdown: (ev) => ev.preventDefault(), // giữ bàn phím không bị đóng
+      onclick: () => {
+        const v = inp.value;
+        setAnswer(v.startsWith('-') ? v.slice(1) : '-' + v);
+        inp.focus();
+      },
+    }, '±');
 
     card.append(h('div', { class: 'kt-tln-box' },
       h('label', { style: 'font-weight:600;font-size:14px' }, 'Đáp số của em:'),
-      inp,
+      h('div', { class: 'kt-tln-row' }, signBtn, inp),
       slotsWrap,
-      h('span', { class: 'muted small' }, 'Tối đa 4 ký tự (chữ số, dấu - và dấu , hoặc .)')));
+      h('span', { class: 'muted small' }, 'Tối đa 4 ký tự (chữ số, dấu - và dấu , hoặc .). Số âm: bấm ± để đổi dấu')));
   }
 
   // Thanh điều hướng Câu trước / Câu tiếp khi đang ở chế độ xem "Từng câu"
