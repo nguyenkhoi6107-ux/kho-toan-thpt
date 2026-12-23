@@ -1,0 +1,32 @@
+%% ma: L11-B20-0029
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: TN4
+%% muc: VD
+%% dap_an: "D"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần I Câu 7"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Cho hàm số $y=a^x$ và $y=b^x$ có đồ thị như hình vẽ. Đường thẳng $y=4$ cắt trục tung, đồ thị $y=a^x$, đồ thị $y=b^x$ lần lượt tại các điểm $A,B,C$ thỏa mãn $AC=3AB$. Khẳng định nào dưới đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=1]
+  \draw[truc] (-1.9,0)--(3,0) node[below]{$x$};
+  \draw[truc] (0,-.6)--(0,5.4) node[left]{$y$};
+  \draw[thick,violet,domain=-1.8:.5,samples=80] plot (\x,{pow(4,\x/.42)});
+  \draw[thick,violet,domain=-1.8:1.46,samples=80] plot (\x,{pow(4,\x/1.26)});
+  \node[above right=-2pt] at (.42,5.15) {$y=a^x$}; \node[right] at (1.42,4.7) {$y=b^x$};
+  \draw (0,4)--(1.26,4);
+  \node[diem] at (0,4) {}; \node[diem] at (.42,4) {}; \node[diem] at (1.26,4) {};
+  \node[left] at (0,4) {$A$}; \node[below right] at (.36,4) {$B$}; \node[right] at (1.28,3.9) {$C$};
+  \node[left] at (-.05,1.15) {$1$};
+  \draw (1,.06)--(1,-.06) node[below]{$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$a=3b$}{$3a=b$}{$a^3=b$}{\True $a=b^3$}
+\loigiai{$AB=\log_a4$, $AC=\log_b4$. $AC=3AB\Leftrightarrow\dfrac1{\log_4b}=\dfrac3{\log_4a}\Leftrightarrow\log_4a=3\log_4b\Leftrightarrow a=b^3$.}
+\end{ex}

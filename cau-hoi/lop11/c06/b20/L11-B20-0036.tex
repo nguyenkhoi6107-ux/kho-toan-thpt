@@ -1,0 +1,33 @@
+%% ma: L11-B20-0036
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: DS
+%% muc: [TH, TH, TH, VD]
+%% dap_an: "ĐĐSS"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần II Câu 4"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Cho $a,b,c$ là ba số dương khác $1$. Đồ thị các hàm số $y=\log_ax$, $y=\log_bx$, $y=\log_cx$ được cho trong hình vẽ bên.
+\begin{center}
+\begin{tikzpicture}[scale=.8]
+  \draw[truc] (-.8,0)--(5.6,0) node[below]{$x$};
+  \draw[truc] (0,-3.1)--(0,3.9) node[left]{$y$};
+  \draw[thick,blue,domain=.32:4,samples=100] plot (\x,{ln(\x)/ln(1.5)}) node[right]{$y=\log_ax$};
+  \draw[thick,red,domain=.2:4,samples=100] plot (\x,{ln(\x)/ln(1.89)}) node[right]{$y=\log_bx$};
+  \draw[thick,domain=.2:4,samples=100] plot (\x,{ln(\x)/ln(.6)}) node[right]{$y=\log_cx$};
+  \node[diem] at (1,0) {}; \node[below right=1pt] at (1.22,0) {$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Trong các hàm số $y=\log_ax$, $y=\log_bx$, $y=\log_cx$ (đồ thị trên hình vẽ), có đúng hai hàm số đồng biến trên tập xác định của nó.}
+{\True $\log_cx>\log_c2\Rightarrow x<2$.}
+{$c<b<a$.}
+{Đường thẳng $y=3$ cắt trục $Oy$ và cắt đồ thị các hàm số $y=\log_ax$, $y=\log_bx$ lần lượt tại các điểm $M,N,P$ sao cho $N$ là trung điểm của $MP$. Khi đó $a^3=2b^3$.}
+\loigiai{a) Hai hàm số $y=\log_ax$, $y=\log_bx$ đồng biến, $y=\log_cx$ nghịch biến: đúng. b) $0<c<1$ nên $\log_cx>\log_c2\Leftrightarrow0<x<2$: đúng.
+c) Đường thẳng $y=1$ cắt hai đồ thị tại các điểm có hoành độ $a$ và $b$; theo hình thì $1<a<b$, nên $c<a<b$: sai. d) $x_N=a^3$, $x_P=b^3$; $N$ là trung điểm của $MP$ nên $b^3=2a^3$: sai.}
+\end{ex}

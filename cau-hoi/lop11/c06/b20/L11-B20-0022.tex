@@ -1,0 +1,30 @@
+%% ma: L11-B20-0022
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: TL
+%% muc: VD
+%% dap_an: "-"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 01, Phần IV Câu 2"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Cho hai hàm số $y=a^x$, $y=b^x$ ($a,b$ là các số dương khác $1$) có đồ thị lần lượt là $(C_1)$, $(C_2)$ như hình vẽ. Vẽ đường thẳng $y=c$ ($c>1$) cắt trục tung và $(C_1)$, $(C_2)$ lần lượt tại $M,N,P$. Biết rằng $S_{OMN}=3S_{ONP}$. Tìm mối liên hệ giữa $a$ và $b$.
+\begin{center}
+\begin{tikzpicture}[scale=1.15]
+  \draw[truc] (-1.2,0)--(2.9,0) node[below]{$x$};
+  \draw[truc] (0,-.5)--(0,4.2) node[left]{$y$};
+  \draw[thick,blue,domain=-1.1:1.24,samples=80] plot (\x,{pow(3,\x)}) node[above]{$(C_1)$};
+  \draw[thick,red,domain=-1.1:1.62,samples=80] plot (\x,{pow(3,.75*\x)}) node[right]{$(C_2)$};
+  \draw (-.6,3)--(2.7,3) node[right]{$y=c$};
+  \node[diem] at (0,3) {}; \node[diem] at (1,3) {}; \node[diem] at (1.3333,3) {};
+  \node[above left] at (0,3) {$M$}; \node[above left] at (1,3) {$N$}; \node[below right] at (1.3333,3) {$P$};
+  \node[left] at (-.05,1.12) {$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\loigiai{Hai tam giác $OMN$ và $ONP$ có cùng chiều cao hạ từ $O$ nên $MN=3NP\Rightarrow MP=\dfrac43MN$.
+$x_N=\log_ac$, $x_P=\log_bc$ nên $\log_bc=\dfrac43\log_ac\Leftrightarrow\dfrac1{\log_cb}=\dfrac4{3\log_ca}\Leftrightarrow3\log_ca=4\log_cb\Leftrightarrow a^3=b^4$.}
+\end{ex}

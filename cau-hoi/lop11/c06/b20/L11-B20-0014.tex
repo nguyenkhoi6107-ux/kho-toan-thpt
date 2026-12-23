@@ -1,0 +1,27 @@
+%% ma: L11-B20-0014
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.5
+%% loai: TN4
+%% muc: TH
+%% dap_an: "D"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 01, Phần I Câu 8"
+%% kien_thuc: "Bài 20 (khái niệm, đồ thị của hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.5 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Hàm số nào dưới đây có đồ thị như trong hình vẽ bên?
+\begin{center}
+\begin{tikzpicture}[scale=.95]
+  \draw[truc] (-1.6,0)--(3.6,0) node[below]{$x$};
+  \draw[truc] (0,-2.5)--(0,2.6) node[left]{$y$};
+  \draw[thick,blue,domain=.19:3.3,samples=100] plot (\x,{ln(\x)/ln(2)});
+  \draw (-1,.06)--(-1,-.06) node[below]{$-1$} (1,.06)--(1,-.06) node[below right=-1pt]{$1$} (2,.06)--(2,-.06) node[below]{$2$};
+  \foreach \y in {-2,-1,1,2} \draw (.06,\y)--(-.06,\y) node[left]{$\y$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$y=2^x$}{$y=\left(\dfrac12\right)^x$}{$y=\log_{\frac12}x$}{\True $y=\log_2x$}
+\loigiai{Đồ thị nằm bên phải trục tung, đi qua điểm $(1;0)$ nên là đồ thị hàm số lôgarit. Đồ thị đi lên từ trái sang phải nên cơ số lớn hơn $1$. Vậy $y=\log_2x$.}
+\end{ex}

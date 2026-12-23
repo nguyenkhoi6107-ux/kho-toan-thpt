@@ -1,0 +1,24 @@
+%% ma: L11-B20-0016
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.5
+%% loai: TN4
+%% muc: TH
+%% dap_an: "C"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 01, Phần I Câu 10"
+%% kien_thuc: "Bài 20 (khái niệm, đồ thị của hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.5 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Hàm số nào dưới đây có bảng biến thiên như hình bên dưới?
+\begin{center}
+\begin{tikzpicture}
+  \tkzTabInit[lgt=1.2,espcl=3,deltacl=.5]{$x$/.8,$y$/2}{$0$,$1$,$+\infty$}
+  \tkzTabVar{-/$-\infty$,R/,+/$+\infty$}
+  \tkzTabIma{1}{3}{2}{$0$}
+\end{tikzpicture}
+\end{center}
+\choice{$y=3^x$}{$y=\left(\dfrac15\right)^x$}{\True $y=\log_3x$}{$y=\log_{\frac15}x$}
+\loigiai{Hàm số xác định trên $(0;+\infty)$ và bằng $0$ tại $x=1$ nên là hàm số lôgarit. Hàm số đồng biến nên cơ số lớn hơn $1$. Vậy $y=\log_3x$.}
+\end{ex}

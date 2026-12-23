@@ -737,3 +737,27 @@
 12.17.20: {ten: "Tứ diện cho tọa độ bốn đỉnh: đường cao, góc, mặt cầu tiếp xúc mặt đối diện, mặt phẳng cách đỉnh xa nhất (Đúng/Sai)", trang_thai: da-duyet}
 12.17.21: {ten: "Khoảng cách ngắn nhất, dài nhất từ điểm đến mặt cầu, giữa hai mặt cầu trong mô hình thực tế (Đúng/Sai)", trang_thai: da-duyet}
 12.17.22: {ten: "Mặt cầu đi qua hai điểm và tiếp xúc với mặt phẳng: tiếp điểm thuộc đường tròn cố định", trang_thai: da-duyet}
+# --- Đề xuất từ đơn vị M17 (Đề kiểm tra theo bài học, Chuyên đề VI Toán 11), ngày 23/12/2026 ---
+11.18.1: {ten: "Rút gọn biểu thức chứa lũy thừa với số mũ hữu tỉ và căn thức", trang_thai: de-xuat}
+11.18.2: {ten: "Tính giá trị biểu thức lũy thừa (số cụ thể hoặc biết điều kiện cho trước)", trang_thai: de-xuat}
+11.18.3: {ten: "So sánh các lũy thừa, tìm điều kiện của cơ số", trang_thai: de-xuat}
+11.18.4: {ten: "Lãi kép theo kì hạn: tính số tiền thu được, vốn gửi hoặc lãi suất", trang_thai: de-xuat}
+11.18.5: {ten: "Tăng trưởng, suy giảm theo tỉ lệ không đổi (dân số, diện tích rừng, khấu hao, lạm phát): tính giá trị", trang_thai: de-xuat}
+11.18.6: {ten: "Gửi góp, trả góp định kì: tính số tiền (tổng cấp số nhân)", trang_thai: de-xuat}
+11.19.2: {ten: "Tính giá trị, rút gọn biểu thức lôgarit bằng định nghĩa và tính chất", trang_thai: de-xuat}
+11.19.3: {ten: "Biểu diễn một lôgarit theo các lôgarit cho trước", trang_thai: de-xuat}
+11.19.4: {ten: "Hệ thức, giá trị biểu thức từ điều kiện lôgarit cho trước", trang_thai: de-xuat}
+11.19.5: {ten: "Bài toán thực tế dùng thang lôgarit (độ Richter, cường độ âm, cent âm nhạc, thời gian nhân đôi vốn)", trang_thai: de-xuat}
+11.20.4: {ten: "Tìm tập xác định của hàm số mũ, hàm số lôgarit", trang_thai: de-xuat}
+11.20.5: {ten: "Nhận biết hàm số mũ, hàm số lôgarit qua công thức, đồ thị, bảng biến thiên", trang_thai: de-xuat}
+11.20.6: {ten: "Tính chất của hàm số mũ, hàm số lôgarit: đơn điệu, tập giá trị, điểm thuộc đồ thị", trang_thai: de-xuat}
+11.20.7: {ten: "Đồ thị hàm số mũ, lôgarit: so sánh, tìm hệ thức giữa các cơ số, tương giao, đối xứng", trang_thai: de-xuat}
+11.20.8: {ten: "Tìm tham số để hàm số mũ, lôgarit xác định trên ℝ hoặc đơn điệu", trang_thai: de-xuat}
+11.20.9: {ten: "Mô hình hàm số mũ y = A.e^(rt) (áp suất, ánh sáng, vi khuẩn, phóng xạ): tính giá trị", trang_thai: de-xuat}
+11.21.12: {ten: "Phương trình lôgarit đưa về cùng cơ số (có điều kiện xác định)", trang_thai: de-xuat}
+11.21.13: {ten: "Phương trình mũ, lôgarit giải bằng đặt ẩn phụ, đưa về tích hoặc lôgarit hóa", trang_thai: de-xuat}
+11.21.14: {ten: "Bất phương trình mũ đưa về cùng cơ số lớn hơn 1", trang_thai: de-xuat}
+11.21.15: {ten: "Bất phương trình lôgarit có biến đổi (đưa về cùng cơ số, lôgarit lồng nhau, đặt ẩn phụ)", trang_thai: de-xuat}
+11.21.16: {ten: "Tăng trưởng dân số theo mô hình mũ: tìm năm (thời gian) đạt một mức cho trước", trang_thai: de-xuat}
+11.21.17: {ten: "Gửi góp, trả góp, khai thác định kì: tìm số kì (bất phương trình mũ)", trang_thai: de-xuat}
+11.21.18: {ten: "Mô hình mũ trong khoa học, đời sống (vi khuẩn, virus, bèo, phóng xạ, nạp pin, tần số): tìm thời gian hoặc đại lượng ở số mũ", trang_thai: de-xuat}

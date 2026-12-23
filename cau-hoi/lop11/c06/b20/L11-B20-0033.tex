@@ -1,0 +1,32 @@
+%% ma: L11-B20-0033
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: TN4
+%% muc: TH
+%% dap_an: "B"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần I Câu 12"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Cho đồ thị hàm số $y=a^x$ và $y=\log_bx$ như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[scale=1]
+  \draw[truc] (-2.2,0)--(4.2,0) node[below]{$x$};
+  \draw[truc] (0,-1.6)--(0,2.9) node[left]{$y$};
+  \draw[thick,red,domain=-2.1:3.8,samples=80] plot (\x,{pow(.67,\x)});
+  \draw[thick,blue,domain=.4:3.8,samples=100] plot (\x,{ln(\x)/ln(1.95)});
+  \node[red,above] at (3.6,.25) {$y=a^x$}; \node[blue,right] at (3.8,2) {$y=\log_bx$};
+  \foreach \x in {-2,-1,2,3} \draw (\x,.06)--(\x,-.06) node[below]{$\x$};
+  \draw (1,.06)--(1,-.06) node[below right=-1pt]{$1$};
+  \draw (.06,2)--(-.06,2) node[left]{$2$} (.06,-1)--(-.06,-1) node[left]{$-1$};
+  \node[below left] at (.02,.95) {$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+Khẳng định nào sau đây đúng?
+\choice{$0<a<\dfrac12<b$}{\True $0<a<1<b$}{$0<b<1<a$}{$0<a<1$, $0<b<\dfrac12$}
+\loigiai{Hàm số $y=a^x$ nghịch biến nên $0<a<1$; hàm số $y=\log_bx$ đồng biến nên $b>1$. Theo hình, tại $x=1$ đồ thị $y=a^x$ có tung độ $a>\dfrac12$ nên phương án A sai. Vậy $0<a<1<b$.}
+\end{ex}

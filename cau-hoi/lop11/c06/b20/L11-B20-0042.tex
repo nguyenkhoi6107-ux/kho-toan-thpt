@@ -1,0 +1,30 @@
+%% ma: L11-B20-0042
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: TL
+%% muc: VD
+%% dap_an: "-"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần IV Câu 3"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+%% ghi_chu: "Đáp án gốc a = 1/2 sai (lời giải gốc bỏ mất hệ số 2 khi mở trị tuyệt đối), đúng là a = 1/4. Đã bổ sung điều kiện hoành độ dương khác 1."
+\begin{ex}
+Cho số thực dương $a$ khác $1$. Biết rằng bất kì đường thẳng nào vuông góc với trục hoành (tại điểm có hoành độ dương khác $1$) mà cắt các đồ thị của hàm số $y=\log_2x$, $y=\log_ax$ và trục hoành lần lượt tại $M,N$ và $A$ thì $AM=2AN$ (hình vẽ bên). Tính giá trị của $a$.
+\begin{center}
+\begin{tikzpicture}[scale=1]
+  \draw[truc] (-.8,0)--(4.8,0) node[below]{$x$};
+  \draw[truc] (0,-2.2)--(0,2.6) node[left]{$y$};
+  \draw[thick,blue,domain=.23:4.3,samples=100] plot (\x,{ln(\x)/ln(2)});
+  \draw[thick,domain=.045:4.3,samples=150] plot (\x,{ln(\x)/ln(.25)});
+  \draw (2.2,-1.6)--(2.2,2.4);
+  \node[diem] at (2.2,0) {}; \node[diem] at (2.2,1.1375) {}; \node[diem] at (2.2,-.5688) {};
+  \node[above left] at (2.2,1.1375) {$M$}; \node[above right] at (2.2,0) {$A$}; \node[below left] at (2.2,-.5688) {$N$};
+  \node[blue,right] at (4.3,2.1) {$y=\log_2x$}; \node[right] at (4.3,-1.05) {$y=\log_ax$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\loigiai{Gọi $A(x_0;0)$. Theo hình, $M$ và $N$ nằm khác phía đối với trục hoành nên $AM=2AN\Leftrightarrow\log_2x_0=-2\log_ax_0\Leftrightarrow\log_2x_0=\log_{a^{-\frac12}}x_0\Leftrightarrow a^{-\frac12}=2\Leftrightarrow a=\dfrac14$.}
+\end{ex}

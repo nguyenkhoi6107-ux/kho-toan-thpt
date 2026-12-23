@@ -1,0 +1,23 @@
+%% ma: L11-B21-0023
+%% lop: 11
+%% chuong: 6
+%% bai: 21
+%% dang: 11.21.17
+%% loai: DS
+%% muc: [VD, VD, VD, VD]
+%% dap_an: "ĐĐĐĐ"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Lũy thừa với số mũ thực, Đề test số 02, Phần II Câu 4"
+%% kien_thuc: "Bài 7 (tổng n số hạng đầu của cấp số nhân); Bài 21 (bất phương trình mũ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.21.17 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Anh Nam vay tiền ngân hàng $1$ tỉ đồng theo phương thức trả góp với lãi suất $0{,}5\%$/tháng. Cuối mỗi tháng, bắt đầu từ tháng thứ nhất, anh Nam trả $30$ triệu đồng. Biết rằng lãi suất ngân hàng không thay đổi trong suốt thời gian trả nợ.
+\choiceTF
+{\True Số tiền nợ sau $8$ tháng là $796\,464\,780{,}4$ đồng (làm tròn đến hàng phần mười).}
+{\True Số tiền nợ sau $10$ tháng là $744\,299\,339{,}8$ đồng (làm tròn đến hàng phần mười).}
+{\True Sau $37$ tháng thì anh Nam trả hết nợ.}
+{\True Nếu cuối mỗi tháng, bắt đầu từ tháng thứ nhất, anh Nam trả $45$ triệu đồng thì sau hai năm anh Nam trả hết nợ.}
+\loigiai{Số nợ sau $n$ tháng (triệu đồng): $T_n=1000\cdot1{,}005^n-m\cdot\dfrac{1{,}005^n-1}{0{,}005}$ với $m$ là số tiền trả mỗi tháng.
+Với $m=30$: $T_8\approx796{,}4647804$, $T_{10}\approx744{,}2993398$: a), b) đúng. $T_n\le0\Leftrightarrow1{,}005^n\ge1{,}2\Leftrightarrow n\ge36{,}56$ nên trả hết ở tháng $37$: c) đúng.
+Với $m=45$: $T_n\le0\Leftrightarrow1{,}005^n\ge1{,}125\Leftrightarrow n\ge23{,}6$ nên trả hết ở tháng $24$: d) đúng.}
+\end{ex}

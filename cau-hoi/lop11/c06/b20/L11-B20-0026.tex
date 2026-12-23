@@ -1,0 +1,28 @@
+%% ma: L11-B20-0026
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.5
+%% loai: TN4
+%% muc: TH
+%% dap_an: "B"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần I Câu 4"
+%% kien_thuc: "Bài 20 (khái niệm, đồ thị của hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.5 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Đường cong trong hình sau là đồ thị của hàm số nào?
+\begin{center}
+\begin{tikzpicture}[scale=1]
+  \draw[truc] (-1.8,0)--(3.2,0) node[below]{$x$};
+  \draw[truc] (0,-.6)--(0,4.1) node[right]{$y$};
+  \draw[thick,blue,domain=-1.7:1.95,samples=80] plot (\x,{pow(2,\x)});
+  \draw[phu] (1,0)--(1,2)--(0,2);
+  \node[diem] at (1,2) {}; \node[diem] at (0,1) {};
+  \node[below] at (1,0) {$1$}; \node[left] at (0,2) {$2$}; \node[above left] at (0,1) {$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$y=\dfrac12x+3$}{\True $y=2^x$}{$y=\left(\sqrt3\right)^x$}{$y=\log_4(2x)$}
+\loigiai{Đồ thị có dạng đồ thị hàm số mũ, đi qua hai điểm $(0;1)$ và $(1;2)$ nên $a^1=2$. Vậy $y=2^x$.}
+\end{ex}

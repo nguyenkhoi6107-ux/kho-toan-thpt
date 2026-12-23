@@ -1,0 +1,31 @@
+%% ma: L11-B20-0032
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.7
+%% loai: TN4
+%% muc: VD
+%% dap_an: "D"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 02, Phần I Câu 11"
+%% kien_thuc: "Bài 19 (lôgarit); Bài 20 (đồ thị hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.7 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Cho các hàm số $y=\log_ax$ và $y=\log_bx$ có đồ thị như hình vẽ bên.
+\begin{center}
+\begin{tikzpicture}[scale=.85]
+  \draw[truc] (-.7,0)--(8.3,0) node[below]{$x$};
+  \draw[truc] (0,-1.3)--(0,3.3) node[left]{$y$};
+  \draw[thick,domain=.36:7.6,samples=100] plot (\x,{1.3*ln(\x)/ln(6)}) node[right]{$y=\log_ax$};
+  \draw[thick,domain=.54:7.6,samples=100] plot (\x,{2.0605*ln(\x)/ln(6)}) node[right]{$y=\log_bx$};
+  \draw[phu] (6,0)--(6,2.0605);
+  \node[diem] at (6,0) {}; \node[diem] at (6,1.3) {}; \node[diem] at (6,2.0605) {};
+  \node[above left] at (6,0) {$A$}; \node[above left] at (6,1.3) {$B$}; \node[above left] at (6,2.0605) {$C$};
+  \node[below] at (6,0) {$6$}; \node[below right] at (1,0) {$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+Đường thẳng $x=6$ cắt trục hoành, đồ thị hàm số $y=\log_ax$ và $y=\log_bx$ lần lượt tại $A,B$ và $C$. Nếu $AC=AB\cdot\log_23$ thì
+\choice{$b^3=a^2$}{$b^2=a^3$}{$\log_3b=\log_2a$}{\True $\log_2b=\log_3a$}
+\loigiai{$AC=\log_b6$, $AB=\log_a6$. $\log_b6=\log_a6\cdot\log_23\Leftrightarrow\dfrac1{\log_6b}=\dfrac{\log_23}{\log_6a}\Leftrightarrow\log_6a=\log_23\cdot\log_6b\Leftrightarrow\log_3a=\log_2b$.}
+\end{ex}

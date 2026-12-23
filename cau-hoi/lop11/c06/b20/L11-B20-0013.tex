@@ -1,0 +1,28 @@
+%% ma: L11-B20-0013
+%% lop: 11
+%% chuong: 6
+%% bai: 20
+%% dang: 11.20.5
+%% loai: TN4
+%% muc: TH
+%% dap_an: "B"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Bài Hàm số mũ, hàm số lôgarit, Đề test số 01, Phần I Câu 7"
+%% kien_thuc: "Bài 20 (khái niệm, đồ thị của hàm số mũ, hàm số lôgarit)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.20.5 mới đề xuất, chờ giáo viên duyệt."
+\begin{ex}
+Hàm số nào dưới đây có đồ thị như trong hình vẽ bên?
+\begin{center}
+\begin{tikzpicture}[scale=.95]
+  \draw[truc] (-2,0)--(2.4,0) node[below]{$x$};
+  \draw[truc] (0,-.6)--(0,3.7) node[right]{$y$};
+  \draw[thick,blue,domain=-1.15:2.1,samples=80] plot (\x,{pow(3,-\x)});
+  \draw (-1,.06)--(-1,-.06) node[below]{$-1$} (1,.06)--(1,-.06) node[below]{$1$};
+  \foreach \y in {2,3} \draw (-.06,\y)--(.06,\y) node[right]{$\y$};
+  \draw (-.06,1)--(.06,1) node[above right=-1pt]{$1$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$y=3^x$}{\True $y=\left(\dfrac13\right)^x$}{$y=\log_{\frac13}x$}{$y=\log_3x$}
+\loigiai{Đồ thị nằm phía trên trục hoành, đi qua điểm $(0;1)$ nên là đồ thị hàm số mũ. Đồ thị đi xuống từ trái sang phải nên cơ số nhỏ hơn $1$. Vậy $y=\left(\dfrac13\right)^x$.}
+\end{ex}

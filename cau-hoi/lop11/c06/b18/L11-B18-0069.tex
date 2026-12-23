@@ -1,0 +1,23 @@
+%% ma: L11-B18-0069
+%% lop: 11
+%% chuong: 6
+%% bai: 18
+%% dang: 11.18.6
+%% loai: DS
+%% muc: [TH, TH, VD, VD]
+%% dap_an: "SĐSS"
+%% nguon: "de-kiem-tra-theo-bai-hoc-chu-de-ham-so-mu-va-ham-so-logarit.pdf (M17, Đề kiểm tra theo bài học, Chuyên đề VI Toán 11 Hàm số mũ và hàm số lôgarit), Ôn tập cuối chương, Đề test số 02, Phần II Câu 4"
+%% kien_thuc: "Bài 7 (tổng n số hạng đầu của cấp số nhân); Bài 18 (lũy thừa)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng 11.18.6 mới đề xuất, chờ giáo viên duyệt."
+%% ghi_chu: "Đáp án gốc ghi ý c) đúng (50,73 triệu đồng) nhưng bỏ sót khoản tiền tháng 1/2025; đến ngày 05/01/2025 có 13 khoản, tổng 55,237 triệu đồng, nên ý c) sai."
+\begin{ex}
+Một bà mẹ Việt Nam anh hùng được hưởng số tiền là $4$ triệu đồng mỗi tháng (chuyển vào tài khoản ngân hàng của mẹ vào ngày mồng $1$ đầu mỗi tháng). Tháng $12$ năm 2023 về trước, mẹ đã rút hết tiền hằng tháng. Từ tháng $1$ năm 2024, mẹ không đi rút tiền mà để lại ngân hàng và được tính lãi $1\%$/tháng vào ngày mồng $1$ đầu tháng trên tổng số tiền gốc và lãi có của tháng liền trước đó.
+\choiceTF
+{Đến ngày 29 tháng 2 năm 2024, mẹ đi rút tiền thì tổng số tiền nhận được bằng $8\,080\,000$ đồng.}
+{\True Đến ngày 02 tháng 3 năm 2024, mẹ đi rút tiền gốc và lãi của tháng $1$, tháng $2$ và tiền tháng $3$ thì tổng số tiền nhận được bằng $12\,120\,400$ đồng.}
+{Đến ngày 05 tháng 01 năm 2025, mẹ đi rút tiền thì số tiền nhận được bằng $50$ triệu $730$ nghìn đồng (làm tròn đến hàng nghìn).}
+{Để nhận được số tiền hơn $100$ triệu đồng thì sớm nhất là tháng $12$ năm 2025 mẹ mới đi rút tiền.}
+\loigiai{Sau khi nhận khoản thứ $n$ (tháng $1$/2024 là khoản thứ nhất), số tiền là $T_n=4\cdot\dfrac{1{,}01^n-1}{0{,}01}$ (triệu đồng).
+a) $T_2=8{,}04$: sai. b) $T_3=12{,}1204$: đúng. c) Tháng $1$/2025 là khoản thứ $13$: $T_{13}\approx55{,}237$: sai. d) $T_n>100\Leftrightarrow1{,}01^n>1{,}25\Leftrightarrow n>22{,}43$, tức $n=23$, ứng với tháng $11$/2025: sai.}
+\end{ex}
