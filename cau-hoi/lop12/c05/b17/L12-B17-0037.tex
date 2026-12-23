@@ -1,0 +1,30 @@
+%% ma: L12-B17-0037
+%% lop: 12
+%% chuong: 5
+%% bai: 17
+%% dang: 12.17.18
+%% loai: DS
+%% muc: [NB, VDC, TH, VD]
+%% dap_an: "ĐSSĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử PTNK, ĐHQG-HCM - 2026, Câu 19"
+%% kien_thuc: "Bài 14 (điều kiện hai mặt phẳng vuông góc, khoảng cách từ điểm đến mặt phẳng), Bài 17 (tâm, bán kính mặt cầu, mặt phẳng tiếp xúc, đường tròn giao tuyến); hệ thức trung tuyến"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Ý b) cho nghiệm vô tỉ (m chứa căn 53), có thể số liệu gốc bị gõ sai, nhưng kết luận Sai vẫn xác định rõ."
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho mặt phẳng $(P)\colon2x-2y+z-4=0$, mặt cầu $(S)\colon x^2+y^2+z^2-4x+8y+4z-12=0$ và hai điểm $A(1;2;2)$, $B(5;4;4)$.
+\choiceTF
+{\True Mặt cầu $(S)$ có tâm $I(2;-4;-2)$ và bán kính $R=6$.}
+{Mặt phẳng $(Q)$ đi qua điểm $A$, tiếp xúc với mặt cầu $(S)$ và vuông góc với mặt phẳng $(P)$. Phương trình mặt phẳng $(Q)$ có dạng $(Q)\colon mx-y-3nz+k=0$ thỏa mãn $m^2+n^2+k^2=14$.}
+{Mặt cầu $(S)$ cắt mặt phẳng $(P)$ theo một đường tròn giao tuyến có bán kính bằng $\sqrt3$.}
+{\True Điểm $M(a;b;c)\in(S)$ và thỏa mãn $MA^2+MB^2$ nhỏ nhất. Khi đó $c=2\sqrt3-2$.}
+\loigiai{a) $I(2;-4;-2)$, $R=\sqrt{4+16+4+12}=6$. Đúng.
+
+b) $(Q)\perp(P)\Rightarrow2m+2-3n=0\Rightarrow3n=2m+2$; $A\in(Q)\Rightarrow k=3m+6$.
+$d\left(I,(Q)\right)=6\Leftrightarrow\dfrac{|9m+14|}{\sqrt{5m^2+8m+5}}=6\Leftrightarrow99m^2+36m-16=0\Leftrightarrow m=\dfrac{-6\pm2\sqrt{53}}{33}$.
+Khi đó $m^2+n^2+k^2\approx46{,}7$ hoặc $\approx17{,}5$, đều khác $14$. Sai.
+
+c) $d\left(I,(P)\right)=\dfrac{|4+8-2-4|}3=2$, $r=\sqrt{36-4}=4\sqrt2$. Sai.
+
+d) $E(3;3;3)$ là trung điểm của $AB$, $MA^2+MB^2=2ME^2+\dfrac{AB^2}2$ nhỏ nhất khi $ME$ nhỏ nhất. $\overrightarrow{IE}=(1;7;5)$, $IE=5\sqrt3>6$ nên $\overrightarrow{IM}=\dfrac6{5\sqrt3}\overrightarrow{IE}$, suy ra $c=-2+\dfrac{6\cdot5}{5\sqrt3}=2\sqrt3-2$. Đúng.}
+\end{ex}

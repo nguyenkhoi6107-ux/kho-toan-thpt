@@ -1,0 +1,48 @@
+%% ma: L12-B15-0038
+%% lop: 12
+%% chuong: 5
+%% bai: 15
+%% dang: 12.15.28
+%% loai: DS
+%% muc: [TH, TH, VD, VDC]
+%% dap_an: "SSĐS"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử THPT Quảng Xương 1, Thanh Hóa, lần 2 - 2026, Câu 11"
+%% kien_thuc: "Bài 8 (khoảng cách hai điểm), Bài 14 (phương trình mặt phẳng, khoảng cách từ điểm đến mặt phẳng), Bài 15 (phương trình tham số của đường thẳng); giá trị nhỏ nhất của hàm bậc hai"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Hình vẽ lại bằng TikZ; hình gốc ghi nhầm trục Ox thành z, đã sửa. Đề ghi rõ tên bốn đường chéo theo hình gốc, sửa 'chiều rộng 8 m' thành 'chiều dài 8 m', bỏ chữ 'khoảng' trước giá tiền và ghi rõ hai điểm sáng chạy cùng lúc."
+\begin{ex}
+Nhân dịp năm mới, anh An muốn trang trí một căn phòng hình hộp chữ nhật có chiều ngang $4$ m, chiều dài $8$ m và chiều cao $4$ m, anh đã thiết kế $4$ dãy đèn LED chạy dọc theo các đường chéo $BD$, $DA'$, $A'C'$, $C'B$ của các bức tường trong căn phòng sao cho chúng có tính liên tục. Thiết lập hệ trục tọa độ $Oxyz$ như hình vẽ, với căn phòng là hình hộp chữ nhật $ABCD.A'B'C'D'$, trong đó điểm $A$ là gốc tọa độ, đơn vị trên mỗi trục là mét. Anh An quyết định sử dụng loại đèn LED neon Flex (không chói mắt) với giá $90$ nghìn đồng/mét.
+\begin{center}
+\begin{tikzpicture}[x={(.68cm,0cm)},y={(-.5cm,-.38cm)},z={(0cm,.68cm)}]
+  \coordinate (A) at (0,0,0);\coordinate (B) at (0,4,0);\coordinate (D) at (0,0,4);\coordinate (C) at (0,4,4);
+  \coordinate (A') at (8,0,0);\coordinate (B') at (8,4,0);\coordinate (D') at (8,0,4);\coordinate (C') at (8,4,4);
+  \draw[khuat] (A)--(A') (A)--(B) (A)--(D);
+  \draw (B)--(B')--(A')--(D')--(D)--(C)--(B) (C)--(C')--(D') (C')--(B');
+  \draw[truc] (A')--(9.6,0,0) node[below]{$x$};
+  \draw[truc] (B)--(0,5.6,0) node[left]{$y$};
+  \draw[truc] (D)--(0,0,5.3) node[left]{$z$};
+  \draw[red,thick,khuat] (B)--(D)--(A');
+  \draw[red,thick] (A')--(C')--(B);
+  \path (A) node[above right,xshift=2pt]{$A$} (B) node[below]{$B$} (C) node[left]{$C$} (D) node[above right]{$D$}
+    (A') node[below right]{$A'$} (B') node[below right]{$B'$} (C') node[above left]{$C'$} (D') node[right]{$D'$};
+  \path (B)--(B') node[midway,below]{$8$ m} (B)--(C) node[midway,left]{$4$ m} (B')--(A') node[midway,below right]{$4$ m};
+  \foreach \p in {A,B,C,D,A',B',C',D'} \fill (\p) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Phương trình cạnh $DA'$ là $\begin{cases}x=2t\\y=0\\z=4+t\end{cases}$ ($t$ là tham số).}
+{Số tiền để mua đèn LED trang trí trong căn phòng là $2629$ nghìn đồng (làm tròn đến hàng đơn vị của nghìn đồng).}
+{\True Khoảng cách từ $D'$ đến mặt phẳng $(A'BD)$ lớn hơn $2$ m.}
+{Biết đèn LED có điểm sáng $M$ chạy từ $B$ đến $D$ với tốc độ $0{,}4$ m/s, đèn LED có điểm sáng $N$ chạy từ $A'$ đến $C'$ với tốc độ $0{,}3$ m/s, bắt đầu cùng lúc khi mở nguồn. Sau $9{,}1$ giây (làm tròn đến hàng phần chục) kể từ khi mở nguồn thì hai điểm sáng $M$, $N$ có khoảng cách ngắn nhất trước khi có ít nhất một điểm sáng về đích.}
+\loigiai{$B(0;4;0)$, $D(0;0;4)$, $A'(8;0;0)$, $C'(8;4;4)$, $D'(8;0;4)$.
+
+a) $\overrightarrow{DA'}=(8;0;-4)=4(2;0;-1)$ nên $DA'\colon x=2t$, $y=0$, $z=4-t$. Sai.
+
+b) $BD=A'C'=4\sqrt2$, $DA'=C'B=4\sqrt5$. Số tiền: $90\left(8\sqrt2+8\sqrt5\right)\approx2628{,}2$, làm tròn được $2628$ nghìn đồng. Sai.
+
+c) $(A'BD)\colon\dfrac x8+\dfrac y4+\dfrac z4=1\Leftrightarrow x+2y+2z-8=0$. $d\left(D',(A'BD)\right)=\dfrac{|8+8-8|}3=\dfrac83>2$. Đúng.
+
+d) Đặt $s=\dfrac t{\sqrt2}$. Sau $t$ giây: $M(0;4-0{,}4s;0{,}4s)$, $N(8;0{,}3s;0{,}3s)$.
+$MN^2=64+(0{,}7s-4)^2+(0{,}1s)^2=0{,}5s^2-5{,}6s+80$ nhỏ nhất khi $s=5{,}6$, tức $t=5{,}6\sqrt2\approx7{,}9$ giây (khi đó cả hai điểm sáng đều chưa về đích vì $\dfrac{4\sqrt2}{0{,}4}\approx14{,}1$). Sai.}
+\end{ex}

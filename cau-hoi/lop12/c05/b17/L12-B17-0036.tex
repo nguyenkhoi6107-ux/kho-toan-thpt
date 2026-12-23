@@ -1,0 +1,30 @@
+%% ma: L12-B17-0036
+%% lop: 12
+%% chuong: 5
+%% bai: 17
+%% dang: 12.17.21
+%% loai: DS
+%% muc: [TH, TH, VD, VDC]
+%% dap_an: "ĐĐĐĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử THPT chuyên Lê Khiết, Quảng Ngãi - 2026, Câu 18"
+%% kien_thuc: "Bài 15 (phương trình tham số của đường thẳng), Bài 17 (phương trình mặt cầu, khoảng cách từ điểm đến mặt cầu, giao với mặt phẳng); chuyển động thẳng nhanh dần đều"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Tổng thời gian chính xác hơn là 4,653 giây. Đề ghi rõ phi thuyền đứng yên và vận tốc ban đầu bằng 0 (đề gốc không nói)."
+\begin{ex}
+Trong một trò chơi điện tử, với hệ trục tọa độ $Oxyz$ cho trước, đơn vị giả định trên mỗi trục là mét, người chơi điều khiển nhân vật chính như một chất điểm di động trên mặt đất (là mặt phẳng $(Oxy)$). Sau khi chiến đấu để vượt qua thử thách, nhân vật chính muốn qua màn thì phải đến vị trí gần với một phi thuyền để được bay vào trong phi thuyền đi đến một màn khác, gặp những thử thách mới. Giả sử nhân vật chính sau khi chiến đấu xong màn một thì đứng ở vị trí $A$ có tọa độ $(1;2;0)$, khi ấy trên bầu trời xuất hiện một chiếc phi thuyền đứng yên ở vị trí $(-8;-3;4)$; nhân vật chính nếu cách phi thuyền không quá $5$ mét thì được phép bay vào phi thuyền.
+\choiceTF
+{\True Vùng được phép bay được giới hạn bởi mặt cầu có phương trình $(x+8)^2+(y+3)^2+(z-4)^2=25$.}
+{\True Khi nhân vật chính vừa chiến đấu xong thì khoảng cách ngắn nhất từ nhân vật chính đến vùng được phép bay bằng $6{,}05$ m (làm tròn đến hàng phần trăm).}
+{\True Nhân vật chính chạy trên một đường thẳng $d$ để đến được vị trí gần vùng được phép bay nhất, phương trình tham số đường thẳng $d$ là $\begin{cases}x=1+9t\\y=2+5t\\z=0.\end{cases}$}
+{\True Nhân vật chính xuất phát từ $A$ với vận tốc ban đầu bằng $0$, chạy trên đường thẳng $d$ với gia tốc $1$ m/s$^2$, ngay khi được phép thì bay lên phi thuyền với tốc độ $6$ m/s. Tổng thời gian của quá trình nói trên bằng $4{,}7$ giây (làm tròn đến hàng phần chục).}
+\loigiai{Gọi $P(-8;-3;4)$ là vị trí phi thuyền, $H(-8;-3;0)$ là hình chiếu của $P$ lên mặt đất.
+
+a) Vùng được phép bay là khối cầu tâm $P$ bán kính $5$. Đúng.
+
+b) $AP=\sqrt{81+25+16}=\sqrt{122}$, khoảng cách ngắn nhất $\sqrt{122}-5\approx6{,}05$ m. Đúng.
+
+c) Vùng được phép bay cắt mặt đất theo hình tròn tâm $H$ bán kính $\sqrt{5^2-4^2}=3$. Để đến vùng này theo đường ngắn nhất, nhân vật chạy trên đường thẳng $AH$, có $\overrightarrow{HA}=(9;5;0)$. Đúng.
+
+d) $AH=\sqrt{106}$, quãng đường chạy $s=\sqrt{106}-3\approx7{,}296$ m. $s=\dfrac12t_1^2\Rightarrow t_1=\sqrt{2s}\approx3{,}82$ giây. Quãng đường bay $5$ m, $t_2=\dfrac56\approx0{,}83$ giây. Tổng $\approx4{,}65$, làm tròn được $4{,}7$ giây. Đúng.}
+\end{ex}

@@ -1,0 +1,43 @@
+%% ma: L12-B16-0025
+%% lop: 12
+%% chuong: 5
+%% bai: 16
+%% dang: 12.16.18
+%% loai: DS
+%% muc: [TH, TH, TH, VDC]
+%% dap_an: "ĐSĐS"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử Sở Nghệ An 2026, Câu 7"
+%% kien_thuc: "Bài 14 (khoảng cách từ điểm đến mặt phẳng), Bài 15 (giao điểm của đường thẳng và mặt phẳng), Bài 16 (góc giữa đường thẳng và mặt phẳng)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Hình gốc là tranh minh họa có ghi S, u, Δ, M, (P); dựng lại bằng TikZ theo tọa độ thật (kích thước tấm pin và giá đỡ minh họa)."
+\begin{ex}
+Trong một mô hình nông nghiệp công nghệ cao, một tấm pin năng lượng mặt trời phẳng được lắp đặt nghiêng sao cho bề mặt của nó nằm trên mặt phẳng $(P)\colon2x+2y+z-6=0$ (xét trong hệ không gian tọa độ $Oxyz$ với đơn vị đo là mét, mặt phẳng $(Oxy)$ được xem là mặt đất phẳng). Người ta lắp đặt một robot cố định ở trên cao để kiểm tra bụi bẩn. Robot có mắt phát tia laser tại điểm $S(1;1;6)$. Robot thực hiện quét tia laser trên bề mặt tấm pin. Tại một thời điểm, tia laser được chiếu theo đường thẳng $\Delta$ có vectơ chỉ phương $\vec u=(1;-2;-2)$ và chạm vào bề mặt tấm pin tại điểm $M$.
+\begin{center}
+\begin{tikzpicture}[x={(-.6cm,-.4cm)},y={(.9cm,-.2cm)},z={(0cm,.7cm)}]
+  \fill[green!8] (6,-5,0)--(6,3,0)--(-1,3,0)--(-1,-5,0)--cycle;
+  \draw[khuat] (.5,-.5,0)--(.5,-.5,6) (2.5,-2.5,0)--(2.5,-2.5,6);
+  \draw (3.5,-1.5,0)--(3.5,-1.5,2) (1.5,.5,0)--(1.5,.5,2);
+  \draw[fill=blue!10] (3.5,-1.5,2)--(1.5,.5,2)--(.5,-.5,6)--(2.5,-2.5,6)--cycle;
+  \draw[very thick,gray] (1,1,0)--(1,1,6);
+  \coordinate (S) at (1,1,6);\coordinate (M) at (2,-1,4);
+  \draw[thick,red] (S)--(M) node[pos=.78,below right,black,inner sep=1pt]{$\Delta$};
+  \draw[->,very thick,red!70!black] (S)--(1.4,.2,5.2) node[midway,below right,black,inner sep=1pt]{$\vec u$};
+  \fill (S) circle (1.5pt) node[above right]{$S$ (robot)} (M) circle (1.5pt) node[below left]{$M$};
+  \path (3.1,-1.5,2.6) node[right,font=\footnotesize]{$(P)$};
+  \path (5.2,1.6,0) node[font=\footnotesize]{mặt đất $(Oxy)$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Khoảng cách từ mắt phát tia laser $S$ đến mặt phẳng $(P)$ bằng $\dfrac43$ mét.}
+{Điểm $M$ có tọa độ là $(1;1;2)$.}
+{\True Góc $\alpha$ hợp bởi tia laser $\Delta$ và mặt phẳng $(P)$ thỏa mãn hệ thức $\sin\alpha=\dfrac49$.}
+{Khi vệ sinh, nước được phun trúng điểm chạm của tia laser trên tấm pin sẽ tạo thành dòng nước chảy trên bề mặt pin xuống đất theo hướng dốc nhất, quỹ đạo chảy của dòng nước nằm trên một đường thẳng. Đường thẳng đó có một vectơ chỉ phương là $\vec v=(1;1;3)$.}
+\loigiai{a) $d\left(S,(P)\right)=\dfrac{|2+2+6-6|}{\sqrt{4+4+1}}=\dfrac43$. Đúng.
+
+b) $M(1+t;1-2t;6-2t)\in(P)\Leftrightarrow4-4t=0\Leftrightarrow t=1$, suy ra $M(2;-1;4)$. Sai.
+
+c) $\sin\alpha=\dfrac{|2\cdot1+2\cdot(-2)+1\cdot(-2)|}{3\cdot3}=\dfrac49$. Đúng.
+
+d) Giao tuyến của $(P)$ với mặt đất có vectơ chỉ phương $\left[\vec n_P,\vec k\right]=(2;-2;0)$. Hướng dốc nhất nằm trong $(P)$ và vuông góc với giao tuyến này, có vectơ chỉ phương $(1;1;-4)$. Vectơ $(1;1;3)$ có $\vec v\cdot\vec n_P=7\ne0$ nên không song song với $(P)$. Sai.}
+\end{ex}

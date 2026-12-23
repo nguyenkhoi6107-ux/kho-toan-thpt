@@ -1,0 +1,45 @@
+%% ma: L12-B17-0031
+%% lop: 12
+%% chuong: 5
+%% bai: 17
+%% dang: 12.17.1
+%% loai: DS
+%% muc: [NB, TH, TH, VD]
+%% dap_an: "SSSĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử THPT Hàm Rồng, Thanh Hóa - 2026, Câu 12"
+%% kien_thuc: "Bài 15 (phương trình tham số của đường thẳng, giao với mặt phẳng tọa độ), Bài 17 (giao của đường thẳng và mặt cầu); chuyển động thẳng đều"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Hình gốc là tranh phong cảnh có thêm các điểm P, Q, C, D, M không dùng trong đề, và đặt B ngoài vùng phủ sóng (thực ra OB = 7); dựng lại bằng TikZ theo tọa độ thật. Thêm 'không quá' trước 7 km."
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, mỗi đơn vị trên trục ứng với $1$ km, mặt đất là mặt phẳng $(Oxy)$. Một máy bay đang bay theo đường thẳng và lần lượt bay qua các điểm $A(10;-8;9)$, $B(2;-3;6)$ trong quá trình tiếp cận hạ cánh. Tại điểm $O(0;0;0)$ có một trạm radar, radar này phát hiện được những vật thể bay cách nó không quá $7$ km.
+\begin{center}
+\tdplotsetmaincoords{68}{140}
+\begin{tikzpicture}[tdplot_main_coords,scale=.3]
+  \fill[green!8] (14,-11,0)--(14,12,0)--(-17,12,0)--(-17,-11,0)--cycle;
+  \coordinate (O) at (0,0,0);
+  \fill[blue!12] plot[domain=140:320,samples=60,smooth] ({7*cos(\x)},{7*sin(\x)},0) -- cycle;
+  \begin{scope}[tdplot_screen_coords]
+    \fill[blue!12] (7,0) arc (0:180:7) -- cycle;
+    \draw[blue!60!black] (7,0) arc (0:180:7);
+  \end{scope}
+  \draw[blue!60!black,khuat] plot[domain=140:320,samples=60,smooth] ({7*cos(\x)},{7*sin(\x)},0);
+  \draw[blue!60!black] plot[domain=-40:140,samples=60,smooth] ({7*cos(\x)},{7*sin(\x)},0);
+  \coordinate (A) at (10,-8,9);\coordinate (B) at (2,-3,6);\coordinate (L) at (-14,7,0);
+  \draw[thick,->] (A)--(L);
+  \fill (A) circle (4pt) node[above]{$A$} (B) circle (4pt) node[above]{$B$} (L) circle (4pt) node[below]{$L$}
+    (O) circle (4pt) node[below]{$O$ (radar)};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Máy bay ở vị trí $A$ thấp hơn khi nó ở vị trí $B$ so với mặt đất.}
+{Phương trình đường thẳng $AB$ là $\begin{cases}x=2+8t\\y=-3-5t\\z=6-3t.\end{cases}$}
+{Máy bay hạ cánh tại vị trí $L$ trên mặt đất có tọa độ là $L(14;7;0)$.}
+{\True Khi bay trong vùng phủ sóng của radar, máy bay bay với tốc độ ổn định $250$ km/h. Thời gian máy bay bay trong vùng phủ sóng của radar là hơn $142$ giây.}
+\loigiai{a) $z_A=9>z_B=6$. Sai.
+
+b) $\overrightarrow{AB}=(-8;5;-3)$, còn $(8;-5;-3)$ không cùng phương với $\overrightarrow{AB}$. Sai.
+
+c) $AB\colon x=2-8t$, $y=-3+5t$, $z=6-3t$. Cho $z=0$ được $t=2$, $L(-14;7;0)$. Sai.
+
+d) $(2-8t)^2+(-3+5t)^2+(6-3t)^2=49\Leftrightarrow98t^2-98t=0\Leftrightarrow t=0$ hoặc $t=1$. Máy bay vào vùng phủ sóng tại $B$ và ra tại $(-6;2;3)$, quãng đường $\sqrt{98}=7\sqrt2$ km. Thời gian $\dfrac{7\sqrt2}{250}\cdot3600\approx142{,}6$ giây. Đúng.}
+\end{ex}

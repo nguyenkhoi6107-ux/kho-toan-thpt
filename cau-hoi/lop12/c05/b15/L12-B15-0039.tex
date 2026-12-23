@@ -1,0 +1,36 @@
+%% ma: L12-B15-0039
+%% lop: 12
+%% chuong: 5
+%% bai: 15
+%% dang: 12.15.28
+%% loai: TLN
+%% muc: VD
+%% dap_an: "6"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử Sở Quảng Trị 2026, Câu 26"
+%% kien_thuc: "Bài 7, Bài 8 (tọa độ hóa, khoảng cách hai điểm), Bài 15 (phương trình tham số của đường thẳng); giá trị nhỏ nhất của hàm bậc hai"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Hình vẽ lại bằng TikZ, thay hình con kiến bằng chấm màu (vàng tại A, đen tại D)."
+\begin{ex}
+Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $20$ cm. Giả sử hai chú kiến vàng và đen xuất phát cùng một lúc tại các vị trí $A$ và $D$, kiến vàng đi thẳng từ $A$ đến $D'$ với vận tốc $1$ cm/s và kiến đen đi thẳng từ $D$ đến $B$ với vận tốc $2$ cm/s. Hỏi sau bao nhiêu giây kể từ khi bắt đầu xuất phát, khoảng cách giữa hai con kiến là bé nhất (kết quả làm tròn đến hàng đơn vị)?
+\begin{center}
+\begin{tikzpicture}[x={(.15cm,0cm)},y={(-.07cm,-.06cm)},z={(0cm,.15cm)}]
+  \coordinate (A) at (0,0,0);\coordinate (B) at (0,20,0);\coordinate (D) at (20,0,0);\coordinate (C) at (20,20,0);
+  \coordinate (A') at (0,0,20);\coordinate (B') at (0,20,20);\coordinate (D') at (20,0,20);\coordinate (C') at (20,20,20);
+  \draw[khuat] (A)--(B) (A)--(D) (A)--(A');
+  \draw (B)--(C)--(D)--(D')--(A')--(B')--(B) (B')--(C')--(D') (C')--(C);
+  \draw[khuat,orange!90!black,thick,postaction={decorate,decoration={markings,mark=at position .25 with {\arrow{Stealth}}}}] (A)--(D');
+  \draw[khuat,blue!70!black,thick,postaction={decorate,decoration={markings,mark=at position .25 with {\arrow{Stealth}}}}] (D)--(B);
+  \path (A) node[above left]{$A$} (B) node[below left]{$B$} (C) node[below right]{$C$} (D) node[right]{$D$}
+    (A') node[above left]{$A'$} (B') node[left]{$B'$} (C') node[below left]{$C'$} (D') node[above right]{$D'$};
+  \path (B)--(C) node[midway,below]{$20$ cm};
+  \fill[orange] (A) circle (2.2pt); \fill (D) circle (2.2pt);
+\end{tikzpicture}
+\end{center}
+\shortans{6}
+\loigiai{Chọn hệ trục $Oxyz$ với $O\equiv A$, $D(20;0;0)$, $B(0;20;0)$, $A'(0;0;20)$, suy ra $D'(20;0;20)$.
+
+Sau $t$ giây, đặt $s=\dfrac t{\sqrt2}$: kiến vàng ở $M(s;0;s)$, kiến đen ở $N(20-2s;2s;0)$ (với $0\le t\le10\sqrt2$).
+
+$MN^2=(20-3s)^2+4s^2+s^2=14s^2-120s+400$ nhỏ nhất khi $s=\dfrac{30}7$, tức $t=\dfrac{30\sqrt2}7\approx6{,}06$ (thỏa mãn). Vậy sau khoảng $6$ giây.}
+\end{ex}

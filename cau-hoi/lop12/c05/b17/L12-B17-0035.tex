@@ -1,0 +1,29 @@
+%% ma: L12-B17-0035
+%% lop: 12
+%% chuong: 5
+%% bai: 17
+%% dang: 12.17.21
+%% loai: DS
+%% muc: [TH, VD, VD, VD]
+%% dap_an: "ĐĐĐĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử Sở Đồng Tháp 2026, Câu 16"
+%% kien_thuc: "Bài 8 (khoảng cách hai điểm), Bài 14 (khoảng cách từ điểm đến mặt phẳng tọa độ), Bài 17 (mặt cầu, giao với mặt phẳng)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt; có bổ sung dữ kiện vào đề: đề gốc thiếu bán kính của (S1), đã thêm r1 = 5 (giá trị suy từ con số ở ý b)"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Đề gốc không cho bán kính (S1) nên các ý b, c, d không xác định; r1 = 5 là giá trị khớp với biểu thức 175 - 50 căn 6 ở ý b. Ý d) đổi 'vào bên trong khối cầu' thành 'đến mặt cầu' cho khớp đề dẫn."
+\begin{ex}
+Trong không gian với hệ tọa độ $Oxyz$, cho hai mặt cầu $(S_1)$ và $(S_2)$ có tâm lần lượt là $I(-4;-5;0)$ và $J(6;8;3)$. Các mặt cầu $(S_1)$, $(S_2)$ cắt mặt phẳng $(Oxy)$ theo các đường tròn có bán kính lần lượt là $r_1=5$ và $r_2=4$. Một điểm $M$ có tọa độ cố định $M(1;0;10)$. Một điểm $C$ di chuyển từ $M$ đến một điểm bất kỳ thuộc mặt cầu $(S_1)$ hoặc $(S_2)$. Năng lượng tiêu hao khi di chuyển của điểm $C$ được xác định bởi hàm số $E(s)=\dfrac1{12}s^2$ (đơn vị năng lượng), trong đó $s$ là độ dài quãng đường di chuyển.
+\choiceTF
+{\True Bán kính của mặt cầu $(S_2)$ bằng $5$.}
+{\True Năng lượng tối thiểu để điểm $C$ di chuyển từ $M$ đến bề mặt khối cầu tâm $I$ là $\dfrac{175-50\sqrt6}{12}$ (đơn vị năng lượng).}
+{\True Gọi $A$ và $B$ lần lượt là hai điểm bất kỳ thuộc mặt cầu $(S_1)$ và $(S_2)$. Độ dài lớn nhất của đoạn $AB$ có giá trị lớn hơn $25$.}
+{\True Năng lượng tối thiểu để điểm $C$ di chuyển đến mặt cầu $(S_2)$ nhỏ hơn năng lượng tối thiểu để điểm $C$ di chuyển đến mặt cầu $(S_1)$.}
+\loigiai{a) $d\left(J,(Oxy)\right)=3$, $R_2=\sqrt{3^2+4^2}=5$. Đúng.
+
+b) $I\in(Oxy)$ nên $R_1=r_1=5$. $MI=\sqrt{25+25+100}=5\sqrt6>5$, quãng đường ngắn nhất $s=5\sqrt6-5$.
+$E=\dfrac{\left(5\sqrt6-5\right)^2}{12}=\dfrac{175-50\sqrt6}{12}$. Đúng.
+
+c) $AB\le IJ+R_1+R_2=\sqrt{278}+10\approx26{,}7>25$, dấu bằng xảy ra khi $A,I,J,B$ thẳng hàng theo thứ tự đó. Đúng.
+
+d) $MJ=\sqrt{25+64+49}=\sqrt{138}<\sqrt{150}=MI$ và $R_1=R_2$ nên quãng đường ngắn nhất đến $(S_2)$ nhỏ hơn. Đúng.}
+\end{ex}

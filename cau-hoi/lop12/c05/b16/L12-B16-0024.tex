@@ -1,0 +1,28 @@
+%% ma: L12-B16-0024
+%% lop: 12
+%% chuong: 5
+%% bai: 16
+%% dang: 12.16.17
+%% loai: DS
+%% muc: [TH, VD, TH, VD]
+%% dap_an: "ĐSĐS"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): không ghi tên đề, Câu 5"
+%% kien_thuc: "Bài 8 (độ dài vectơ, góc giữa hai vectơ), Bài 12 (quãng đường bằng tích phân của vận tốc), Bài 16 (góc giữa đường thẳng và mặt phẳng)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới đề xuất, chờ giáo viên duyệt"
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Diễn đạt lại ý a), b) cho gọn (đưa định nghĩa vectơ u lên đề dẫn) và ghi rõ hạt ở A khi t = 0."
+\begin{ex}
+Trong không gian $Oxyz$ (đơn vị trên mỗi trục là mm), một hạt proton chuyển động trong điện trường từ điểm $A(2;1;5)$ tại thời điểm $t=0$ theo một đường thẳng hướng lên trên. Hướng chuyển động của hạt tạo với mặt phẳng $(Oxy)$ một góc $30^\circ$. Biết hình chiếu vuông góc của hướng chuyển động lên mặt phẳng $(Oxy)$ hợp với trục $Ox$ một góc $45^\circ$. Vận tốc của hạt tại thời điểm $t$ (giây) là $v(t)=k\mathrm e^{0{,}5t}$ (mm/s) với $k$ là hằng số dương. Biết rằng trong $2\ln2$ giây đầu tiên, hạt đi được quãng đường là $20$ mm. Gọi $\vec u=(a;b;c)$ là vectơ đơn vị cùng hướng với hướng chuyển động và $B(x_B;y_B;z_B)$ là vị trí của hạt tại thời điểm $t=2$ (giây).
+\choiceTF
+{\True $c=\sin30^\circ=\dfrac12$.}
+{$\vec u=\left(\dfrac{\sqrt3}2;\dfrac{\sqrt3}2;\dfrac12\right)$.}
+{\True Hằng số $k$ trong công thức vận tốc có giá trị bằng $10$.}
+{Tại vị trí $B$, cao độ $z_B$ của hạt là $20$ mm (làm tròn kết quả đến hàng đơn vị).}
+\loigiai{a) Hạt đi lên nên $c>0$ và $c=|\vec u|\sin30^\circ=\dfrac12$. Đúng.
+
+b) $\left|\left(\dfrac{\sqrt3}2;\dfrac{\sqrt3}2;\dfrac12\right)\right|=\dfrac{\sqrt7}2\ne1$ nên không phải vectơ đơn vị. (Hình chiếu của $\vec u$ lên $(Oxy)$ dài $\cos30^\circ=\dfrac{\sqrt3}2$ nên $|a|=|b|=\dfrac{\sqrt3}2\cdot\dfrac{\sqrt2}2=\dfrac{\sqrt6}4$.) Sai.
+
+c) $\displaystyle\int_0^{2\ln2}k\mathrm e^{0{,}5t}\,\mathrm dt=2k\left(\mathrm e^{\ln2}-1\right)=2k=20\Leftrightarrow k=10$. Đúng.
+
+d) $AB=\displaystyle\int_0^210\mathrm e^{0{,}5t}\,\mathrm dt=20(\mathrm e-1)$. $z_B=5+\dfrac12\cdot20(\mathrm e-1)=10\mathrm e-5\approx22{,}2$, làm tròn được $22$ mm. Sai.}
+\end{ex}

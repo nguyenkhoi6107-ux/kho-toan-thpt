@@ -1,0 +1,28 @@
+%% ma: L12-B15-0037
+%% lop: 12
+%% chuong: 5
+%% bai: 15
+%% dang: 12.15.23
+%% loai: DS
+%% muc: [TH, NB, TH, VD]
+%% dap_an: "ĐĐSĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử Sở Đà Nẵng 2026, Câu 3"
+%% kien_thuc: "Bài 8 (khoảng cách hai điểm, độ dài vectơ), Bài 15 (phương trình tham số của đường thẳng); giá trị nhỏ nhất của hàm bậc hai"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Đề gốc viết 'khoảng cách giữ hai máy bay và thể lạ' (lỗi gõ), đã sửa; ý d) ghi rõ cất cánh tại t = 0."
+\begin{ex}
+Bay flycam trái phép là hành vi tiềm ẩn nguy cơ uy hiếp trực tiếp an toàn hàng không, lĩnh vực liên quan tới tính mạng của hàng trăm hành khách trên mỗi chuyến bay. Một cảng hàng không quốc tế thiết lập hệ thống rađa giám sát được đặt tại gốc tọa độ $O(0;0;0)$ trong không gian $Oxyz$ (đơn vị: $1$ km, mặt phẳng $(Oxy)$ là mặt đất). Tại thời điểm $t=0$, rađa quét được tín hiệu của một flycam xâm nhập tại điểm $A(4;2;2)$ và đang bay theo đường thẳng với vectơ vận tốc là $\vec{v_1}=(-1;0;0)$ (đơn vị: km/phút). Cùng lúc đó, máy bay chở khách A321 đang chờ lệnh cất cánh tại điểm $B(0;-2;0)$. Nếu được cấp phép, quỹ đạo cất cánh dự kiến của máy bay là đường thẳng với vectơ vận tốc là $\vec{v_2}=(0;4;3)$ (đơn vị: km/phút). Kiểm soát viên không lưu không được phép cấp lệnh cất cánh cho máy bay thương mại nếu hệ thống dự báo có bất kỳ thời điểm nào khoảng cách giữa máy bay và vật thể lạ nhỏ hơn $5$ km.
+\choiceTF
+{\True Khoảng cách từ vị trí ban đầu của máy bay đến flycam tại thời điểm phát hiện lớn hơn $5$ km.}
+{\True Phương trình đường thẳng mô tả quỹ đạo máy bay cất cánh là $\begin{cases}x=0\\y=-2+4t\\z=3t.\end{cases}$}
+{Tốc độ của flycam là $1$ km/h và tốc độ cất cánh dự kiến của máy bay A321 là $300$ km/h.}
+{\True Nếu máy bay A321 được phép cất cánh tại thời điểm $t=0$, khoảng cách ngắn nhất giữa nó với chiếc flycam sẽ đạt được vào thời điểm $1$ phút kể từ lúc rời đường băng.}
+\loigiai{a) $AB=\sqrt{4^2+4^2+2^2}=6>5$ (km). Đúng.
+
+b) Đường thẳng qua $B(0;-2;0)$, có vectơ chỉ phương $\vec{v_2}=(0;4;3)$. Đúng.
+
+c) $|\vec{v_1}|=1$ km/phút $=60$ km/h; $|\vec{v_2}|=5$ km/phút $=300$ km/h. Sai (tốc độ flycam).
+
+d) Sau $t$ phút, flycam ở $M(4-t;2;2)$, máy bay ở $N(0;-2+4t;3t)$.
+$MN^2=(4-t)^2+(4-4t)^2+(2-3t)^2=26t^2-52t+36=26(t-1)^2+10$, nhỏ nhất khi $t=1$. Đúng.}
+\end{ex}

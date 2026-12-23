@@ -1,0 +1,27 @@
+%% ma: L12-B17-0033
+%% lop: 12
+%% chuong: 5
+%% bai: 17
+%% dang: 12.17.1
+%% loai: DS
+%% muc: [NB, NB, VD, VD]
+%% dap_an: "SĐSĐ"
+%% nguon: "Toan12-Chuong5-2026-PhuongPhapToaDoTrongKhongGian (thầy Võ Quang Duy; giáo viên gửi 23/12/2026, M16): Đề thi thử THPT Trần Phú, Quảng Ninh, lần 3 - 2026, Câu 14"
+%% kien_thuc: "Bài 14 (tích có hướng), Bài 15 (vectơ chỉ phương, giao của đường thẳng với mặt phẳng), Bài 17 (vị trí tương đối của đường thẳng và mặt cầu); điểm đối xứng"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy. Đổi 'cất cánh từ điểm A(5;5;6)' thành 'xuất phát từ' vì A ở độ cao 6 km."
+\begin{ex}
+Trong không gian $Oxyz$ (đơn vị trên các trục là km), mặt đất được xem là mặt phẳng $(Oxy)$. Một khu vực cấm bay được giới hạn bởi một khối cầu $(S)$ có tâm $I(0;0;4)$ và bán kính $R=3$. Một thiết bị bay không người lái (drone) xuất phát từ điểm $A(5;5;6)$ và bay theo đường thẳng với vectơ vận tốc $\vec v=(-2;-1;-2)$. Cho biết $\Delta$ là đường thẳng chứa quỹ đạo bay của drone.
+\choiceTF
+{Đường bay $\Delta$ của drone có một vectơ chỉ phương là $\vec u=(2;-1;2)$.}
+{\True Khoảng cách từ tâm $I$ của khu vực cấm bay $(S)$ đến mặt đất bằng $4$ km.}
+{Đường bay $\Delta$ của drone đi xuyên qua khu vực cấm bay $(S)$.}
+{\True Người ta muốn đặt một trạm thu phát sóng tại điểm $K$ trên mặt đất sao cho tổng khoảng cách $KA+KI$ đạt giá trị nhỏ nhất. Khi đó tọa độ của trạm $K$ là $(2;2;0)$.}
+\loigiai{a) $\vec v=-(2;1;2)$ không cùng phương với $(2;-1;2)$. Sai.
+
+b) $d\left(I,(Oxy)\right)=|4|=4$ (km). Đúng.
+
+c) $\overrightarrow{IA}=(5;5;2)$, $\left[\overrightarrow{IA},(2;1;2)\right]=(8;-6;-5)$, $d(I,\Delta)=\dfrac{\sqrt{125}}3\approx3{,}73>3$ nên $\Delta$ không cắt $(S)$. Sai.
+
+d) $A$, $I$ cùng phía so với $(Oxy)$. Lấy $I'(0;0;-4)$ đối xứng với $I$ qua $(Oxy)$: $KA+KI=KA+KI'\ge AI'$, dấu bằng khi $K=AI'\cap(Oxy)$. $AI'\colon(5t;5t;-4+10t)$, $z=0\Leftrightarrow t=\dfrac25$, $K(2;2;0)$. Đúng.}
+\end{ex}
