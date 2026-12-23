@@ -725,15 +725,15 @@
 # --- Đề xuất từ đơn vị M15 (ảnh đề kiểm tra cuối HK1 Toán 10), ngày 20/12/2026 ---
 10.5.1: {ten: "Giá trị lượng giác của hai góc bù nhau, góc phụ nhau: nhận biết công thức đúng", trang_thai: de-xuat}
 # --- Đề xuất từ đơn vị M16 (thầy Võ Quang Duy, câu Chương 5 trong đề thi Sở/Trường 2026), ngày 23/12/2026 ---
-12.15.27: {ten: "Hạt chuyển động thẳng với tốc độ phụ thuộc thời gian: hướng chuyển động cho bởi góc với ba trục, đường thẳng, vị trí (Đúng/Sai)", trang_thai: de-xuat}
-12.15.28: {ten: "Hai điểm chuyển động thẳng đều trên các đường chéo của hình hộp, hình lập phương: thời điểm khoảng cách ngắn nhất", trang_thai: de-xuat}
-12.16.17: {ten: "Hạt chuyển động thẳng biết góc của hướng chuyển động với mặt phẳng Oxy, vận tốc phụ thuộc thời gian: vectơ hướng, vị trí (Đúng/Sai)", trang_thai: de-xuat}
-12.16.18: {ten: "Tia laser chiếu lên tấm phẳng nghiêng: khoảng cách, giao điểm, góc đường thẳng - mặt phẳng, hướng dốc nhất (Đúng/Sai)", trang_thai: de-xuat}
-12.16.19: {ten: "Hai vật thể chuyển động thẳng đều trên hai đường chéo nhau: vị trí tương đối, góc giữa hai quỹ đạo, khoảng cách ngắn nhất (Đúng/Sai)", trang_thai: de-xuat}
-12.16.20: {ten: "Tia sáng tạo góc không đổi với trục tọa độ: vệt sáng trên mặt phẳng tọa độ là đường tròn, khoảng cách lớn nhất", trang_thai: de-xuat}
-12.17.17: {ten: "Tứ diện ABCD có A, B, C trên ba trục và DA, DB, DC đôi một vuông góc: mặt phẳng (ABC), tọa độ D, tâm mặt cầu ngoại tiếp (Đúng/Sai)", trang_thai: de-xuat}
-12.17.18: {ten: "Mặt cầu cho bởi phương trình: tâm, bán kính, vị trí tương đối với đường thẳng, mặt phẳng, điểm thuộc mặt cầu có tính chất cho trước (Đúng/Sai)", trang_thai: de-xuat}
-12.17.19: {ten: "Bóng của khối cầu trên mặt phẳng (tia sáng song song hoặc nguồn sáng điểm)", trang_thai: de-xuat}
-12.17.20: {ten: "Tứ diện cho tọa độ bốn đỉnh: đường cao, góc, mặt cầu tiếp xúc mặt đối diện, mặt phẳng cách đỉnh xa nhất (Đúng/Sai)", trang_thai: de-xuat}
-12.17.21: {ten: "Khoảng cách ngắn nhất, dài nhất từ điểm đến mặt cầu, giữa hai mặt cầu trong mô hình thực tế (Đúng/Sai)", trang_thai: de-xuat}
-12.17.22: {ten: "Mặt cầu đi qua hai điểm và tiếp xúc với mặt phẳng: tiếp điểm thuộc đường tròn cố định", trang_thai: de-xuat}
+12.15.27: {ten: "Hạt chuyển động thẳng với tốc độ phụ thuộc thời gian: hướng chuyển động cho bởi góc với ba trục, đường thẳng, vị trí (Đúng/Sai)", trang_thai: da-duyet}
+12.15.28: {ten: "Hai điểm chuyển động thẳng đều trên các đường chéo của hình hộp, hình lập phương: thời điểm khoảng cách ngắn nhất", trang_thai: da-duyet}
+12.16.17: {ten: "Hạt chuyển động thẳng biết góc của hướng chuyển động với mặt phẳng Oxy, vận tốc phụ thuộc thời gian: vectơ hướng, vị trí (Đúng/Sai)", trang_thai: da-duyet}
+12.16.18: {ten: "Tia laser chiếu lên tấm phẳng nghiêng: khoảng cách, giao điểm, góc đường thẳng - mặt phẳng, hướng dốc nhất (Đúng/Sai)", trang_thai: da-duyet}
+12.16.19: {ten: "Hai vật thể chuyển động thẳng đều trên hai đường chéo nhau: vị trí tương đối, góc giữa hai quỹ đạo, khoảng cách ngắn nhất (Đúng/Sai)", trang_thai: da-duyet}
+12.16.20: {ten: "Tia sáng tạo góc không đổi với trục tọa độ: vệt sáng trên mặt phẳng tọa độ là đường tròn, khoảng cách lớn nhất", trang_thai: da-duyet}
+12.17.17: {ten: "Tứ diện ABCD có A, B, C trên ba trục và DA, DB, DC đôi một vuông góc: mặt phẳng (ABC), tọa độ D, tâm mặt cầu ngoại tiếp (Đúng/Sai)", trang_thai: da-duyet}
+12.17.18: {ten: "Mặt cầu cho bởi phương trình: tâm, bán kính, vị trí tương đối với đường thẳng, mặt phẳng, điểm thuộc mặt cầu có tính chất cho trước (Đúng/Sai)", trang_thai: da-duyet}
+12.17.19: {ten: "Bóng của khối cầu trên mặt phẳng (tia sáng song song hoặc nguồn sáng điểm)", trang_thai: da-duyet}
+12.17.20: {ten: "Tứ diện cho tọa độ bốn đỉnh: đường cao, góc, mặt cầu tiếp xúc mặt đối diện, mặt phẳng cách đỉnh xa nhất (Đúng/Sai)", trang_thai: da-duyet}
+12.17.21: {ten: "Khoảng cách ngắn nhất, dài nhất từ điểm đến mặt cầu, giữa hai mặt cầu trong mô hình thực tế (Đúng/Sai)", trang_thai: da-duyet}
+12.17.22: {ten: "Mặt cầu đi qua hai điểm và tiếp xúc với mặt phẳng: tiếp điểm thuộc đường tròn cố định", trang_thai: da-duyet}
