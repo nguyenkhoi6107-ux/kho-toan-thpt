@@ -1,0 +1,33 @@
+%% ma: L12-B07-0037
+%% lop: 12
+%% chuong: 2
+%% bai: 7
+%% dang: 12.7.10
+%% loai: TLN
+%% muc: TH
+%% dap_an: "23"
+%% nguon: "Claude soạn 26/12/2026 theo ma trận giáo viên gửi (ô kho thiếu)"
+%% kien_thuc: "Bài 7 (tọa độ của điểm đối với hệ trục tọa độ)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu mới soạn, chờ giáo viên duyệt"
+\begin{ex}
+Một căn phòng có dạng hình hộp chữ nhật $OABC.O'A'B'C'$ với $OA=6$ m, $OC=8$ m và chiều cao $OO'=4$ m. Chọn hệ trục tọa độ $Oxyz$ sao cho các tia $Ox$, $Oy$, $Oz$ lần lượt chứa các điểm $A$, $C$, $O'$ (đơn vị trên mỗi trục là mét). Một bóng đèn được gắn tại điểm $I$ là tâm của trần nhà $O'A'B'C'$ (tham khảo hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=.55,x={(-.55cm,-.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\path (0,0,0) coordinate (O) (6,0,0) coordinate (A) (6,8,0) coordinate (B) (0,8,0) coordinate (C);
+\foreach \P in {O,A,B,C} \path (\P)+(0,0,4) coordinate (\P');
+\draw (A)--(B)--(C)--(C')--(B')--(A')--cycle (B)--(B') (A')--(O')--(C');
+\draw[khuat] (O)--(A) (O)--(C) (O)--(O');
+\draw[phu] (O')--(B') (A')--(C');
+\path (3,4,4) coordinate (I); \fill (I) circle (2.5pt);
+\draw[truc] (A)--++(1.8,0,0) node[left] {$x$};
+\draw[truc] (C)--++(0,1.5,0) node[below] {$y$};
+\draw[truc] (O')--++(0,0,1.5) node[left] {$z$};
+\path (O) node[below right] {$O$} (A) node[below right] {$A$} (B) node[below right] {$B$} (C) node[below right] {$C$}
+ (O') node[above left] {$O'$} (A') node[left] {$A'$} (B') node[below right] {$B'$} (C') node[above right] {$C'$} (I) node[above=2pt] {$I$};
+\end{tikzpicture}
+\end{center}
+Biết $I(a;b;c)$, tính giá trị của biểu thức $a+2b+3c$.
+\shortans{23}
+\loigiai{$I$ là tâm của hình chữ nhật $O'A'B'C'$ nên hình chiếu của $I$ trên các trục $Ox$, $Oy$, $Oz$ lần lượt ứng với $\dfrac{OA}2=3$, $\dfrac{OC}2=4$, $OO'=4$. Do đó $I(3;4;4)$ và $a+2b+3c=3+8+12=23$.}
+\end{ex}

@@ -1,0 +1,27 @@
+%% ma: L12-B05-0039
+%% lop: 12
+%% chuong: 1
+%% bai: 5
+%% dang: 12.5.28
+%% loai: DS
+%% muc: [NB, NB, TH, VD]
+%% dap_an: "ĐSĐĐ"
+%% nguon: "Claude soạn 26/12/2026 theo ma trận giáo viên gửi (ô kho thiếu)"
+%% kien_thuc: "Bài 5 (tốc độ thay đổi, mô hình thực tiễn), Bài 2 (GTLN, GTNN trên đoạn)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu mới soạn, chờ giáo viên duyệt"
+\begin{ex}
+Sau khi tiêm một loại thuốc, nồng độ thuốc trong máu của bệnh nhân sau $t$ giờ $(t\ge0)$ được mô hình hóa bởi hàm số $C(t)=\dfrac{20t}{t^2+4}$ (đơn vị: mg/L).
+\choiceTF
+{\True $C'(t)$ là tốc độ thay đổi tức thời của nồng độ thuốc trong máu tại thời điểm $t$.}
+{Nồng độ thuốc trong máu tại thời điểm $t=4$ giờ bằng $5$ mg/L.}
+{\True Nồng độ thuốc trong máu tăng trong $2$ giờ đầu và giảm sau thời điểm $t=2$ giờ.}
+{\True Trong khoảng thời gian từ $3$ giờ đến $8$ giờ sau khi tiêm, hiệu giữa nồng độ thuốc lớn nhất và nồng độ thuốc nhỏ nhất xấp xỉ bằng $2{,}26$ mg/L (kết quả làm tròn đến hàng phần trăm).}
+\loigiai{a) Đúng, theo ý nghĩa của đạo hàm.
+
+b) Sai: $C(4)=\dfrac{80}{20}=4$ mg/L.
+
+c) Đúng: $C'(t)=\dfrac{20(4-t^2)}{(t^2+4)^2}$; $C'(t)>0$ khi $0\le t<2$ và $C'(t)<0$ khi $t>2$.
+
+d) Đúng: trên $[3;8]$ hàm số nghịch biến nên $\max C=C(3)=\dfrac{60}{13}$, $\min C=C(8)=\dfrac{40}{17}$. Hiệu bằng $\dfrac{60}{13}-\dfrac{40}{17}=\dfrac{500}{221}\approx2{,}26$ mg/L.}
+\end{ex}

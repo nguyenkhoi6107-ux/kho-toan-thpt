@@ -1,0 +1,28 @@
+%% ma: L12-B04-0023
+%% lop: 12
+%% chuong: 1
+%% bai: 4
+%% dang: 12.4.4
+%% loai: TN4
+%% muc: NB
+%% dap_an: "A"
+%% nguon: "Claude soạn 26/12/2026 theo ma trận giáo viên gửi (ô kho thiếu)"
+%% kien_thuc: "Nhận dạng đồ thị hàm số bậc ba (Bài 4)"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu mới soạn, chờ giáo viên duyệt"
+\begin{ex}
+Đường cong trong hình vẽ là đồ thị của hàm số nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[x=0.8cm,y=0.65cm]
+\draw[truc] (-3,0)--(3,0) node[below] {$x$};
+\draw[truc] (0,-2.2)--(0,4.2) node[left] {$y$};
+\node[above left=-1pt] at (0,0) {$O$};
+\draw[phu] (-1,0)--(-1,3)--(0,3) (1,0)--(1,-1)--(0,-1);
+\node[below] at (-1,0) {$-1$}; \node[above] at (1,0) {$1$};
+\node[right] at (0,3) {$3$}; \node[left] at (0,-1) {$-1$};
+\draw[thick,smooth,samples=80,domain=-2.08:2.12] plot (\x,{\x*\x*\x-3*\x+1});
+\end{tikzpicture}
+\end{center}
+\choice{\True $y=x^3-3x+1$}{$y=-x^3+3x+1$}{$y=\dfrac{x+1}{x-1}$}{$y=\dfrac{x^2+1}{x}$}
+\loigiai{Đồ thị là một đường liền nét trên $\mathbb R$, có hai điểm cực trị nên là đồ thị hàm số bậc ba (loại C, D). Nhánh ngoài cùng bên phải đi lên nên $a>0$ (loại B). Chọn A.}
+\end{ex}

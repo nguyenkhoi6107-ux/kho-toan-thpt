@@ -761,3 +761,10 @@
 11.21.16: {ten: "Tăng trưởng dân số theo mô hình mũ: tìm năm (thời gian) đạt một mức cho trước", trang_thai: da-duyet}
 11.21.17: {ten: "Gửi góp, trả góp, khai thác định kì: tìm số kì (bất phương trình mũ)", trang_thai: da-duyet}
 11.21.18: {ten: "Mô hình mũ trong khoa học, đời sống (vi khuẩn, virus, bèo, phóng xạ, nạp pin, tần số): tìm thời gian hoặc đại lượng ở số mũ", trang_thai: da-duyet}
+12.3.15: {ten: "Hàm số x + a/(x - b): tiệm cận, giao với trục hoành, giá trị lớn nhất của hàm hợp (Đúng/Sai)", trang_thai: de-xuat}
+12.5.28: {ten: "Mô hình nồng độ thuốc at/(t^2 + b): tốc độ thay đổi, biến thiên, giá trị lớn nhất, nhỏ nhất trên một đoạn (Đúng/Sai)", trang_thai: de-xuat}
+12.8.56: {ten: "Ba điểm cho bằng tọa độ: hình chiếu, tọa độ vectơ, dạng tam giác, điểm trên (Oxy) cách đều ba điểm (Đúng/Sai)", trang_thai: de-xuat}
+12.10.5: {ten: "Hai mẫu số liệu ghép nhóm: khoảng biến thiên, khoảng tứ phân vị, so sánh độ lệch chuẩn (Đúng/Sai)", trang_thai: de-xuat}
+12.1.29: {ten: "Tính giá trị cực đại, cực tiểu của hàm số bậc ba cho bằng công thức", trang_thai: de-xuat}
+12.2.14: {ten: "Tìm tham số m khi biết hệ thức giữa giá trị lớn nhất và nhỏ nhất trên một đoạn", trang_thai: de-xuat}
+12.8.57: {ten: "Tổng khoảng cách từ một điểm trên đường thẳng đến hai điểm trong không gian nhỏ nhất (mô hình kéo cáp)", trang_thai: de-xuat}

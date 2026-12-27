@@ -1,0 +1,38 @@
+%% ma: L12-B08-0204
+%% lop: 12
+%% chuong: 2
+%% bai: 8
+%% dang: 12.8.57
+%% loai: TLN
+%% muc: VDC
+%% dap_an: "78,1"
+%% nguon: "Claude soạn 26/12/2026 theo ma trận giáo viên gửi (ô kho thiếu)"
+%% kien_thuc: "Bài 8 (biểu thức tọa độ của độ dài, tổng vectơ), bất đẳng thức độ dài vectơ"
+%% trang_thai: cho-duyet
+%% ly_do: "Câu mới soạn, chờ giáo viên duyệt"
+\begin{ex}
+Trên một vùng đất bằng phẳng có một con đường thẳng, hai tòa nhà nằm ở hai phía của con đường. Người ta cần kéo cáp từ điểm $A$ trên tòa nhà thứ nhất ở độ cao $16$ m và từ điểm $B$ trên tòa nhà thứ hai ở độ cao $18$ m đến cùng một điểm $M$ nằm trên con đường. Gọi $H$, $K$ lần lượt là hình chiếu vuông góc của $A$, $B$ trên mặt đất; $E$, $F$ lần lượt là hình chiếu vuông góc của $H$, $K$ trên con đường. Biết $HE=12$ m, $KF=24$ m và $EF=60$ m (tham khảo hình vẽ).
+\begin{center}
+\begin{tikzpicture}[scale=.1,x={(1cm,0cm)},y={(.5cm,.45cm)},z={(0cm,1cm)}]
+\fill[gray!10] (-10,-20,0)--(75,-20,0)--(75,34,0)--(-10,34,0)--cycle;
+\path (0,0,0) coordinate (E) (60,0,0) coordinate (F) (0,-12,0) coordinate (H) (60,24,0) coordinate (K)
+ (0,-12,16) coordinate (A) (60,24,18) coordinate (B) (24,0,0) coordinate (M);
+\draw[very thick,gray] (-10,0,0)--(75,0,0);
+\draw (A)--(H) (B)--(K);
+\draw[khuat] (H)--(E) (K)--(F);
+\draw[thick,blue] (A)--(M)--(B);
+\foreach \P in {A,B,H,K,E,F,M} \fill (\P) circle (14pt);
+\path (A) node[left] {$A$} (B) node[right] {$B$} (H) node[below] {$H$} (K) node[right] {$K$} (E) node[above left] {$E$} (F) node[below] {$F$} (M) node[below] {$M$};
+\path ($(A)!.5!(H)$) node[left] {$16$} ($(B)!.5!(K)$) node[right] {$18$} ($(H)!.5!(E)$) node[below right=-1pt] {$12$} ($(K)!.5!(F)$) node[below right=-1pt] {$24$};
+\end{tikzpicture}
+\end{center}
+Tổng độ dài hai đoạn cáp $MA+MB$ ngắn nhất bằng bao nhiêu mét (coi các đoạn cáp là đoạn thẳng, kết quả làm tròn đến hàng phần mười)?
+\shortans{78,1}
+\loigiai{Chọn hệ trục $Oxyz$ có $O\equiv E$, tia $Ox$ chứa $F$, mặt phẳng $(Oxy)$ là mặt đất, tia $Oz$ hướng lên trên, sao cho $A(0;-12;16)$, $B(60;24;18)$, $M(x;0;0)$.
+
+$MA=\sqrt{x^2+12^2+16^2}=\sqrt{x^2+20^2}$, $MB=\sqrt{(60-x)^2+24^2+18^2}=\sqrt{(60-x)^2+30^2}$.
+
+Xét $\vec u=(x;20;0)$, $\vec v=(60-x;30;0)$, ta có $\vec u+\vec v=(60;50;0)$ và
+\[MA+MB=|\vec u|+|\vec v|\ge|\vec u+\vec v|=\sqrt{60^2+50^2}=\sqrt{6100}\approx78{,}1.\]
+Dấu bằng xảy ra khi $\vec u$, $\vec v$ cùng hướng: $\dfrac x{20}=\dfrac{60-x}{30}\Leftrightarrow x=24$ (thỏa mãn). Vậy tổng độ dài ngắn nhất xấp xỉ $78{,}1$ m.}
+\end{ex}
