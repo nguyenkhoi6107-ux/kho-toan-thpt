@@ -768,3 +768,7 @@
 12.1.29: {ten: "Tính giá trị cực đại, cực tiểu của hàm số bậc ba cho bằng công thức", trang_thai: de-xuat}
 12.2.14: {ten: "Tìm tham số m khi biết hệ thức giữa giá trị lớn nhất và nhỏ nhất trên một đoạn", trang_thai: de-xuat}
 12.8.57: {ten: "Tổng khoảng cách từ một điểm trên đường thẳng đến hai điểm trong không gian nhỏ nhất (mô hình kéo cáp)", trang_thai: de-xuat}
+12.14.45: {ten: "Phương trình mặt phẳng đi qua một điểm và có cặp vectơ chỉ phương cho trước", trang_thai: da-duyet}
+12.15.29: {ten: "Vectơ chỉ phương của đường thẳng chứa cạnh hình hộp (dùng vectơ bằng nhau)", trang_thai: da-duyet}
+12.15.30: {ten: "Đường thẳng đi qua một điểm, nằm trong mặt phẳng và cắt đường thẳng cho trước", trang_thai: da-duyet}
+12.15.31: {ten: "Điều kiện hai đường thẳng vuông góc (tìm tham số)", trang_thai: da-duyet}

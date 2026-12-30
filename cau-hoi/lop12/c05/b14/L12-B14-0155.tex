@@ -1,0 +1,28 @@
+%% ma: L12-B14-0155
+%% lop: 12
+%% chuong: 5
+%% bai: 14
+%% dang: 12.14.21
+%% loai: DS
+%% muc: [NB, TH, VD, VD]
+%% dap_an: "ĐSĐĐ"
+%% nguon: "Ảnh giáo viên gửi 30/12/2026 (Huỳnh Văn Ánh, Chuyên đề V Hình học 12 - Phương pháp tọa độ trong không gian, Đề test theo bài), Bài Mặt phẳng, Đúng/Sai Câu 4"
+%% kien_thuc: "Bài 14 (phương trình mặt phẳng theo đoạn chắn, khoảng cách); Bài 8 (trọng tâm tam giác); Lớp 11 (cấp số cộng, đường thẳng vuông góc với mặt phẳng)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Đề gốc ý d ghi nhầm (alpha), đã viết lại là (ABC). Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy."
+\begin{ex}
+Trong không gian $Oxyz$, cho ba điểm $A(a;0;0)$, $B(0;b;0)$, $C(0;0;c)$ với $a$, $b$, $c$ đều dương.
+\choiceTF
+{\True Mặt phẳng $(ABC)$ có phương trình $\dfrac xa+\dfrac yb+\dfrac zc=1$.}
+{Mặt phẳng $(ABC)$ đi qua điểm $G(1;2;3)$ sao cho $G$ là trọng tâm tam giác $ABC$ có phương trình là $6x+3y+2z+18=0$.}
+{\True Mặt phẳng $(ABC)$ đi qua điểm $H(1;1;1)$ sao cho $H$ là trực tâm tam giác $ABC$ có phương trình là $x+y+z-3=0$.}
+{\True Mặt phẳng $(ABC)$ đi qua điểm $M(2;-2;3)$ sao cho độ dài $OA$, $OB$, $OC$ theo thứ tự tạo thành cấp số cộng có công sai bằng $2$. Khoảng cách từ gốc tọa độ $O$ tới mặt phẳng $(ABC)$ bằng $\dfrac mn$ với $\dfrac mn$ là phân số tối giản ($m$, $n$ nguyên dương), khi đó $T=m+n=19$.}
+\loigiai{a) Phương trình mặt phẳng theo đoạn chắn. Đúng.
+
+b) $G$ là trọng tâm nên $a=3$, $b=6$, $c=9$: $\dfrac x3+\dfrac y6+\dfrac z9=1\Leftrightarrow 6x+3y+2z-18=0$. Sai.
+
+c) $OA$, $OB$, $OC$ đôi một vuông góc và $H$ là trực tâm nên $OH\perp(ABC)$, vectơ pháp tuyến là $\overrightarrow{OH}=(1;1;1)$. Phương trình: $x+y+z-3=0$. Đúng.
+
+d) $b=a+2$, $c=a+4$. Thay $M$: $\dfrac2a-\dfrac2{a+2}+\dfrac3{a+4}=1\Leftrightarrow a^3+3a^2-2a-16=0\Leftrightarrow(a-2)(a^2+5a+8)=0\Leftrightarrow a=2$.
+Khi đó $b=4$, $c=6$, $(ABC)\colon 6x+3y+2z-12=0$, $d\left(O,(ABC)\right)=\dfrac{12}{\sqrt{36+9+4}}=\dfrac{12}7$. Vậy $T=19$. Đúng.}
+\end{ex}

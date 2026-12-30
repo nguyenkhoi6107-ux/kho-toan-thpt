@@ -1,0 +1,28 @@
+%% ma: L12-B15-0047
+%% lop: 12
+%% chuong: 5
+%% bai: 15
+%% dang: 12.15.13
+%% loai: DS
+%% muc: [TH, TH, TH, VDC]
+%% dap_an: "SSSS"
+%% nguon: "Ảnh giáo viên gửi 30/12/2026 (Huỳnh Văn Ánh, Chuyên đề V Hình học 12 - Phương pháp tọa độ trong không gian, Đề test theo bài), Bài Đường thẳng, Đúng/Sai Câu 4"
+%% kien_thuc: "Bài 15 (đường thẳng vuông góc với mặt phẳng, giao điểm của đường thẳng và mặt phẳng); Bài 8 (độ dài đoạn thẳng); Lớp 10 (bất đẳng thức độ dài vectơ)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Ý d: AB = căn 57 nhưng đường thẳng AB cắt d tại điểm nằm giữa A và B nên T không đạt căn 57; giá trị lớn nhất đúng là 3. Cả bốn ý đều sai theo đúng số liệu đề gốc. Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy."
+\begin{ex}
+Trong không gian $Oxyz$, cho hai điểm $A(1;2;-5)$, $B(-1;0;2)$, mặt phẳng $(P)\colon x+2y-2z=0$ và đường thẳng $d\colon\dfrac x1=\dfrac{y-1}1=\dfrac z1$.
+\choiceTF
+{Đường thẳng $d$ vuông góc với mặt phẳng $(P)$.}
+{Đường thẳng $\Delta$ đi qua $A$ và vuông góc với $(P)$ có phương trình là $\Delta\colon\begin{cases}x=2+t\\y=1+2t\\z=-1-2t\end{cases}$ $(t\in\mathbb R)$.}
+{Tọa độ giao điểm của $d$ và $(P)$ là điểm $C\left(\dfrac13;-\dfrac53;6\right)$.}
+{Gọi $M\in d$ sao cho biểu thức $T=|MA-MB|$ đạt giá trị lớn nhất là $T_{\max}$. Khi đó, $T_{\max}=\sqrt{57}$.}
+\loigiai{a) $\vec u_d=(1;1;1)$ không cùng phương với $\vec n_P=(1;2;-2)$. Sai.
+
+b) Thay $A(1;2;-5)$: $x=1\Rightarrow t=-1\Rightarrow y=-1\ne2$, nên đường thẳng này không đi qua $A$. Sai.
+
+c) $M(t;t+1;t)\in d$; $M\in(P)\Leftrightarrow t+2(t+1)-2t=0\Leftrightarrow t=-2$. Giao điểm là $(-2;-1;-2)$. Sai.
+
+d) $M(t;t+1;t)$: $MA=\sqrt{3(t+1)^2+24}$, $MB=\sqrt{3t^2+6}$.
+Đặt $\vec p=\left(\sqrt3(t+1);2\sqrt6\right)$, $\vec q=\left(\sqrt3t;\sqrt6\right)$ thì $T=\big||\vec p|-|\vec q|\big|\le|\vec p-\vec q|=\sqrt{3+6}=3$. Dấu bằng xảy ra khi $t=1$ ($MA=6$, $MB=3$). Vậy $T_{\max}=3$. Sai.}
+\end{ex}

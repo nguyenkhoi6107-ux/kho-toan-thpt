@@ -1,0 +1,39 @@
+%% ma: L12-B14-0157
+%% lop: 12
+%% chuong: 5
+%% bai: 14
+%% dang: 12.14.7
+%% loai: TLN
+%% muc: VD
+%% dap_an: "6,4"
+%% nguon: "Ảnh giáo viên gửi 30/12/2026 (Huỳnh Văn Ánh, Chuyên đề V Hình học 12 - Phương pháp tọa độ trong không gian, Đề test theo bài), Bài Mặt phẳng, Trả lời ngắn Câu 4"
+%% kien_thuc: "Bài 14 (khoảng cách từ một điểm đến mặt phẳng); Lớp 9 (tỉ số lượng giác của góc nhọn)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Giáo viên đã duyệt 30/12/2026 (Sửa đề: gốc ghi làm tròn đến chữ số hàng chục, đổi thành hàng phần mười). Hình dựng lại bằng TikZ, thay ảnh chụp camera bằng điểm A. Tài liệu gốc không kèm đáp án; tự giải và kiểm bằng sympy."
+\begin{ex}
+Biết góc quan sát ngang của một camera là $116^\circ$. Trong không gian $Oxyz$, camera được đặt tại điểm $A(2;1;5)$ và chiếu thẳng về phía mặt phẳng $(P)\colon 2x-y-2z+13=0$ (hình vẽ). Hỏi vùng quan sát được trên mặt phẳng $(P)$ của camera là hình tròn có đường kính bằng bao nhiêu (làm tròn kết quả đến hàng phần mười)?
+\begin{center}
+\begin{tikzpicture}
+  \coordinate (A) at (0,1.7);
+  \coordinate (E) at (-2.72,0);
+  \coordinate (F) at (2.72,0);
+  \fill[gray!10] (-4.5,-.9)--(3.5,-.9)--(4.5,.8)--(-3.5,.8)--cycle;
+  \draw (-3.5,.8)--(-4.5,-.9)--(3.5,-.9)--(4.5,.8);
+  \draw[khuat] (-3.5,.8)--(4.5,.8);
+  \fill[blue!10] (0,0) ellipse (2.72 and .62);
+  \draw (0,0) ellipse (2.72 and .62);
+  \draw[blue] (E)--(F) (A)--(E) (A)--(F);
+  \draw[red] ($(A)+(212:.42)$) arc (212:328:.42);
+  \node[red,font=\footnotesize] at ($(A)+(0,-.68)$) {$116^\circ$};
+  \fill (A) circle (1.6pt) (E) circle (1.4pt) (F) circle (1.4pt);
+  \node[above,font=\footnotesize] at (A) {$A$ (camera)};
+  \node[font=\footnotesize] at (-3.85,-.65) {$(P)$};
+\end{tikzpicture}
+\end{center}
+\shortans{6,4}
+\loigiai{Khoảng cách từ camera đến $(P)$: $h=\dfrac{|2\cdot2-1-2\cdot5+13|}{\sqrt{4+1+4}}=2$.
+
+Bán kính hình tròn: $r=h\tan\dfrac{116^\circ}2=2\tan58^\circ$.
+
+Đường kính: $2r=4\tan58^\circ\approx6{,}4$.}
+\end{ex}
