@@ -1,0 +1,27 @@
+%% ma: L11-B22-0016
+%% lop: 11
+%% chuong: 7
+%% bai: 22
+%% dang: 11.22.4
+%% loai: DS
+%% muc: [TH, TH, VD, VD]
+%% dap_an: "SĐĐS"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026: Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, Đề test số 01, Phần II Câu 2"
+%% kien_thuc: "Bài 22 (góc giữa hai đường thẳng, hai đường thẳng vuông góc), định lí côsin (Toán 10)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.22.4 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy."
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông, cạnh bên và cạnh đáy đều bằng $a$. Gọi $I$ và $J$ lần lượt là trung điểm của $SC$ và $BC$. Gọi $G$ là trọng tâm tam giác $SBC$. Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{Góc giữa $IJ$ và $SA$ bằng $90^\circ$.}
+{\True Góc giữa $IJ$ với $CD$ bằng $60^\circ$.}
+{\True Côsin của góc giữa $BI$ với $SA$ bằng $\dfrac{\sqrt3}3$.}
+{Côsin của góc giữa $DG$ và $SB$ bằng $\dfrac13$.}
+\loigiai{a) $IJ\parallel SB$ nên $(IJ,SA)=(SB,SA)=\widehat{ASB}=60^\circ$ (tam giác $SAB$ đều): Sai.
+b) $IJ\parallel SB$, $CD\parallel AB$ nên $(IJ,CD)=(SB,AB)=60^\circ$: Đúng.
+c) Gọi $O$ là tâm của đáy thì $OI\parallel SA$, $OI=\dfrac a2$; $OB=\dfrac{a\sqrt2}2$; $BI=\dfrac{a\sqrt3}2$. Vì $OI^2+OB^2=BI^2$ nên tam giác $BOI$ vuông tại $O$ và $\cos(BI,SA)=\cos\widehat{BIO}=\dfrac{OI}{BI}=\dfrac{\sqrt3}3$: Đúng.
+d) $SD=a$, $SJ=\dfrac{a\sqrt3}2$, $DJ^2=\dfrac{5a^2}4$ nên $\cos\widehat{DSJ}=\dfrac{SD^2+SJ^2-DJ^2}{2\,SD\cdot SJ}=\dfrac{\sqrt3}6$. Với $SG=\dfrac23SJ=\dfrac{a\sqrt3}3$ thì $DG^2=a^2+\dfrac{a^2}3-2a\cdot\dfrac{a\sqrt3}3\cdot\dfrac{\sqrt3}6=a^2$.
+Kẻ $GP\parallel SB$ ($P\in BC$) thì $JP=\dfrac13JB$, suy ra $GP=\dfrac13SB=\dfrac a3$, $CP=\dfrac{2a}3$ và $DP^2=a^2+\dfrac{4a^2}9=\dfrac{13a^2}9$.
+Khi đó $\cos\widehat{DGP}=\dfrac{a^2+\frac{a^2}9-\frac{13a^2}9}{2\cdot a\cdot\frac a3}=-\dfrac12$ nên $\cos(DG,SB)=\dfrac12$: Sai.}
+\end{ex}

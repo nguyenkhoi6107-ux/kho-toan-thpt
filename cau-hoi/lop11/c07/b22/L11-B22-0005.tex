@@ -1,0 +1,28 @@
+%% ma: L11-B22-0005
+%% lop: 11
+%% chuong: 7
+%% bai: 22
+%% dang: 11.22.1
+%% loai: TN4
+%% muc: NB
+%% dap_an: "A"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026: Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, Đề test số 01, Phần I Câu 3"
+%% kien_thuc: "Bài 22 (góc giữa hai đường thẳng, hai đường thẳng vuông góc)"
+%% trang_thai: cho-duyet
+%% ly_do: "Đề gốc sai: phương án A và C đều là (A'A,AB); phương án B (A'A,AD) cũng bằng 90 độ nên cũng đúng. Đã sửa B thành (A'A,AD'), C thành (A'A,A'B). Chờ giáo viên duyệt câu sửa đề."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy. Gốc có ảnh bể cá, đã vẽ hình hộp bằng TikZ (bỏ cá, rong trang trí)."
+\begin{ex}
+Ta biết hình hộp chữ nhật có $6$ mặt là các hình chữ nhật. Quan sát một bể nuôi cá cảnh hình hộp chữ nhật sau và cho biết góc giữa hai đường thẳng $AA'$ và $C'D'$ bằng góc nào sau đây?
+\begin{center}\begin{tikzpicture}[scale=.9,y={(.8cm,.5cm)},z={(0cm,1cm)}]
+\coordinate (A) at (0,0,0); \coordinate (D) at (3.2,0,0); \coordinate (B) at (0,2,0); \coordinate (C) at (3.2,2,0);
+\coordinate (A') at (0,0,2); \coordinate (D') at (3.2,0,2); \coordinate (B') at (0,2,2); \coordinate (C') at (3.2,2,2);
+\fill[blue!10] (A)--(D)--(C)--(C')--(B')--(A')--cycle;
+\draw[khuat] (A)--(B)--(C) (B)--(B');
+\draw (A)--(D)--(D')--(A')--cycle (D)--(C)--(C')--(D') (A')--(B')--(C');
+\node[below left] at (A) {$A$}; \node[below right] at (D) {$D$}; \node[above right] at (B) {$B$}; \node[right] at (C) {$C$};
+\node[left] at (A') {$A'$}; \node[above left] at (D') {$D'$}; \node[above] at (B') {$B'$}; \node[above right] at (C') {$C'$};
+\end{tikzpicture}\end{center}
+\choice{\True $(A'A,AB)$}{$(A'A,AD')$}{$(A'A,A'B)$}{$(A'A,AB')$}
+\loigiai{Vì $C'D'\parallel AB$ nên $(AA',C'D')=(A'A,AB)=90^\circ$.
+Các góc $(A'A,AD')$, $(A'A,A'B)$, $(A'A,AB')$ đều là góc nhọn.}
+\end{ex}

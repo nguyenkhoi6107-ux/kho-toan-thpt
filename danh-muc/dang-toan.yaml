@@ -772,3 +772,9 @@
 12.15.29: {ten: "Vectơ chỉ phương của đường thẳng chứa cạnh hình hộp (dùng vectơ bằng nhau)", trang_thai: da-duyet}
 12.15.30: {ten: "Đường thẳng đi qua một điểm, nằm trong mặt phẳng và cắt đường thẳng cho trước", trang_thai: da-duyet}
 12.15.31: {ten: "Điều kiện hai đường thẳng vuông góc (tìm tham số)", trang_thai: da-duyet}
+# --- Đề xuất từ đơn vị M19 (Quan hệ vuông góc, Đề test số 01), ngày 31/12/2026 ---
+11.22.2: {ten: "Nhận biết, chứng minh hai đường thẳng vuông góc trong không gian", trang_thai: de-xuat}
+11.22.3: {ten: "Góc giữa hai đường thẳng trong hình lăng trụ tam giác", trang_thai: de-xuat}
+11.22.4: {ten: "Góc giữa hai đường thẳng trong hình chóp, tứ diện (qua đường thẳng song song, đường trung bình)", trang_thai: de-xuat}
+11.23.3: {ten: "Góc giữa hai đường thẳng trong tứ diện có một cạnh vuông góc với mặt đối diện", trang_thai: de-xuat}
+11.24.4: {ten: "Góc giữa hai đường thẳng trong lăng trụ xiên biết hình chiếu của đỉnh và góc giữa cạnh bên và mặt đáy", trang_thai: de-xuat}
