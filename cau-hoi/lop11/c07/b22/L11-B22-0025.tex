@@ -1,0 +1,28 @@
+%% ma: L11-B22-0025
+%% lop: 11
+%% chuong: 7
+%% bai: 22
+%% dang: 11.22.2
+%% loai: TN4
+%% muc: NB
+%% dap_an: "D"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (đề thứ hai): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề test tiếp theo Đề số 01 (ảnh cắt mất số đề), Phần I Câu 1"
+%% kien_thuc: "Bài 22 (góc giữa hai đường thẳng, hai đường thẳng vuông góc)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.22.2 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy."
+\begin{ex}
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật. Gọi $M,N$ lần lượt là trung điểm của $SC$ và $SD$ (tham khảo hình vẽ).
+\begin{center}\begin{tikzpicture}[scale=.9,y={(.8cm,.5cm)},z={(0cm,1cm)}]
+\coordinate (B) at (0,0,0); \coordinate (C) at (2.8,0,0); \coordinate (A) at (0,2,0); \coordinate (D) at (2.8,2,0); \coordinate (S) at (0,2,2.6);
+\draw[khuat] (B)--(A)--(D) (S)--(A);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\node[above] at (S) {$S$}; \node[above left] at (A) {$A$}; \node[below left] at (B) {$B$}; \node[below right] at (C) {$C$}; \node[right] at (D) {$D$};
+\coordinate (M) at ($(S)!.5!(C)$); \coordinate (N) at ($(S)!.5!(D)$); \draw (M)--(N);
+\node[below left,inner sep=2pt] at (M) {$M$}; \node[above right] at (N) {$N$};
+\end{tikzpicture}\end{center}
+Khẳng định nào dưới đây đúng?
+\choice{$MN\perp AC$}{$MN\perp BD$}{$MN\perp AB$}{\True $MN\perp BC$}
+\loigiai{$MN$ là đường trung bình của tam giác $SCD$ nên $MN\parallel CD$. Vì $ABCD$ là hình chữ nhật nên $CD\perp BC$. Vậy $MN\perp BC$.
+$MN\parallel AB$ nên $MN$ không vuông góc với $AB$; $CD$ tạo với $AC$, $BD$ các góc nhọn nên hai phương án đầu sai.}
+\end{ex}

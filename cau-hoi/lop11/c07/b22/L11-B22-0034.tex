@@ -1,0 +1,25 @@
+%% ma: L11-B22-0034
+%% lop: 11
+%% chuong: 7
+%% bai: 22
+%% dang: 11.22.1
+%% loai: TN4
+%% muc: TH
+%% dap_an: "C"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (đề thứ hai): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề test tiếp theo Đề số 01 (ảnh cắt mất số đề), Phần I Câu 10"
+%% kien_thuc: "Bài 22 (góc giữa hai đường thẳng, hai đường thẳng vuông góc)"
+%% trang_thai: chinh-thuc
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy."
+\begin{ex}
+Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Biết $AB=AA'=a$, $AD=a\sqrt2$. Tính góc giữa $A'C$ và $DD'$.
+\begin{center}\begin{tikzpicture}[scale=.9,y={(.8cm,.5cm)},z={(0cm,1cm)}]
+\coordinate (A) at (0,0,0); \coordinate (D) at (2.83,0,0); \coordinate (B) at (0,2,0); \coordinate (C) at (2.83,2,0);
+\coordinate (A') at (0,0,2); \coordinate (D') at (2.83,0,2); \coordinate (B') at (0,2,2); \coordinate (C') at (2.83,2,2);
+\draw[khuat] (A)--(B)--(C) (B)--(B') (A')--(C);
+\draw (A)--(D)--(D')--(A')--cycle (D)--(C)--(C')--(D') (A')--(B')--(C');
+\node[below left] at (A) {$A$}; \node[below right] at (D) {$D$}; \node[above left] at (B) {$B$}; \node[right] at (C) {$C$};
+\node[left] at (A') {$A'$}; \node[above left] at (D') {$D'$}; \node[above] at (B') {$B'$}; \node[above right] at (C') {$C'$};
+\end{tikzpicture}\end{center}
+\choice{$90^\circ$}{$30^\circ$}{\True $60^\circ$}{$45^\circ$}
+\loigiai{Vì $DD'\parallel AA'$ nên $(A'C,DD')=(A'C,AA')=\widehat{AA'C}$. Ta có $AC=\sqrt{a^2+2a^2}=a\sqrt3$ và tam giác $AA'C$ vuông tại $A$ nên $\tan\widehat{AA'C}=\dfrac{AC}{AA'}=\sqrt3$. Vậy góc cần tìm bằng $60^\circ$.}
+\end{ex}

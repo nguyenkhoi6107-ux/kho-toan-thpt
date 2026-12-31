@@ -1,0 +1,26 @@
+%% ma: L11-B23-0009
+%% lop: 11
+%% chuong: 7
+%% bai: 23
+%% dang: 11.23.3
+%% loai: TL
+%% muc: VD
+%% dap_an: "-"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (đề thứ hai): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề test tiếp theo Đề số 01 (ảnh cắt mất số đề), Phần IV Câu 5"
+%% kien_thuc: "Bài 23 (đường thẳng vuông góc với mặt phẳng), Bài 22 (góc giữa hai đường thẳng)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.23.3 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy. Cùng tứ diện với L11-B23-0006, khác vị trí điểm E và đường thẳng cần tính góc."
+\begin{ex}
+Cho tứ diện $ABCD$ có $AB$ vuông góc với mặt phẳng $(BCD)$. Biết tam giác $BCD$ vuông tại $C$ và $AB=\dfrac{a\sqrt6}2$, $AC=a\sqrt2$, $CD=a$. Gọi $E$ là trung điểm của $AC$ (tham khảo hình vẽ). Tính góc giữa hai đường thẳng $AB$ và $DE$.
+\begin{center}\begin{tikzpicture}[]
+\coordinate (B) at (0,0); \coordinate (A) at (0,3); \coordinate (D) at (4,0); \coordinate (C) at (1.2,-1.5);
+\coordinate (E) at ($(A)!.5!(C)$);
+\draw[khuat] (B)--(D);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(C) (E)--(D);
+\node[above] at (A) {$A$}; \node[left] at (B) {$B$}; \node[below] at (C) {$C$}; \node[right] at (D) {$D$}; \node[left] at (E) {$E$};
+\end{tikzpicture}\end{center}
+\loigiai{Gọi $F$ là trung điểm của $BC$ thì $EF\parallel AB$, $EF=\dfrac{AB}2=\dfrac{a\sqrt6}4$ và $EF\perp(BCD)$ nên $EF\perp DF$. Do đó $(AB,DE)=(EF,DE)=\widehat{DEF}$.
+$BC^2=AC^2-AB^2=\dfrac{a^2}2$ nên $CF^2=\dfrac{a^2}8$, $DF^2=CD^2+CF^2=\dfrac{9a^2}8$, $DF=\dfrac{3a\sqrt2}4$.
+$\tan\widehat{DEF}=\dfrac{DF}{EF}=\dfrac{3\sqrt2}{\sqrt6}=\sqrt3$. Vậy góc giữa $AB$ và $DE$ bằng $60^\circ$.}
+\end{ex}
