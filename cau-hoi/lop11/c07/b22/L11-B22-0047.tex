@@ -1,0 +1,29 @@
+%% ma: L11-B22-0047
+%% lop: 11
+%% chuong: 7
+%% bai: 22
+%% dang: 11.22.5
+%% loai: TLN
+%% muc: TH
+%% dap_an: "89"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (lô 2 đề Bài 23): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề thứ hai, Phần III Câu 5"
+%% kien_thuc: "Bài 23 (đường thẳng vuông góc với mặt phẳng), Bài 22 (hai đường thẳng vuông góc)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.22.5 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy. Hình gốc là tranh chiếc thang, đã vẽ mô hình TikZ (không theo tỉ lệ). Nếu hiểu 6 m là độ dài cột thang thì đáp số vẫn là 89."
+\begin{ex}
+Một chiếc thang có dạng hình thang cân cao $6$ m, hai chân thang cách nhau $80$ cm, hai ngọn thang cách nhau $60$ cm. Thang được dựa vào bờ tường như hình vẽ. Tính góc tạo giữa đường thẳng chân tường và cạnh cột thang (tính gần đúng theo đơn vị độ, làm tròn kết quả đến hàng đơn vị).
+\begin{center}\begin{tikzpicture}[scale=.8,y={(.8cm,.5cm)},z={(0cm,1cm)}]
+\fill[gray!15] (-1,1.4,0)--(2.8,1.4,0)--(2.8,1.4,5.2)--(-1,1.4,5.2)--cycle;
+\draw[gray] (-1,1.4,0)--(2.8,1.4,0) (-1,1.4,0)--(-1,1.4,5.2)--(2.8,1.4,5.2)--(2.8,1.4,0);
+\coordinate (A) at (0,0,0); \coordinate (B) at (1.6,0,0); \coordinate (C) at (1.4,1.4,4.6); \coordinate (D) at (.2,1.4,4.6);
+\draw[line width=1.4pt,brown!80!black] (A)--(D) (B)--(C);
+\foreach \t in {0,.14,.28,.42,.56,.7,.84,1} \draw[thick,brown!80!black] ($(A)!\t!(D)$)--($(B)!\t!(C)$);
+\node[below] at (.8,0,0) {$80$ cm}; \node[above] at (.8,1.4,4.6) {$60$ cm};
+\path (B)--(C) node[midway,right] {$6$ m};
+\node[below right] at (2.1,1.4,0) {chân tường};
+\end{tikzpicture}\end{center}
+\shortans{89}
+\loigiai{Đường thẳng chân tường song song với đáy của hình thang cân nên góc cần tìm bằng góc $\alpha$ giữa đáy lớn và cạnh bên của hình thang.
+Hình chiếu của cạnh bên trên đáy lớn dài $\dfrac{80-60}2=10$ cm $=0{,}1$ m nên $\tan\alpha=\dfrac6{0{,}1}=60$, suy ra $\alpha\approx89^\circ$.}
+\end{ex}

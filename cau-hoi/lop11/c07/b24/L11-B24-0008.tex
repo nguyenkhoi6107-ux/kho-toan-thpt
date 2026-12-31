@@ -1,0 +1,31 @@
+%% ma: L11-B24-0008
+%% lop: 11
+%% chuong: 7
+%% bai: 24
+%% dang: 11.24.5
+%% loai: TLN
+%% muc: TH
+%% dap_an: "6"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (lô 2 đề Bài 23): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề thứ hai, Phần III Câu 6"
+%% kien_thuc: "Bài 24 (phép chiếu vuông góc, góc giữa đường thẳng và mặt phẳng), tỉ số lượng giác của góc nhọn (lớp 9)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.24.5 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy. Gốc hỏi 'chiều cao như thế nào', đã viết lại thành 'nhỏ hơn bao nhiêu mét' để có đáp số. Bỏ ảnh ô tô trang trí."
+\begin{ex}
+Ở các thành phố lớn, để giảm tình trạng tắc nghẽn giao thông và nhằm đảm bảo an toàn, ở các ngã tư người ta thường xây dựng các cầu vượt dành cho người đi bộ. Biết rằng đường dẫn lên cầu dài $12$ mét và hợp với mặt đường một góc $30^\circ$ (như hình vẽ). Hỏi những phương tiện tham gia giao thông phải có chiều cao nhỏ hơn bao nhiêu mét để di chuyển an toàn bên dưới cầu vượt?
+\begin{center}\begin{tikzpicture}[]
+\coordinate (A) at (0,0); \coordinate (H) at (3.12,0); \coordinate (B) at (3.12,1.8); \coordinate (C) at (6.6,1.8); \coordinate (D) at (9.72,0);
+\fill[gray!35] (3.3,0)--(6.4,0)--(5.5,-1.2)--(2.4,-1.2)--cycle;
+\draw[dashed,thick,white] (4.85,0)--(3.95,-1.2);
+\draw[fill=orange!20] (B)--(C)--++(0,.6)--($(B)+(0,.6)$)--cycle;
+\node at (4.86,2.1) {cầu vượt};
+\draw[thick] (A)--(B) node[midway,above left] {$12$ m} (C)--(D);
+\draw (A)--(H) ($(C)-(0,1.8)$)--(D); \draw[khuat] (H)--(B) (C)--++(0,-1.8);
+\pic[draw,angle radius=5pt]{right angle=B--H--A};
+\draw (.7,0) arc (0:30:.7); \node at (1.08,.28) {$30^\circ$};
+\node[left] at (A) {$A$}; \node[below left] at (H) {$H$}; \node[above left] at (B) {$B$};
+\end{tikzpicture}\end{center}
+\shortans{6}
+\loigiai{Gọi $H$ là hình chiếu vuông góc của $B$ trên mặt đường thì $\widehat{BAH}=30^\circ$ là góc giữa đường dẫn $AB$ và mặt đường.
+Chiều cao của gầm cầu là $BH=AB\sin30^\circ=12\cdot\dfrac12=6$ m. Vậy phương tiện phải có chiều cao nhỏ hơn $6$ m.}
+\end{ex}

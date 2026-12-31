@@ -1,0 +1,35 @@
+%% ma: L11-B23-0024
+%% lop: 11
+%% chuong: 7
+%% bai: 23
+%% dang: 11.23.5
+%% loai: DS
+%% muc: [TH, TH, TH, VD]
+%% dap_an: "SĐĐĐ"
+%% nguon: "Ảnh giáo viên gửi 31/12/2026 (lô 2 đề Bài 23): Chuyên đề VII – Toán 11 – Quan hệ vuông góc trong không gian, đề thứ nhất, Phần II Câu 3"
+%% kien_thuc: "Bài 23 (đường thẳng vuông góc với mặt phẳng), Bài 22 (hai đường thẳng vuông góc)"
+%% trang_thai: cho-duyet
+%% ly_do: "Dạng mới 11.23.5 chờ giáo viên duyệt."
+%% ghi_chu: "Gốc không có đáp án, đã tự giải và kiểm bằng sympy. Bỏ ảnh chụp kim tự tháp (trang trí), giữ hình chóp mô phỏng vẽ đúng tỉ lệ chiều cao. Ý a: đề ghi 48,3 độ, giá trị đúng 58,3 độ nên kết luận Sai (có thể gốc gõ nhầm)."
+\begin{ex}
+Kim tự tháp Cheops là kim tự tháp lớn nhất trong các kim tự tháp ở Ai Cập, được xây dựng vào thế kỉ thứ 26 trước Công nguyên và là một trong bảy kì quan của thế giới cổ đại. Kim tự tháp có dạng hình chóp với đáy là hình vuông có cạnh dài khoảng $230$ m, các cạnh bên bằng nhau và dài khoảng $219$ m (kích thước hiện nay). Kim tự tháp Cheops được mô phỏng bởi hình chóp $S.ABCD$ với $O$ là giao điểm của hai đường chéo $AC$ và $BD$ như hình vẽ (theo britannica.com).
+\begin{center}\begin{tikzpicture}[scale=.9,y={(.8cm,.5cm)},z={(0cm,1cm)}]
+\coordinate (B) at (0,0,0); \coordinate (C) at (3,0,0); \coordinate (A) at (0,1.9,0); \coordinate (D) at (3,1.9,0);
+\coordinate (O) at ($(A)!.5!(C)$); \coordinate (S) at ($(O)+(0,0,1.913)$);
+\draw[khuat] (B)--(A)--(D) (S)--(A) (A)--(C) (B)--(D) (S)--(O);
+\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+\node[below,inner sep=5pt] at (O) {$O$};
+\node[below left] at (B) {$B$}; \node[below right] at (C) {$C$}; \node[right] at (D) {$D$}; \node[above] at (S) {$S$}; \node[left,inner sep=3pt] at (A) {$A$};
+\path (S)--(D) node[midway,above right] {$219$ m};
+\end{tikzpicture}\end{center}
+Xét tính đúng sai của các mệnh đề sau:
+\choiceTF
+{Góc tạo bởi cạnh bên $SC$ và cạnh đáy $AB$ của kim tự tháp (gần đúng) là $48{,}3^\circ$.}
+{\True Đường thẳng $SO$ vuông góc với mặt phẳng đáy $(ABCD)$.}
+{\True Đường thẳng $SO$ vuông góc với cạnh đáy $AB$ và $BC$.}
+{\True Biết rằng độ dài $SO$ chính là chiều cao của kim tự tháp Cheops, ta tính được $SO\approx146{,}67$ m.}
+\loigiai{a) $AB\parallel CD$ nên $(SC,AB)=\widehat{SCD}$. Tam giác $SCD$ cân tại $S$ nên $\cos\widehat{SCD}=\dfrac{CD}{2\,SC}=\dfrac{115}{219}$, suy ra $\widehat{SCD}\approx58{,}3^\circ$: Sai.
+b) Các tam giác $SAC$, $SBD$ cân tại $S$ nên $SO\perp AC$, $SO\perp BD$. Vậy $SO\perp(ABCD)$: Đúng.
+c) $SO\perp(ABCD)$ nên $SO\perp AB$, $SO\perp BC$: Đúng.
+d) $OC=115\sqrt2$ nên $SO=\sqrt{219^2-2\cdot115^2}=\sqrt{21511}\approx146{,}67$ m: Đúng.}
+\end{ex}

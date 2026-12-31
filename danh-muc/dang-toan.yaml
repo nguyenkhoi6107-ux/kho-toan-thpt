@@ -780,3 +780,8 @@
 11.24.4: {ten: "Góc giữa hai đường thẳng trong lăng trụ xiên biết hình chiếu của đỉnh và góc giữa cạnh bên và mặt đáy", trang_thai: da-duyet}
 # --- Đề xuất từ đơn vị M20 (Quan hệ vuông góc, đề test thứ hai), ngày 31/12/2026 ---
 11.25.6: {ten: "Góc giữa hai đường thẳng trong hình chóp có mặt bên vuông góc với đáy", trang_thai: da-duyet}
+# --- Đề xuất từ đơn vị M21, M22 (Đường thẳng vuông góc với mặt phẳng), ngày 31/12/2026 ---
+11.22.5: {ten: "Bài toán thực tế về góc giữa hai đường thẳng trong không gian", trang_thai: de-xuat}
+11.23.4: {ten: "Nhận biết, chứng minh đường thẳng vuông góc với mặt phẳng và hệ quả về hai đường thẳng vuông góc", trang_thai: de-xuat}
+11.23.5: {ten: "Tính độ dài, góc, tỉ số nhờ đường thẳng vuông góc với mặt phẳng (có bài toán thực tế)", trang_thai: de-xuat}
+11.24.5: {ten: "Vận dụng phép chiếu vuông góc: hình chiếu của đường thẳng, tính độ dài, chiều cao (có bài toán thực tế)", trang_thai: de-xuat}
